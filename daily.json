@@ -11,6 +11,17 @@
                       "stake":  "4",
                       "prob":  "72",
                       "estado":  "abierto"
+                  },
+                  {
+                      "hora":  "2:45 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "Francia - Ligue 1",
+                      "partido":  "Le Mans – Lille",
+                      "pick":  "Más de 1,5 goles",
+                      "cuota":  "1.30",
+                      "stake":  "4",
+                      "prob":  "72",
+                      "estado":  "abierto"
                   }
               ]
 }
