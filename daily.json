@@ -1,37 +1,15 @@
 {
-    "fecha":  "28/11",
+    "fecha":  "29/11",
     "picks":  [
                   {
-                      "hora":  "1:00 pm",
+                      "hora":  "10:30 am",
                       "deporte":  "Fútbol",
-                      "liga":  "Portugal - Liga Portugal Betclic",
-                      "partido":  "Académico Viseu – Alverca",
-                      "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.30",
-                      "stake":  "4",
-                      "prob":  "72",
-                      "estado":  "abierto"
-                  },
-                  {
-                      "hora":  "2:45 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Francia - Ligue 1",
-                      "partido":  "Le Mans – Lille",
-                      "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.30",
-                      "stake":  "4",
-                      "prob":  "72",
-                      "estado":  "abierto"
-                  },
-                  {
-                      "hora":  "6:30 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Estados Unidos - MLS",
-                      "partido":  "FC Cincinnati – Nashville SC",
-                      "pick":  "Doble oportunidad X2: Nashville",
+                      "liga":  "Suiza - Super League",
+                      "partido":  "Thun – St. Gallen",
+                      "pick":  "Menos de 4,5 goles",
                       "cuota":  "1.33",
-                      "stake":  "2",
-                      "prob":  "69",
+                      "stake":  "3",
+                      "prob":  "71",
                       "estado":  "abierto"
                   }
               ]
