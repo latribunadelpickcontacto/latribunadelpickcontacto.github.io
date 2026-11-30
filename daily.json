@@ -1,38 +1,16 @@
 {
-    "fecha":  "29/11",
+    "fecha":  "30/11",
     "picks":  [
                   {
-                      "hora":  "10:30 am",
+                      "hora":  "12:30 pm",
                       "deporte":  "Fútbol",
-                      "liga":  "Suiza - Super League",
-                      "partido":  "Thun – St. Gallen",
-                      "pick":  "Menos de 4,5 goles",
-                      "cuota":  "1.33",
-                      "stake":  "3",
-                      "prob":  "71",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "hora":  "11:15 am",
-                      "deporte":  "Fútbol",
-                      "liga":  "Italia - Serie B",
-                      "partido":  "Sampdoria – Cremonese",
-                      "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.33",
-                      "stake":  "3",
-                      "prob":  "71",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "hora":  "2:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Países Bajos - VriendenLoterij Eredivisie",
-                      "partido":  "NEC Nijmegen – FC Twente",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.40",
-                      "stake":  "3",
-                      "prob":  "67",
-                      "estado":  "perdido"
+                      "liga":  "Serie A",
+                      "partido":  "Lecce – Atalanta",
+                      "pick":  "Córners Más de 8,5",
+                      "cuota":  "1.46",
+                      "stake":  "1",
+                      "prob":  "63",
+                      "estado":  "abierto"
                   }
               ]
 }
