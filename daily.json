@@ -11,6 +11,17 @@
                       "stake":  "1",
                       "prob":  "63",
                       "estado":  "abierto"
+                  },
+                  {
+                      "hora":  "2:30 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "LaLiga 2",
+                      "partido":  "Real Oviedo – Celta Fortuna",
+                      "pick":  "Córners Más de 8,5",
+                      "cuota":  "1.42",
+                      "stake":  "1",
+                      "prob":  "65",
+                      "estado":  "abierto"
                   }
               ]
 }
