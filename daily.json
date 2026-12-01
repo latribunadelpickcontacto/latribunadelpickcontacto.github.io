@@ -11,6 +11,17 @@
                       "stake":  "2",
                       "prob":  "65",
                       "estado":  "abierto"
+                  },
+                  {
+                      "hora":  "6:20 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "Primera A",
+                      "partido":  "Atlético Bucaramanga – Deportivo Cali",
+                      "pick":  "Córners Más de 7,5",
+                      "cuota":  "1.46",
+                      "stake":  "1",
+                      "prob":  "62",
+                      "estado":  "abierto"
                   }
               ]
 }
