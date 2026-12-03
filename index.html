@@ -213,6 +213,7 @@
   <div id="stats" hidden>
     <div class="kpis" style="margin:0 0 20px">
       <div class="kpi"><b id="kA">–</b><span class="es">acierto en picks</span><span class="en">pick hit rate</span></div>
+      <div class="kpi"><b id="kR">–</b><span class="es" id="kRl">recibido en picks desde el 11/11</span><span class="en" id="kRle">received from picks since 11/11</span></div>
       <div class="kpi"><b id="kC">–</b><span class="es" id="kCl">neto de picks, semana actual</span><span class="en">pick net result, current week</span></div>
       <div class="kpi"><b id="kD">–</b><span class="es">neto de picks desde el 11/11</span><span class="en">pick net result since 11/11</span></div>
       <div class="kpi"><b id="kB">–</b><span class="es">combinadas (aparte)</span><span class="en">parlays (separate)</span></div>
@@ -371,6 +372,11 @@
     var rows=[].concat(ST[view]||[]).sort(function(a,b){return a.k<b.k?-1:a.k>b.k?1:0}), tot=ST.total;
     document.getElementById("kA").textContent=pct(tot.pg,tot.pn)+" ("+tot.pg+"/"+tot.pn+")";
     function nP(r){return (r.pgan||0)-(r.pper||0)}
+    function rec(a,gan,per){return (a||0)+(gan||0)-(per||0)}   // lo que se recibe en total: lo apostado en los aciertos + la ganancia
+    function abs$(n){return "$"+Math.abs(Math.round(n||0)).toLocaleString("es-CO")}
+    document.getElementById("kR").textContent=abs$(rec(tot.pa,tot.pgan,tot.pper));
+    document.getElementById("kRl").textContent="recibido en picks desde el 11/11 (jugados "+abs$(tot.pa)+")";
+    document.getElementById("kRle").textContent="received from picks since 11/11 (played "+abs$(tot.pa)+")";
     document.getElementById("kB").textContent=(tot.cn?tot.cg+"/"+tot.cn+" · "+money((tot.cgan||0)-(tot.cper||0)):"–");
     document.getElementById("kS").textContent=(tot.sn?tot.sg+"/"+tot.sn+" · "+money((tot.sgan||0)-(tot.sper||0)):"–");
     var sw=[].concat(ST.semanas||[]).sort(function(a,b){return a.k<b.k?-1:1}), cw=sw.length?sw[sw.length-1]:tot; var wl=document.getElementById("kCl"); if(wl&&sw.length){var q=cw.k.split("-");wl.textContent="neto de picks, semana actual (desde el "+q[2]+"/"+q[1]+")"}
@@ -392,18 +398,18 @@
       var n=document.createElement("small");n.className=net>=0?"pos":"neg";n.textContent=k$(net);b.appendChild(n);
       ch.appendChild(b)});
     var en=isEn();
-    var h=en?["Period","Played","Won","Lost","Staked","Won","Lost","Net"]:["Periodo","Jugados","Ganados","Perdidos","Apostado","Ganado","Perdido","Neto"]; if(window.innerWidth<=600){h=en?["Day","Pl.","W","L","Staked","Won","Lost","Net"]:["Día","Jug.","G","P","Apost.","Ganó","Perdió","Neto"]}
+    var h=en?["Period","Played","Won","Lost","Staked","Received","Net"]:["Periodo","Jugados","Ganados","Perdidos","Apostado","Recibido","Neto"]; if(window.innerWidth<=600){h=en?["Day","Pl.","W","L","Staked","Recv.","Net"]:["Día","Jug.","G","P","Apost.","Recib.","Neto"]}
     var mob=window.innerWidth<=600; function f$(n){n=Math.abs(Math.round(n||0)); return (mob?Math.round(n/1000):n).toLocaleString("es-CO")} function mn(n){return mob?((n<0?"-":"+")+Math.abs(Math.round(n/1000)).toLocaleString("es-CO")):money(n)}
-    function line(lbl,n,g,p,a,gan,per,tr){var net=(gan||0)-(per||0),c=net>=0?"pos":"neg";return "<tr"+(tr?" class='"+tr+"'":"")+"><td>"+lbl+"</td><td class='m'>"+n+"</td><td class='m'>"+g+"</td><td class='m'>"+p+"</td><td class='m'>"+f$(a)+"</td><td class='m'>"+f$(gan)+"</td><td class='m'>"+f$(per)+"</td><td class='"+c+"'>"+mn(net)+"</td></tr>"}
+    function line(lbl,n,g,p,a,gan,per,tr){var net=(gan||0)-(per||0),c=net>=0?"pos":"neg";return "<tr"+(tr?" class='"+tr+"'":"")+"><td>"+lbl+"</td><td class='m'>"+n+"</td><td class='m'>"+g+"</td><td class='m'>"+p+"</td><td class='m'>"+f$(a)+"</td><td class='m'><b>"+f$(rec(a,gan,per))+"</b></td><td class='"+c+"'>"+mn(net)+"</td></tr>"}
     var t='<tr>'+h.map(function(x){return "<th>"+x+"</th>"}).join("")+'</tr>';
     rows.slice(-5).forEach(function(r){
-      t+="<tr class='dayh'><td colspan='8'><b>"+lab(r.k)+"</b> · "+(en?"pick hit rate ":"acierto en picks ")+pct(r.pg,r.pn)+"</td></tr>";
+      t+="<tr class='dayh'><td colspan='7'><b>"+lab(r.k)+"</b> · "+(en?"pick hit rate ":"acierto en picks ")+pct(r.pg,r.pn)+"</td></tr>";
       t+=line("<b>"+(en?"Picks":"Picks")+"</b>",r.pn,r.pg,r.pp,r.pa,r.pgan,r.pper,"tot");
       if(r.cn) t+=line("<i>"+(en?"Parlays*":"Combinadas*")+"</i>",r.cn,r.cg,r.cp,r.ca,r.cgan,r.cper,"son");
       if(r.sn) t+=line("<i>"+(en?"Dream parlays*":"Soñadoras*")+"</i>",r.sn,r.sg,r.sp,r.sa,r.sgan,r.sper,"son");
     });
     document.getElementById("stTable").innerHTML=t;
-    document.getElementById("stNote").textContent=(isEn()?"Figures in COP"+(mob?", in thousands":"")+". Each day is a fixed figure: everything played and settled that day (free and VIP), with amount staked, won and lost. A week is the sum of its days (Monday to Sunday). *Parlays and dream parlays (high-odds, VIP only) are reported separately and are not part of the hit rate or the net result. All figures are calculated with a fixed stake of 1 unit per pick and per parlay (dream parlays use 0.5). 1 unit = COP":"Cifras en pesos (COP)"+(mob?", en miles":"")+". Cada día es una cifra fija: todo lo jugado y cerrado ese día (gratis y VIP), con lo apostado, lo ganado y lo perdido. La semana es la suma de sus días (lunes a domingo). *Las combinadas y las soñadoras (combinadas de cuota alta, solo VIP) se reportan aparte y no entran en el acierto ni en el neto. Todas las cifras están calculadas con stake fijo de 1 unidad por pick y por combinada (las soñadoras usan 0,5). 1 unidad = COP")+(ST.unidad||0).toLocaleString("es-CO")+". "+(isEn()?"Past performance does not guarantee future results.":"Rendimientos pasados no garantizan resultados futuros.");
+    document.getElementById("stNote").textContent=(isEn()?"Figures in COP"+(mob?", in thousands":"")+". Each day is a fixed figure: everything played and settled that day (free and VIP), with amount staked, amount received (what the winning picks paid, stake included) and net. A week is the sum of its days (Monday to Sunday). *Parlays and dream parlays (high-odds, VIP only) are reported separately and are not part of the hit rate or the net result. All figures are calculated with a fixed stake of 1 unit per pick and per parlay (dream parlays use 0.5). 1 unit = COP":"Cifras en pesos (COP)"+(mob?", en miles":"")+". Cada día es una cifra fija: todo lo jugado y cerrado ese día (gratis y VIP), con lo apostado, lo recibido (lo que pagaron los aciertos, apuesta incluida) y el neto. La semana es la suma de sus días (lunes a domingo). *Las combinadas y las soñadoras (combinadas de cuota alta, solo VIP) se reportan aparte y no entran en el acierto ni en el neto. Todas las cifras están calculadas con stake fijo de 1 unidad por pick y por combinada (las soñadoras usan 0,5). 1 unidad = COP")+(ST.unidad||0).toLocaleString("es-CO")+". "+(isEn()?"Past performance does not guarantee future results.":"Rendimientos pasados no garantizan resultados futuros.");
     document.getElementById("stats").hidden=false;
     var nx=document.querySelector(".nextrep"); if(nx) nx.style.display="none";
   }
@@ -413,13 +419,13 @@
       if(!ST) return;
       function build(){
         function fila(r,tp){var nt=(r.pgan||0)-(r.pper||0),nc=(r.cgan||0)-(r.cper||0),ns=(r.sgan||0)-(r.sper||0);
-          return [tp,r.pn||0,r.pg||0,r.pp||0,r.pa||0,r.pgan||0,r.pper||0,nt, r.cn||0,r.cg||0,r.cp||0,r.ca||0,r.cgan||0,r.cper||0,nc, r.sn||0,r.sg||0,ns]}
-        var h=["Periodo","Picks jugados","Picks ganados","Picks perdidos","Picks apostado (COP)","Picks ganado (COP)","Picks perdido (COP)","NETO PICKS (COP)","Combinadas jugadas (aparte)","Combinadas ganadas","Combinadas perdidas","Combinadas apostado (COP)","Combinadas ganado (COP)","Combinadas perdido (COP)","Combinadas neto (COP)","Soñadoras jugadas (aparte)","Soñadoras ganadas","Soñadoras neto (COP)"];
+          return [tp,r.pn||0,r.pg||0,r.pp||0,r.pa||0,(r.pa||0)+nt,r.pgan||0,r.pper||0,nt, r.cn||0,r.cg||0,r.cp||0,r.ca||0,(r.ca||0)+nc,r.cgan||0,r.cper||0,nc, r.sn||0,r.sg||0,(r.sa||0)+ns,ns]}
+        var h=["Periodo","Picks jugados","Picks ganados","Picks perdidos","Picks apostado (COP)","Picks RECIBIDO (COP)","Picks ganancia de aciertos (COP)","Picks perdido (COP)","NETO PICKS (COP)","Combinadas jugadas (aparte)","Combinadas ganadas","Combinadas perdidas","Combinadas apostado (COP)","Combinadas recibido (COP)","Combinadas ganancia (COP)","Combinadas perdido (COP)","Combinadas neto (COP)","Soñadoras jugadas (aparte)","Soñadoras ganadas","Soñadoras recibido (COP)","Soñadoras neto (COP)"];
         var wb=XLSX.utils.book_new();
         [["Diario","dias"],["Semanal","semanas"],["Mensual","meses"]].forEach(function(p){
           var rs=[].concat(ST[p[1]]||[]).sort(function(a,b){return a.k<b.k?-1:1}).map(function(r){return fila(r,r.k)});
           var ws=XLSX.utils.aoa_to_sheet([h].concat(rs)); ws["!cols"]=h.map(function(x,i){return {wch:i?Math.max(12,x.length):12}}); XLSX.utils.book_append_sheet(wb,ws,p[0])});
-        var nota=XLSX.utils.aoa_to_sheet([["La Tribuna del Pick - resultados"],["Fuente: Picks_Bot.xlsx. Cifras en pesos colombianos (COP). 1 unidad = "+(ST.unidad||100000)+" COP."],["Cada dia es una cifra fija; la semana (lunes a domingo) y el mes son la suma de sus dias."],["El acierto y el neto principal son de los picks sencillos. Las combinadas y las soñadoras se reportan aparte."],["Todas las cifras están calculadas con stake fijo de 1 unidad por pick y por combinada (las soñadoras usan 0,5)."],["Actualizado: "+(ST.actualizado||"")],["+18 · Juega con responsabilidad. Ningún pronóstico es seguro."]]);
+        var nota=XLSX.utils.aoa_to_sheet([["La Tribuna del Pick - resultados"],["Fuente: Picks_Bot.xlsx. Cifras en pesos colombianos (COP). 1 unidad = "+(ST.unidad||100000)+" COP."],["Cada dia es una cifra fija; la semana (lunes a domingo) y el mes son la suma de sus dias."],["El acierto y el neto principal son de los picks sencillos. Las combinadas y las soñadoras se reportan aparte."],["Todas las cifras están calculadas con stake fijo de 1 unidad por pick y por combinada (las soñadoras usan 0,5)."],["Recibido = lo que pagaron los aciertos, con la apuesta incluida. Neto = recibido - apostado."],["Actualizado: "+(ST.actualizado||"")],["+18 · Juega con responsabilidad. Ningún pronóstico es seguro."]]);
         XLSX.utils.book_append_sheet(wb,nota,"Notas");
         XLSX.writeFile(wb,"La_Tribuna_del_Pick_resultados.xlsx")}
       if(window.XLSX){build();return}
