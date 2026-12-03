@@ -1,26 +1,15 @@
 {
-    "fecha":  "02/12",
+    "fecha":  "03/12",
     "picks":  [
                   {
-                      "hora":  "3:15 pm",
+                      "hora":  "9:40 am",
                       "deporte":  "Fútbol",
-                      "liga":  "Premier League",
-                      "partido":  "Newcastle United – Manchester United",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.44",
+                      "liga":  "Pro League",
+                      "partido":  "Al-Shabab – Al-Ettifaq",
+                      "pick":  "Ambos anotan Sí",
+                      "cuota":  "1.50",
                       "stake":  "1",
-                      "prob":  "65",
-                      "estado":  "abierto"
-                  },
-                  {
-                      "hora":  "9:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Liga MX",
-                      "partido":  "Toluca – Cruz Azul",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.53",
-                      "stake":  "1",
-                      "prob":  "61",
+                      "prob":  "62",
                       "estado":  "abierto"
                   }
               ]
