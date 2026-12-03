@@ -11,6 +11,17 @@
                       "stake":  "1",
                       "prob":  "62",
                       "estado":  "abierto"
+                  },
+                  {
+                      "hora":  "7:00 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "División Profesional",
+                      "partido":  "Club Aurora – Club Independiente Petrolero",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.50",
+                      "stake":  "1",
+                      "prob":  "62",
+                      "estado":  "abierto"
                   }
               ]
 }
