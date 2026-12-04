@@ -22,6 +22,17 @@
                       "stake":  "1",
                       "prob":  "66",
                       "estado":  "abierto"
+                  },
+                  {
+                      "hora":  "7:00 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Atlanta Hawks – Philadelphia 76ers",
+                      "pick":  "Atlanta Hawks +1,5 (hándicap)",
+                      "cuota":  "1.88",
+                      "stake":  "1",
+                      "prob":  "62",
+                      "estado":  "abierto"
                   }
               ]
 }
