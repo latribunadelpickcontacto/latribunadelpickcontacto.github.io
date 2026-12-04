@@ -1,27 +1,16 @@
 {
-    "fecha":  "03/12",
+    "fecha":  "04/12",
     "picks":  [
                   {
-                      "hora":  "9:40 am",
+                      "hora":  "10:15 am",
                       "deporte":  "Fútbol",
                       "liga":  "Pro League",
-                      "partido":  "Al-Shabab – Al-Ettifaq",
-                      "pick":  "Ambos anotan Sí",
-                      "cuota":  "1.50",
-                      "stake":  "1",
-                      "prob":  "62",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "hora":  "7:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "División Profesional",
-                      "partido":  "Club Aurora – Club Independiente Petrolero",
+                      "partido":  "Al-Ahli – Al Faisaly",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.50",
+                      "cuota":  "1.40",
                       "stake":  "1",
-                      "prob":  "62",
-                      "estado":  "perdido"
+                      "prob":  "66",
+                      "estado":  "abierto"
                   }
               ]
 }
