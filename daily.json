@@ -1,37 +1,15 @@
 {
-    "fecha":  "04/12",
+    "fecha":  "05/12",
     "picks":  [
                   {
-                      "hora":  "10:15 am",
+                      "hora":  "9:30 am",
                       "deporte":  "Fútbol",
-                      "liga":  "Pro League",
-                      "partido":  "Al-Ahli – Al Faisaly",
+                      "liga":  "Bundesliga",
+                      "partido":  "FC Augsburg – 1. FC Köln",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.40",
+                      "cuota":  "1.44",
                       "stake":  "1",
                       "prob":  "66",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "hora":  "12:30 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Pro League",
-                      "partido":  "Al-Nassr – Al-Qadsiah",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.40",
-                      "stake":  "1",
-                      "prob":  "66",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "hora":  "7:00 pm",
-                      "deporte":  "NBA",
-                      "liga":  "NBA",
-                      "partido":  "Atlanta Hawks – Philadelphia 76ers",
-                      "pick":  "Atlanta Hawks +1,5 (hándicap)",
-                      "cuota":  "1.88",
-                      "stake":  "1",
-                      "prob":  "62",
                       "estado":  "abierto"
                   }
               ]
