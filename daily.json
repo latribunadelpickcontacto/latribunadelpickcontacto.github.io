@@ -1,38 +1,16 @@
 {
-    "fecha":  "05/12",
+    "fecha":  "06/12",
     "picks":  [
                   {
-                      "hora":  "9:30 am",
+                      "hora":  "12:30 pm",
                       "deporte":  "Fútbol",
-                      "liga":  "Bundesliga",
-                      "partido":  "FC Augsburg – 1. FC Köln",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.44",
-                      "stake":  "1",
-                      "prob":  "66",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "hora":  "1:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Liga Portugal",
-                      "partido":  "Santa Clara – FC Porto",
+                      "liga":  "LaLiga 2",
+                      "partido":  "Sporting Gijón – Granada",
                       "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.30",
+                      "cuota":  "1.33",
                       "stake":  "1",
-                      "prob":  "72",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "hora":  "7:30 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "MLS",
-                      "partido":  "New England Revolution – Columbus Crew",
-                      "pick":  "Doble oportunidad 12 (no empate)",
-                      "cuota":  "1.30",
-                      "stake":  "1",
-                      "prob":  "72",
-                      "estado":  "ganado"
+                      "prob":  "71",
+                      "estado":  "abierto"
                   }
               ]
 }
