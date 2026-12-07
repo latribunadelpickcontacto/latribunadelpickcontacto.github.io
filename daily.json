@@ -1,27 +1,16 @@
 {
-    "fecha":  "06/12",
+    "fecha":  "07/12",
     "picks":  [
                   {
-                      "hora":  "12:30 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "LaLiga 2",
-                      "partido":  "Sporting Gijón – Granada",
-                      "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.33",
-                      "stake":  "1",
-                      "prob":  "71",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "hora":  "3:30 pm",
+                      "hora":  "3:15 pm",
                       "deporte":  "Fútbol",
                       "liga":  "Liga Portugal",
-                      "partido":  "Famalicão – Académico Viseu",
+                      "partido":  "Alverca – Moreirense",
                       "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.30",
+                      "cuota":  "1.35",
                       "stake":  "1",
                       "prob":  "72",
-                      "estado":  "ganado"
+                      "estado":  "abierto"
                   }
               ]
 }
