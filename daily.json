@@ -1,16 +1,38 @@
 {
-    "fecha":  "07/12",
+    "fecha":  "08/12",
     "picks":  [
                   {
-                      "hora":  "3:15 pm",
+                      "hora":  "6:30 am",
                       "deporte":  "Fútbol",
-                      "liga":  "Liga Portugal",
-                      "partido":  "Alverca – Moreirense",
-                      "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.35",
+                      "liga":  "Serie B Italia",
+                      "partido":  "Benevento – Padova",
+                      "pick":  "Menos de 3,5 goles",
+                      "cuota":  "1.42",
                       "stake":  "1",
-                      "prob":  "72",
-                      "estado":  "ganado"
+                      "prob":  "67",
+                      "estado":  "abierto"
+                  },
+                  {
+                      "hora":  "3:00 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "Champions League",
+                      "partido":  "Roma – Sporting CP",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.44",
+                      "stake":  "1",
+                      "prob":  "66",
+                      "estado":  "abierto"
+                  },
+                  {
+                      "hora":  "3:00 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "Champions League",
+                      "partido":  "Napoli – Club Brugge",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.44",
+                      "stake":  "1",
+                      "prob":  "65",
+                      "estado":  "abierto"
                   }
               ]
 }
