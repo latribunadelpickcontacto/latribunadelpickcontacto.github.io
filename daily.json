@@ -10,7 +10,7 @@
                       "cuota":  "1.44",
                       "stake":  "1",
                       "prob":  "67",
-                      "estado":  "abierto"
+                      "estado":  "ganado"
                   },
                   {
                       "hora":  "3:00 pm",
@@ -21,7 +21,7 @@
                       "cuota":  "1.45",
                       "stake":  "1",
                       "prob":  "66",
-                      "estado":  "abierto"
+                      "estado":  "ganado"
                   },
                   {
                       "hora":  "3:00 pm",
@@ -32,7 +32,7 @@
                       "cuota":  "1.45",
                       "stake":  "1",
                       "prob":  "66",
-                      "estado":  "abierto"
+                      "estado":  "perdido"
                   }
               ]
 }
