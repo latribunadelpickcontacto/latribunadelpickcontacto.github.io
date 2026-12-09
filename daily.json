@@ -1,38 +1,38 @@
 {
-    "fecha":  "08/12",
+    "fecha":  "09/12",
     "picks":  [
                   {
-                      "hora":  "6:30 am",
+                      "hora":  "3:00 pm",
                       "deporte":  "Fútbol",
-                      "liga":  "Serie B Italia",
-                      "partido":  "Benevento – Padova",
-                      "pick":  "Menos de 3,5 goles",
-                      "cuota":  "1.42",
+                      "liga":  "Champions League",
+                      "partido":  "RC Lens – Bodø/Glimt",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.44",
                       "stake":  "1",
                       "prob":  "67",
-                      "estado":  "perdido"
+                      "estado":  "abierto"
                   },
                   {
                       "hora":  "3:00 pm",
                       "deporte":  "Fútbol",
                       "liga":  "Champions League",
-                      "partido":  "Roma – Sporting CP",
+                      "partido":  "Borussia Dortmund – Inter",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.44",
+                      "cuota":  "1.45",
                       "stake":  "1",
                       "prob":  "66",
-                      "estado":  "perdido"
+                      "estado":  "abierto"
                   },
                   {
                       "hora":  "3:00 pm",
                       "deporte":  "Fútbol",
                       "liga":  "Champions League",
-                      "partido":  "Napoli – Club Brugge",
+                      "partido":  "PSV Eindhoven – Atlético Madrid",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.44",
+                      "cuota":  "1.45",
                       "stake":  "1",
-                      "prob":  "65",
-                      "estado":  "ganado"
+                      "prob":  "66",
+                      "estado":  "abierto"
                   }
               ]
 }
