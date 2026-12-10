@@ -1,38 +1,38 @@
 {
-    "fecha":  "09/12",
+    "fecha":  "10/12",
     "picks":  [
                   {
-                      "hora":  "3:00 pm",
+                      "hora":  "9:45 am",
                       "deporte":  "Fútbol",
-                      "liga":  "Champions League",
-                      "partido":  "RC Lens – Bodø/Glimt",
+                      "liga":  "Saudi Pro League",
+                      "partido":  "Al Faisaly – Al-Khaleej",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.44",
+                      "cuota":  "1.80",
                       "stake":  "1",
-                      "prob":  "67",
-                      "estado":  "ganado"
+                      "prob":  "52",
+                      "estado":  "abierto"
                   },
                   {
-                      "hora":  "3:00 pm",
+                      "hora":  "10:30 am",
                       "deporte":  "Fútbol",
-                      "liga":  "Champions League",
-                      "partido":  "Borussia Dortmund – Inter",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.45",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "FC Kairat Almaty – Universitatea Craiova",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.62",
                       "stake":  "1",
-                      "prob":  "66",
-                      "estado":  "ganado"
+                      "prob":  "57",
+                      "estado":  "abierto"
                   },
                   {
-                      "hora":  "3:00 pm",
+                      "hora":  "4:00 pm",
                       "deporte":  "Fútbol",
-                      "liga":  "Champions League",
-                      "partido":  "PSV Eindhoven – Atlético Madrid",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.45",
+                      "liga":  "Copa Chile",
+                      "partido":  "Colo-Colo – O\u0027Higgins",
+                      "pick":  "Córners: Menos de 10,5 en el partido",
+                      "cuota":  "1.85",
                       "stake":  "1",
-                      "prob":  "66",
-                      "estado":  "perdido"
+                      "prob":  "50",
+                      "estado":  "abierto"
                   }
               ]
 }
