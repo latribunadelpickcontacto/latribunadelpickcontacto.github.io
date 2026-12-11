@@ -365,7 +365,12 @@ document.addEventListener("DOMContentLoaded",function(){
 </script>
 <script>
 (function(){
-  var DEC={}, ps=[], idx=0;
+  var DEC={}, ps=[], idx=0, turno=null;
+  // Las fichas rotan solas cada 30 segundos; al tocar una, la cuenta vuelve a empezar
+  function rotar(){
+    clearInterval(turno);
+    turno=setInterval(function(){ if(ps.length>1){ idx=(idx+1)%ps.length; render(); } },30000);
+  }
   function g(i){return document.getElementById(i)}
   function en(t){
     return String(t).replace(/^M[aá]s de ([\d,\.]+) goles?/i,function(m,n){return "Over "+n.replace(",",".")+" goals"})
@@ -398,12 +403,12 @@ document.addEventListener("DOMContentLoaded",function(){
     var dots=g("pcDots"); dots.innerHTML="";
     if(ps.length>1){ ps.forEach(function(x,i){
       var bt=document.createElement("button"); bt.type="button"; bt.setAttribute("aria-label","Pick "+(i+1));
-      if(i===idx) bt.className="on"; if(x.reto) bt.className+=" dreto"; bt.onclick=function(){idx=i;render()}; dots.appendChild(bt);
+      if(i===idx) bt.className="on"; if(x.reto) bt.className+=" dreto"; bt.onclick=function(){idx=i;render();rotar()}; dots.appendChild(bt);
     }); }
   }
   try{
     fetch("daily.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
-      if(d&&d.picks&&d.picks.length){DEC=d;ps=d.picks;idx=ps.length-1;ps.forEach(function(x,i){if(x.reto)idx=i});igualar(); if(document.fonts) document.fonts.ready.then(igualar);}
+      if(d&&d.picks&&d.picks.length){DEC=d;ps=d.picks;idx=ps.length-1;ps.forEach(function(x,i){if(x.reto)idx=i});igualar();rotar(); if(document.fonts) document.fonts.ready.then(igualar);}
     }).catch(function(){});
     document.getElementById("bes").addEventListener("click",render);
     document.getElementById("ben").addEventListener("click",render);
