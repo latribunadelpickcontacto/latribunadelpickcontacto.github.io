@@ -10,7 +10,9 @@
                       "cuota":  "1.52",
                       "stake":  "1",
                       "prob":  "61",
-                      "estado":  "abierto"
+                      "estado":  "abierto",
+                      "reto":  true,
+                      "dia":  1
                   },
                   {
                       "hora":  "6:40 am",
@@ -21,7 +23,9 @@
                       "cuota":  "1.57",
                       "stake":  "1",
                       "prob":  "60",
-                      "estado":  "abierto"
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
                   },
                   {
                       "hora":  "11:00 pm",
@@ -32,7 +36,9 @@
                       "cuota":  "1.62",
                       "stake":  "1",
                       "prob":  "57",
-                      "estado":  "abierto"
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
                   }
               ]
 }
