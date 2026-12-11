@@ -2,49 +2,6 @@
     "fecha":  "13/12",
     "picks":  [
                   {
-                      "fecha":  "11/12",
-                      "hora":  "6:40 am",
-                      "deporte":  "Fútbol",
-                      "liga":  "Saudi Pro League",
-                      "partido":  "Al-Qadsiah – Al-Fateh",
-                      "pick":  "Menos de 4,5 goles",
-                      "cuota":  "1.57",
-                      "stake":  "1",
-                      "prob":  "60",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "hora":  "2:45 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Italia - Serie A",
-                      "partido":  "Udinese – Frosinone",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.52",
-                      "stake":  "1",
-                      "prob":  "61",
-                      "estado":  "abierto",
-                      "reto":  true,
-                      "dia":  1
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "hora":  "11:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "A-League Men",
-                      "partido":  "Auckland FC – Sydney FC",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.62",
-                      "stake":  "1",
-                      "prob":  "57",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "13/12",
                       "hora":  "1:00 pm",
                       "deporte":  "NFL",
                       "liga":  "NFL",
@@ -58,21 +15,6 @@
                       "dia":  0
                   },
                   {
-                      "fecha":  "13/12",
-                      "hora":  "1:00 pm",
-                      "deporte":  "NFL",
-                      "liga":  "NFL",
-                      "partido":  "New York Jets – Denver Broncos",
-                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
-                      "cuota":  "1.72",
-                      "stake":  "1",
-                      "prob":  "78",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "13/12",
                       "hora":  "4:25 pm",
                       "deporte":  "NFL",
                       "liga":  "NFL",
@@ -81,6 +23,19 @@
                       "cuota":  "1.65",
                       "stake":  "1",
                       "prob":  "77",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
+                  },
+                  {
+                      "hora":  "1:00 pm",
+                      "deporte":  "NFL",
+                      "liga":  "NFL",
+                      "partido":  "New York Jets – Denver Broncos",
+                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
+                      "cuota":  "1.72",
+                      "stake":  "1",
+                      "prob":  "78",
                       "estado":  "abierto",
                       "reto":  false,
                       "dia":  0
