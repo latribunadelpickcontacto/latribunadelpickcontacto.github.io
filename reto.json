@@ -1,0 +1,30 @@
+{
+    "inicio":  100000,
+    "meta":  5000000,
+    "acumulado":  152000,
+    "maximo":  152000,
+    "estado":  "en curso",
+    "rondas":  1,
+    "dias":  [
+                 {
+                     "dia":  1,
+                     "fecha":  "11/12",
+                     "partido":  "Udinese – Frosinone",
+                     "pick":  "Córners: Más de 9,5 en el partido",
+                     "cuota":  "1.52",
+                     "estado":  "ganado",
+                     "apuesta":  100000,
+                     "despues":  152000
+                 },
+                 {
+                     "dia":  2,
+                     "fecha":  "12/12",
+                     "partido":  "SC Paderborn 07 – SV Elversberg",
+                     "pick":  "Más de 2,5 goles",
+                     "cuota":  "1.52",
+                     "estado":  "abierto",
+                     "apuesta":  152000,
+                     "despues":  152000
+                 }
+             ]
+}
