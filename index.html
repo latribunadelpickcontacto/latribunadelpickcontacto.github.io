@@ -173,11 +173,7 @@
   }
   @media(prefers-reduced-motion:reduce){.xm-snow{display:none!important}}
   /* Tarjeta del pick del Reto Navideno */
-  .reto-head{display:none}
-  .pickcard.reto{background:linear-gradient(180deg,#7d1717 0%,#4a1512 38%,#0F3D2E 100%);border:2px solid #E5C77B;box-shadow:0 0 0 5px rgba(142,27,27,.55),0 0 45px rgba(229,199,123,.28),0 20px 60px rgba(0,0,0,.6);overflow:hidden}
-  .pickcard.reto .reto-head{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:138px;margin:-26px -26px 18px;padding-bottom:10px;background:linear-gradient(180deg,rgba(10,10,10,.15),rgba(74,21,18,.96)),url("navidad/reto.jpg") 78% 22%/cover;border-bottom:2px solid #E5C77B;text-align:center}
-  .reto-head b{font-family:var(--serif);font-size:1.75rem;color:#FFE08A;text-shadow:0 2px 10px rgba(0,0,0,.9);line-height:1.1}
-  .reto-head span{margin-top:6px;background:#8E1B1B;border:1px solid #E5C77B;border-radius:20px;padding:2px 14px;font-size:.8rem;font-weight:700;color:#fff;letter-spacing:.06em}
+  .pickcard.reto{background:linear-gradient(180deg,rgba(125,23,23,.80) 0%,rgba(74,21,18,.90) 45%,rgba(15,61,46,.96) 100%),url("navidad/reto.jpg") 78% 12%/cover;border-color:#E5C77B;box-shadow:0 0 0 4px rgba(142,27,27,.55),0 0 45px rgba(229,199,123,.28),0 20px 60px rgba(0,0,0,.6)}
   .pickcard.reto .tag{color:#FFE08A}
   .pickcard.reto .pc-pick{background:#8E1B1B;border-color:#E5C77B}
   .pickcard.reto .pc-grid>div{border-color:rgba(229,199,123,.6);background:rgba(0,0,0,.22)}
@@ -376,16 +372,21 @@ document.addEventListener("DOMContentLoaded",function(){
       .replace(/^Menos de ([\d,\.]+) goles?/i,function(m,n){return "Under "+n.replace(",",".")+" goals"});
   }
   function isEn(){return document.body.classList.contains("en")}
+  // Todas las tarjetas del carrusel toman la altura de la mas alta
+  function igualar(){
+    var c=document.getElementById("pc"), keep=idx, m=0;
+    c.style.boxSizing="border-box"; c.style.minHeight="";
+    for(var i=0;i<ps.length;i++){ idx=i; render(); if(c.offsetHeight>m) m=c.offsetHeight; }
+    idx=keep; render(); c.style.minHeight=m+"px";
+  }
+  window.addEventListener("resize",function(){ if(ps&&ps.length) igualar(); });
   function render(){
     var p=ps[idx]; if(!p) return;
-    var pc=g("pc"), rh=g("retoHead");
-    if(!rh){ rh=document.createElement("div"); rh.id="retoHead"; rh.className="reto-head"; pc.insertBefore(rh,pc.firstChild); }
-    pc.classList.toggle("reto",!!p.reto);
-    rh.innerHTML=p.reto?("<b>"+(isEn()?"Christmas Challenge":"Reto Navideño")+"</b><span>"+(isEn()?"DAY ":"DÍA ")+(parseInt(p.dia,10)||1)+"</span>"):"";
+    g("pc").classList.toggle("reto",!!p.reto);
     var d=DEC.fecha||"";
     g("pcTagEs").textContent="PICK GRATIS · "+d+" · "+p.hora;
     g("pcTagEn").textContent="FREE PICK · "+d+" · "+p.hora;
-    if(p.reto){ g("pcTagEs").textContent="PICK DEL RETO · "+d+" · "+p.hora; g("pcTagEn").textContent="CHALLENGE PICK · "+d+" · "+p.hora; }
+    if(p.reto){ var dr=parseInt(p.dia,10)||1; g("pcTagEs").textContent="\uD83C\uDF84 RETO D\u00cdA "+dr+" \u00b7 "+d+" \u00b7 "+p.hora; g("pcTagEn").textContent="\uD83C\uDF84 CHALLENGE DAY "+dr+" \u00b7 "+d+" \u00b7 "+p.hora; }
     g("pcMatch").textContent=p.partido;
     g("pcSub").textContent=String(p.liga||"").split(" - ").reverse().join(" · ");
     g("pcPickEs").textContent=p.pick; g("pcPickEn").textContent=en(p.pick);
@@ -402,7 +403,7 @@ document.addEventListener("DOMContentLoaded",function(){
   }
   try{
     fetch("daily.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
-      if(d&&d.picks&&d.picks.length){DEC=d;ps=d.picks;idx=ps.length-1;ps.forEach(function(x,i){if(x.reto)idx=i});render()}
+      if(d&&d.picks&&d.picks.length){DEC=d;ps=d.picks;idx=ps.length-1;ps.forEach(function(x,i){if(x.reto)idx=i});igualar(); if(document.fonts) document.fonts.ready.then(igualar);}
     }).catch(function(){});
     document.getElementById("bes").addEventListener("click",render);
     document.getElementById("ben").addEventListener("click",render);
