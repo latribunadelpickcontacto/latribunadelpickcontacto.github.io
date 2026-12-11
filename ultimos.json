@@ -1,6 +1,54 @@
 {
     "picks":  [
                   {
+                      "fecha":  "11/12",
+                      "liga":  "LaLiga",
+                      "partido":  "Elche – Sevilla",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.91",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "11/12",
+                      "liga":  "Italia - Serie A",
+                      "partido":  "Udinese – Frosinone",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "11/12",
+                      "liga":  "Bundesliga",
+                      "partido":  "Hamburger SV – FC Schalke 04",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.78",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "11/12",
+                      "liga":  "Saudi Pro League",
+                      "partido":  "Al-Kholood – Al-Hilal",
+                      "pick":  "Ambos equipos anotan: Sí",
+                      "cuota":  "1.88",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "11/12",
+                      "liga":  "Saudi Pro League",
+                      "partido":  "Al-Qadsiah – Al-Fateh",
+                      "pick":  "Menos de 4,5 goles",
+                      "cuota":  "1.57",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "11/12",
+                      "liga":  "A-League Men",
+                      "partido":  "Perth Glory – Melbourne City",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "1.62",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "10/12",
                       "liga":  "Copa Chile",
                       "partido":  "Colo-Colo – O\u0027Higgins",
@@ -83,58 +131,10 @@
                   {
                       "fecha":  "09/12",
                       "liga":  "Champions League",
-                      "partido":  "PSV Eindhoven – Atlético Madrid",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.45",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Champions League",
                       "partido":  "VfB Stuttgart – LOSC Lille",
                       "pick":  "Más de 2,5 goles",
                       "cuota":  "1.50",
                       "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Champions League",
-                      "partido":  "LASK – Fenerbahçe",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.47",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Champions League",
-                      "partido":  "RC Lens – Bodø/Glimt",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.44",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Champions League",
-                      "partido":  "Borussia Dortmund – Inter",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.45",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Champions League",
-                      "partido":  "Arsenal – Real Madrid",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.57",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Championship",
-                      "partido":  "Southampton – Burnley",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.60",
-                      "estado":  "ganado"
                   },
                   {
                       "fecha":  "09/12",
@@ -147,17 +147,17 @@
                   {
                       "fecha":  "09/12",
                       "liga":  "Champions League",
-                      "partido":  "ŠK Slovan Bratislava – Shakhtar Donetsk",
+                      "partido":  "LASK – Fenerbahçe",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.65",
+                      "cuota":  "1.47",
                       "estado":  "ganado"
                   },
                   {
                       "fecha":  "09/12",
                       "liga":  "Champions League",
-                      "partido":  "Real Betis – Como",
+                      "partido":  "PSV Eindhoven – Atlético Madrid",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.55",
+                      "cuota":  "1.45",
                       "estado":  "perdido"
                   }
               ]
