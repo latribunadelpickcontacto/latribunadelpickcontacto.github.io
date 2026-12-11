@@ -257,6 +257,14 @@ document.addEventListener("DOMContentLoaded",function(){
   <h2><span class="es">Cómo reportamos los resultados</span><span class="en">How we report results</span></h2>
   <p class="sub"><span class="es">Publicamos un balance semanal y un informe mensual en el canal, siempre con el mismo formato y mostrando lo que se da y lo que no.</span><span class="en">We publish a weekly balance and a monthly report in our channel, always in the same format and showing both wins and losses.</span></p>
   <div id="stats" hidden>
+    <style>.dp-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}.dp-tabs button{background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:12px;padding:11px 20px;font:700 .95rem var(--sans);cursor:pointer}.dp-tabs button.on{background:var(--acc);color:#0B0C0E;border-color:var(--acc)}</style>
+    <div class="dp-tabs" role="tablist">
+      <button type="button" data-d="todos" class="on"><span class="es">Todos</span><span class="en">All</span></button>
+      <button type="button" data-d="futbol">⚽ <span class="es">Fútbol</span><span class="en">Football</span></button>
+      <button type="button" data-d="nba">🏀 NBA</button>
+      <button type="button" data-d="nfl">🏈 NFL</button>
+    </div>
+    <p class="note" id="dpVacio" hidden style="margin:0 0 16px"><span class="es">Todavía no hay picks cerrados de este deporte. Aparecerán aquí apenas terminen los primeros partidos.</span><span class="en">No settled picks for this sport yet. They will show here as soon as the first games finish.</span></p>
     <div class="kpis" style="margin:0 0 20px">
       <div class="kpi"><b id="kA">–</b><span class="es">acierto en picks</span><span class="en">pick hit rate</span></div>
       <div class="kpi"><b id="kR">–</b><span class="es" id="kRl">recibido en picks desde el 11/11</span><span class="en" id="kRle">received from picks since 11/11</span></div>
@@ -289,9 +297,10 @@ document.addEventListener("DOMContentLoaded",function(){
       var R={ganado:["\u2705","Ganado","Won","#7fd18c"],perdido:["\u274C","Perdido","Lost","#e08585"],nulo:["\u2796","Nulo","Void","#c9c9c9"]};
       function celda(tr,txt){var td=document.createElement("td");if(txt!==undefined)td.textContent=txt;tr.appendChild(td);return td}
       function bi(el,es,en){[["es",es],["en",en]].forEach(function(x){var s=document.createElement("span");s.className=x[0];s.textContent=x[1];el.appendChild(s)})}
-      fetch("ultimos.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
-        if(!d||!d.picks||!d.picks.length)return;
-        var tb=document.querySelector("#ultTable tbody");
+      var todos=null;
+      function pintar(d){
+        var tb=document.querySelector("#ultTable tbody"); tb.innerHTML="";
+        if(!d||!d.picks||!d.picks.length){document.getElementById("ult").hidden=true;return}
         d.picks.forEach(function(p){
           var tr=document.createElement("tr"), r=R[p.estado]||R.nulo;
           celda(tr,p.fecha);
@@ -302,7 +311,9 @@ document.addEventListener("DOMContentLoaded",function(){
           tb.appendChild(tr);
         });
         document.getElementById("ult").hidden=false;
-      }).catch(function(){});
+      }
+      window.pintarUltimos=function(lista){pintar(lista?{picks:lista}:todos)};
+      fetch("ultimos.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){todos=d; var on=document.querySelector(".dp-tabs button.on"); if(on&&on.getAttribute("data-d")==="todos") pintar(d)}).catch(function(){});
     })();
     </script>
   </div>
@@ -506,7 +517,26 @@ document.addEventListener("DOMContentLoaded",function(){
     var nx=document.querySelector(".nextrep"); if(nx) nx.style.display="none";
   }
   try{
-    fetch("stats.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){ if(d&&d.dias&&d.dias.length){ST=d;render()} }).catch(function(){});
+    var ALL=null, DD=null, dep="todos";
+    function elegir(){
+      if(!ALL) return;
+      var x=dep==="todos"?null:(DD&&DD[dep]);
+      ST=x?{unidad:ALL.unidad,actualizado:ALL.actualizado,total:x.total,dias:x.dias,semanas:x.semanas,meses:x.meses}:ALL;
+      var vacio=!!x&&!x.dias.length;
+      document.getElementById("dpVacio").hidden=!vacio;
+      ["stChart","stTable","stLeg","stMas","stDl","stNote"].forEach(function(i){var e=document.getElementById(i); e.style.display=vacio?"none":""});
+      document.querySelector("#stats .kpis").style.display=vacio?"none":"";
+      document.querySelector("#stats .st-tabs").style.display=vacio?"none":"";
+      ["kB","kS"].forEach(function(i){document.getElementById(i).parentNode.style.display=x?"none":""});
+      render();
+      var wl=document.getElementById("kCl"); if(x&&wl) wl.textContent=wl.textContent.replace("semana actual","\u00faltima semana con picks");
+      if(window.pintarUltimos) window.pintarUltimos(x?x.ultimos:null);
+    }
+    fetch("stats.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){ if(d&&d.dias&&d.dias.length){ALL=d;elegir()} }).catch(function(){});
+    fetch("deportes.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){ DD=d; if(dep!=="todos") elegir() }).catch(function(){});
+    document.querySelectorAll(".dp-tabs button").forEach(function(b){b.onclick=function(){
+      var k=b.getAttribute("data-d"); if(k!=="todos"&&!DD) return;
+      dep=k; document.querySelectorAll(".dp-tabs button").forEach(function(y){y.classList.toggle("on",y===b)}); elegir()}});
     document.getElementById("stDl").onclick=function(){
       if(!ST) return;
       function build(){
