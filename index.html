@@ -274,6 +274,35 @@ document.addEventListener("DOMContentLoaded",function(){
     <p class="note" id="stMas" style="margin:10px 0 6px"><span class="es">La tabla muestra los 5 períodos más recientes. El historial completo (todos los días, semanas y meses) se descarga en Excel.</span><span class="en">The table shows the 5 most recent periods. The full history (all days, weeks and months) can be downloaded as Excel.</span></p>
     <button type="button" id="stDl" class="btn" style="margin:0 0 14px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer"><span class="es">&#11015; Descargar todos los datos (Excel)</span><span class="en">&#11015; Download all data (Excel)</span></button>
     <p class="note" id="stNote"></p>
+    <style>#ultTable td,#ultTable th{padding:8px 8px;font-size:.84rem;line-height:1.35}</style>
+    <div id="ult" hidden style="margin:26px 0 10px">
+      <h3 style="margin:0 0 10px"><span class="es">Últimos 20 picks</span><span class="en">Last 20 picks</span></h3>
+      <div class="tblwrap"><table id="ultTable">
+        <thead><tr><th><span class="es">Fecha</span><span class="en">Date</span></th><th><span class="es">Partido</span><span class="en">Match</span></th><th>Pick</th><th><span class="es">Cuota</span><span class="en">Odds</span></th><th><span class="es">Resultado</span><span class="en">Result</span></th></tr></thead>
+        <tbody></tbody>
+      </table></div>
+    </div>
+    <script>
+    (function(){
+      var R={ganado:["\u2705","Ganado","Won","#7fd18c"],perdido:["\u274C","Perdido","Lost","#e08585"],nulo:["\u2796","Nulo","Void","#c9c9c9"]};
+      function celda(tr,txt){var td=document.createElement("td");if(txt!==undefined)td.textContent=txt;tr.appendChild(td);return td}
+      function bi(el,es,en){[["es",es],["en",en]].forEach(function(x){var s=document.createElement("span");s.className=x[0];s.textContent=x[1];el.appendChild(s)})}
+      fetch("ultimos.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){
+        if(!d||!d.picks||!d.picks.length)return;
+        var tb=document.querySelector("#ultTable tbody");
+        d.picks.forEach(function(p){
+          var tr=document.createElement("tr"), r=R[p.estado]||R.nulo;
+          celda(tr,p.fecha);
+          var m=celda(tr,p.partido), l=document.createElement("small");
+          l.textContent=p.liga; l.style.display="block"; l.style.opacity=".65"; m.appendChild(l);
+          celda(tr,p.pick); celda(tr,p.cuota);
+          var c=celda(tr); c.style.color=r[3]; c.style.whiteSpace="nowrap"; c.appendChild(document.createTextNode(r[0]+" ")); bi(c,r[1],r[2]);
+          tb.appendChild(tr);
+        });
+        document.getElementById("ult").hidden=false;
+      }).catch(function(){});
+    })();
+    </script>
   </div>
   <div class="tblwrap"><table>
     <tr><th><span class="es">Indicador</span><span class="en">Metric</span></th><th><span class="es">Qué mide</span><span class="en">What it measures</span></th><th><span class="es">Frecuencia</span><span class="en">Frequency</span></th></tr>
@@ -295,7 +324,9 @@ document.addEventListener("DOMContentLoaded",function(){
     <div class="plan feat"><span class="badge">PRIVATE DESK</span><h3>VIP</h3><ul><li><span class="es">Todos los picks y combinadas del día</span><span class="en">All picks and parlays of the day</span></li><li><span class="es">Cuota, stake y resultado de cada uno</span><span class="en">Odds, stake and outcome of each</span></li><li><span class="es">La Soñadora del fin de semana, solo VIP</span><span class="en">Weekend long-shot slip, VIP only</span></li><li><span class="es">Soporte en menos de 24 horas</span><span class="en">Support within 24 hours</span></li></ul>
       <div class="price"><b><span class="es">Día</span><span class="en">Day</span></b><span>US$6 <i>· $20.000 COP</i></span></div>
       <div class="price"><b><span class="es">Semana (8 días)</span><span class="en">Week (8 days)</span></b><span>US$30 <i>· $100.000 COP</i></span></div>
-      <div class="price" style="margin-bottom:16px"><b><span class="es">Mes (30 días)</span><span class="en">Month (30 days)</span></b><span>US$90 <i>· $300.000 COP</i></span></div>
+      <div class="price" style="margin-bottom:6px"><b><span class="es">Mes (30 días)</span><span class="en">Month (30 days)</span></b><span id="mesValor">US$45 <i>· $150.000 COP</i></span></div>
+      <p class="note" id="mesPromo" style="margin:0 0 16px;color:#FFE08A"><span class="es">🎄 Precio de lanzamiento hasta el 31/12. Antes <s>$300.000</s>.</span><span class="en">🎄 Launch price until Dec 31. Was <s>$300,000</s>.</span></p>
+      <script>if(Date.now()>=Date.parse("2027-01-01T00:00:00-05:00")){document.getElementById("mesValor").innerHTML='US$90 <i>· $300.000 COP</i>';document.getElementById("mesPromo").remove();}</script>
       <a class="btn" href="https://t.me/LaTribunadelPick_Bot"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-3px;margin-right:8px"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.4-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.6 13.2 1.9 11.7c-1-.3-1-1 .2-1.5L20.5 3.1c.9-.3 1.6.2 1.4 1.2z"/></svg><span class="es">Suscribirme por el bot</span><span class="en">Subscribe via the bot</span></a>
       <p class="note"><span class="es">Referencia en dólares aproximada (1 US$ ≈ 3.300 COP). El cobro se hace en pesos colombianos con Bre-B, y el valor exacto en tu moneda depende de la tasa del día. No se renueva solo.</span><span class="en">Dollar amounts are approximate (US$1 ≈ COP 3,300). Billing is in Colombian pesos via Bre-B, and the exact amount in your currency depends on the day's exchange rate. Subscriptions do not renew automatically.</span></p></div>
   </div>
