@@ -2,6 +2,7 @@
     "fecha":  "11/12",
     "picks":  [
                   {
+                      "fecha":  "11/12",
                       "hora":  "2:45 pm",
                       "deporte":  "Fútbol",
                       "liga":  "Italia - Serie A",
@@ -15,6 +16,7 @@
                       "dia":  1
                   },
                   {
+                      "fecha":  "11/12",
                       "hora":  "6:40 am",
                       "deporte":  "Fútbol",
                       "liga":  "Saudi Pro League",
@@ -28,6 +30,7 @@
                       "dia":  0
                   },
                   {
+                      "fecha":  "11/12",
                       "hora":  "11:00 pm",
                       "deporte":  "Fútbol",
                       "liga":  "A-League Men",
