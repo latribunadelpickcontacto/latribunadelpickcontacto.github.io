@@ -1,38 +1,16 @@
 {
-    "fecha":  "10/12",
+    "fecha":  "11/12",
     "picks":  [
                   {
-                      "hora":  "9:45 am",
+                      "hora":  "2:45 pm",
                       "deporte":  "Fútbol",
-                      "liga":  "Saudi Pro League",
-                      "partido":  "Al Faisaly – Al-Khaleej",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.80",
+                      "liga":  "Italia - Serie A",
+                      "partido":  "Udinese – Frosinone",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "1.52",
                       "stake":  "1",
-                      "prob":  "52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "hora":  "10:30 am",
-                      "deporte":  "Fútbol",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "FC Kairat Almaty – Universitatea Craiova",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.62",
-                      "stake":  "1",
-                      "prob":  "57",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "hora":  "4:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Copa Chile",
-                      "partido":  "Colo-Colo – O\u0027Higgins",
-                      "pick":  "Córners: Menos de 10,5 en el partido",
-                      "cuota":  "1.85",
-                      "stake":  "1",
-                      "prob":  "50",
-                      "estado":  "ganado"
+                      "prob":  "61",
+                      "estado":  "abierto"
                   }
               ]
 }
