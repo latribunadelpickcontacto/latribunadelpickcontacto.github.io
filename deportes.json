@@ -1,12 +1,12 @@
 {
     "futbol":  {
                    "total":  {
-                                 "pn":  250,
-                                 "pg":  174,
-                                 "pp":  76,
-                                 "pa":  25000000,
-                                 "pgan":  7345000,
-                                 "pper":  7600000,
+                                 "pn":  257,
+                                 "pg":  180,
+                                 "pp":  77,
+                                 "pa":  25700000,
+                                 "pgan":  7824000,
+                                 "pper":  7700000,
                                  "cn":  0,
                                  "cg":  0,
                                  "cp":  0,
@@ -19,13 +19,13 @@
                                  "sa":  0,
                                  "sgan":  0,
                                  "sper":  0,
-                                 "prec":  24745000,
+                                 "prec":  25824000,
                                  "crec":  0,
                                  "srec":  0,
-                                 "netoP":  -255000,
+                                 "netoP":  124000,
                                  "netoC":  0,
                                  "netoS":  0,
-                                 "neto":  -255000
+                                 "neto":  124000
                              },
                    "dias":  [
                                 {
@@ -225,6 +225,34 @@
                                     "neto":  -133000
                                 },
                                 {
+                                    "k":  "2026-11-25",
+                                    "pn":  8,
+                                    "pg":  7,
+                                    "pp":  1,
+                                    "pa":  800000,
+                                    "pgan":  234000,
+                                    "pper":  100000,
+                                    "cn":  0,
+                                    "cg":  0,
+                                    "cp":  0,
+                                    "ca":  0,
+                                    "cgan":  0,
+                                    "cper":  0,
+                                    "sn":  0,
+                                    "sg":  0,
+                                    "sp":  0,
+                                    "sa":  0,
+                                    "sgan":  0,
+                                    "sper":  0,
+                                    "prec":  934000,
+                                    "crec":  0,
+                                    "srec":  0,
+                                    "netoP":  134000,
+                                    "netoC":  0,
+                                    "netoS":  0,
+                                    "neto":  134000
+                                },
+                                {
                                     "k":  "2026-12-10",
                                     "pn":  6,
                                     "pg":  4,
@@ -309,40 +337,12 @@
                                     "neto":  100000
                                 },
                                 {
-                                    "k":  "2026-11-19",
-                                    "pn":  5,
-                                    "pg":  2,
-                                    "pp":  3,
-                                    "pa":  500000,
-                                    "pgan":  73000,
-                                    "pper":  300000,
-                                    "cn":  0,
-                                    "cg":  0,
-                                    "cp":  0,
-                                    "ca":  0,
-                                    "cgan":  0,
-                                    "cper":  0,
-                                    "sn":  0,
-                                    "sg":  0,
-                                    "sp":  0,
-                                    "sa":  0,
-                                    "sgan":  0,
-                                    "sper":  0,
-                                    "prec":  273000,
-                                    "crec":  0,
-                                    "srec":  0,
-                                    "netoP":  -227000,
-                                    "netoC":  0,
-                                    "netoS":  0,
-                                    "neto":  -227000
-                                },
-                                {
-                                    "k":  "2026-11-25",
-                                    "pn":  8,
-                                    "pg":  7,
+                                    "k":  "2026-12-12",
+                                    "pn":  7,
+                                    "pg":  6,
                                     "pp":  1,
-                                    "pa":  800000,
-                                    "pgan":  234000,
+                                    "pa":  700000,
+                                    "pgan":  479000,
                                     "pper":  100000,
                                     "cn":  0,
                                     "cg":  0,
@@ -356,13 +356,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  934000,
+                                    "prec":  1079000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  134000,
+                                    "netoP":  379000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  134000
+                                    "neto":  379000
                                 },
                                 {
                                     "k":  "2026-11-29",
@@ -421,13 +421,13 @@
                                     "neto":  6000
                                 },
                                 {
-                                    "k":  "2026-12-03",
-                                    "pn":  2,
-                                    "pg":  0,
-                                    "pp":  2,
-                                    "pa":  200000,
-                                    "pgan":  0,
-                                    "pper":  200000,
+                                    "k":  "2026-11-19",
+                                    "pn":  5,
+                                    "pg":  2,
+                                    "pp":  3,
+                                    "pa":  500000,
+                                    "pgan":  73000,
+                                    "pper":  300000,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -440,13 +440,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  0,
+                                    "prec":  273000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  -200000,
+                                    "netoP":  -227000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  -200000
+                                    "neto":  -227000
                                 },
                                 {
                                     "k":  "2026-11-15",
@@ -645,13 +645,13 @@
                                     "neto":  -68000
                                 },
                                 {
-                                    "k":  "2026-11-12",
-                                    "pn":  6,
-                                    "pg":  6,
-                                    "pp":  0,
-                                    "pa":  600000,
-                                    "pgan":  233000,
-                                    "pper":  0,
+                                    "k":  "2026-12-09",
+                                    "pn":  14,
+                                    "pg":  8,
+                                    "pp":  6,
+                                    "pa":  1400000,
+                                    "pgan":  414000,
+                                    "pper":  600000,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -664,13 +664,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  833000,
+                                    "prec":  1214000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  233000,
+                                    "netoP":  -186000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  233000
+                                    "neto":  -186000
                                 },
                                 {
                                     "k":  "2026-11-16",
@@ -729,13 +729,13 @@
                                     "neto":  269000
                                 },
                                 {
-                                    "k":  "2026-12-05",
-                                    "pn":  8,
-                                    "pg":  4,
-                                    "pp":  4,
-                                    "pa":  800000,
-                                    "pgan":  133000,
-                                    "pper":  400000,
+                                    "k":  "2026-12-03",
+                                    "pn":  2,
+                                    "pg":  0,
+                                    "pp":  2,
+                                    "pa":  200000,
+                                    "pgan":  0,
+                                    "pper":  200000,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -748,22 +748,22 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  533000,
+                                    "prec":  0,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  -267000,
+                                    "netoP":  -200000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  -267000
+                                    "neto":  -200000
                                 },
                                 {
-                                    "k":  "2026-12-09",
-                                    "pn":  14,
-                                    "pg":  8,
-                                    "pp":  6,
-                                    "pa":  1400000,
-                                    "pgan":  414000,
-                                    "pper":  600000,
+                                    "k":  "2026-11-12",
+                                    "pn":  6,
+                                    "pg":  6,
+                                    "pp":  0,
+                                    "pa":  600000,
+                                    "pgan":  233000,
+                                    "pper":  0,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -776,13 +776,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  1214000,
+                                    "prec":  833000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  -186000,
+                                    "netoP":  233000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  -186000
+                                    "neto":  233000
                                 },
                                 {
                                     "k":  "2026-11-11",
@@ -839,6 +839,34 @@
                                     "netoC":  0,
                                     "netoS":  0,
                                     "neto":  220000
+                                },
+                                {
+                                    "k":  "2026-12-05",
+                                    "pn":  8,
+                                    "pg":  4,
+                                    "pp":  4,
+                                    "pa":  800000,
+                                    "pgan":  133000,
+                                    "pper":  400000,
+                                    "cn":  0,
+                                    "cg":  0,
+                                    "cp":  0,
+                                    "ca":  0,
+                                    "cgan":  0,
+                                    "cper":  0,
+                                    "sn":  0,
+                                    "sg":  0,
+                                    "sp":  0,
+                                    "sa":  0,
+                                    "sgan":  0,
+                                    "sper":  0,
+                                    "prec":  533000,
+                                    "crec":  0,
+                                    "srec":  0,
+                                    "netoP":  -267000,
+                                    "netoC":  0,
+                                    "netoS":  0,
+                                    "neto":  -267000
                                 }
                             ],
                    "semanas":  [
@@ -900,12 +928,12 @@
                                    },
                                    {
                                        "k":  "2026-12-07",
-                                       "pn":  38,
-                                       "pg":  24,
-                                       "pp":  14,
-                                       "pa":  3800000,
-                                       "pgan":  1393000,
-                                       "pper":  1400000,
+                                       "pn":  45,
+                                       "pg":  30,
+                                       "pp":  15,
+                                       "pa":  4500000,
+                                       "pgan":  1872000,
+                                       "pper":  1500000,
                                        "cn":  0,
                                        "cg":  0,
                                        "cp":  0,
@@ -918,13 +946,13 @@
                                        "sa":  0,
                                        "sgan":  0,
                                        "sper":  0,
-                                       "prec":  3793000,
+                                       "prec":  4872000,
                                        "crec":  0,
                                        "srec":  0,
-                                       "netoP":  -7000,
+                                       "netoP":  372000,
                                        "netoC":  0,
                                        "netoS":  0,
-                                       "neto":  -7000
+                                       "neto":  372000
                                    },
                                    {
                                        "k":  "2026-11-09",
@@ -986,12 +1014,12 @@
                    "meses":  [
                                  {
                                      "k":  "2026-12",
-                                     "pn":  68,
-                                     "pg":  42,
-                                     "pp":  26,
-                                     "pa":  6800000,
-                                     "pgan":  2127000,
-                                     "pper":  2600000,
+                                     "pn":  75,
+                                     "pg":  48,
+                                     "pp":  27,
+                                     "pa":  7500000,
+                                     "pgan":  2606000,
+                                     "pper":  2700000,
                                      "cn":  0,
                                      "cg":  0,
                                      "cp":  0,
@@ -1004,13 +1032,13 @@
                                      "sa":  0,
                                      "sgan":  0,
                                      "sper":  0,
-                                     "prec":  6327000,
+                                     "prec":  7406000,
                                      "crec":  0,
                                      "srec":  0,
-                                     "netoP":  -473000,
+                                     "netoP":  -94000,
                                      "netoC":  0,
                                      "netoS":  0,
-                                     "neto":  -473000
+                                     "neto":  -94000
                                  },
                                  {
                                      "k":  "2026-11",
@@ -1042,6 +1070,62 @@
                                  }
                              ],
                    "ultimos":  [
+                                   {
+                                       "fecha":  "12/12",
+                                       "liga":  "Serie B",
+                                       "partido":  "Sampdoria – Vicenza",
+                                       "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                                       "cuota":  "1.67",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "12/12",
+                                       "liga":  "LaLiga",
+                                       "partido":  "Málaga – FC Barcelona",
+                                       "pick":  "Ambos equipos anotan: Sí",
+                                       "cuota":  "1.80",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "12/12",
+                                       "liga":  "Championship",
+                                       "partido":  "Sheffield United – Burnley",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "1.91",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "12/12",
+                                       "liga":  "Alemania - Bundesliga",
+                                       "partido":  "SC Paderborn 07 – SV Elversberg",
+                                       "pick":  "Más de 2,5 goles",
+                                       "cuota":  "1.52",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "12/12",
+                                       "liga":  "Bundesliga",
+                                       "partido":  "Borussia Dortmund – FC Augsburg",
+                                       "pick":  "Tarjetas: Más de 3,5 en el partido",
+                                       "cuota":  "2.20",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "12/12",
+                                       "liga":  "Serie B",
+                                       "partido":  "Mantova – Benevento",
+                                       "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                                       "cuota":  "1.73",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "12/12",
+                                       "liga":  "Segunda División",
+                                       "partido":  "Leganés – AD Ceuta FC",
+                                       "pick":  "Más de 2,5 goles",
+                                       "cuota":  "1.80",
+                                       "estado":  "ganado"
+                                   },
                                    {
                                        "fecha":  "11/12",
                                        "liga":  "A-League Men",
@@ -1145,62 +1229,6 @@
                                        "pick":  "Tarjetas: Menos de 5,5 en el partido",
                                        "cuota":  "1.62",
                                        "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "10/12",
-                                       "liga":  "Saudi Pro League",
-                                       "partido":  "Al Faisaly – Al-Khaleej",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.80",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "09/12",
-                                       "liga":  "Colombia - Primera A",
-                                       "partido":  "Atlético Nacional – Once Caldas",
-                                       "pick":  "Atlético Nacional gana",
-                                       "cuota":  "1.78",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "09/12",
-                                       "liga":  "Colombia - Primera A",
-                                       "partido":  "Independiente Santa Fe – Independiente Medellín",
-                                       "pick":  "Ambos anotan: Sí",
-                                       "cuota":  "1.62",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "09/12",
-                                       "liga":  "Amistoso internacional",
-                                       "partido":  "Perú – Panamá",
-                                       "pick":  "Menos de 3,5 goles",
-                                       "cuota":  "1.37",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "09/12",
-                                       "liga":  "Chile - Liga de Ascenso",
-                                       "partido":  "CD Antofagasta – San Luis de Quillota",
-                                       "pick":  "Más de 1,5 goles",
-                                       "cuota":  "1.34",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "09/12",
-                                       "liga":  "Champions League",
-                                       "partido":  "PSV Eindhoven – Atlético Madrid",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.45",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "09/12",
-                                       "liga":  "Champions League",
-                                       "partido":  "VfB Stuttgart – LOSC Lille",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.50",
-                                       "estado":  "perdido"
                                    }
                                ]
                },
