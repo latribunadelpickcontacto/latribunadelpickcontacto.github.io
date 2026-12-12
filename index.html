@@ -121,6 +121,7 @@
   .pc-match{font-family:var(--serif);font-size:1.6rem;font-weight:700;margin:10px 0 2px;line-height:1.2}
   .pc-sub{color:var(--mut);font-size:.9rem}
   .pc-pick{margin:18px 0;padding:14px 16px;border:1px solid var(--line);border-radius:10px;font-size:1.15rem;font-weight:600;background:rgba(255,255,255,.02)}
+  .pickcard.sona .pc-pick{white-space:pre-line;font-size:.86rem;line-height:1.45;font-weight:500;margin:12px 0}.pickcard.sona .pc-grid b{font-size:1.35rem}
   .pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
   .pc-grid div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
   .pc-grid small{display:block;color:var(--mut);font-size:.72rem;letter-spacing:1.4px}
@@ -467,15 +468,17 @@ document.addEventListener("DOMContentLoaded",function(){
   window.addEventListener("resize",function(){ if(ps&&ps.length) igualar(); });
   function render(){
     var p=ps[idx]; if(!p) return;
-    g("pc").classList.toggle("reto",!!p.reto);
+    g("pc").classList.toggle("reto",!!p.reto); g("pc").classList.toggle("sona",!!p.sonadora);
     var d=p.fecha||DEC.fecha||"";
     g("pcTagEs").textContent="PICK GRATIS · "+d+" · "+p.hora;
     g("pcTagEn").textContent="FREE PICK · "+d+" · "+p.hora;
     if(p.reto){ var dr=parseInt(p.dia,10)||1; g("pcTagEs").textContent="\uD83C\uDF84 RETO D\u00cdA "+dr+" \u00b7 "+d+" \u00b7 "+p.hora; g("pcTagEn").textContent="\uD83C\uDF84 CHALLENGE DAY "+dr+" \u00b7 "+d+" \u00b7 "+p.hora; }
+    if(p.sonadora){ g("pcTagEs").textContent="\uD83C\uDF1F LA SO\u00d1ADORA GRATIS \u00b7 "+d+" \u00b7 "+p.hora; g("pcTagEn").textContent="\uD83C\uDF1F FREE DREAM PARLAY \u00b7 "+d+" \u00b7 "+p.hora; }
     g("pcMatch").textContent=p.partido;
     g("pcSub").textContent=String(p.liga||"").split(" - ").reverse().join(" · ");
     g("pcPickEs").textContent=p.pick; g("pcPickEn").textContent=en(p.pick);
-    g("pcOdds").textContent=p.cuota; g("pcStake").textContent="1"; g("pcProb").textContent=p.prob?p.prob+"%":"-";
+    g("pcOdds").textContent=p.cuota; g("pcStake").textContent=p.sonadora?String(p.stake).replace(".",","):"1"; g("pcProb").textContent=p.sonadora?p.recibe:(p.prob?p.prob+"%":"-");
+    var lp=g("pcProb").parentNode.querySelector("small"); if(lp) lp.innerHTML=p.sonadora?'<span class="es">CON $100.000</span><span class="en">ON $100,000</span>':"PROB.";
     var s=g("pcState"); s.className="pc-state"; s.textContent="";
     if(p.estado==="ganado"){s.className="pc-state ok";s.textContent=isEn()?"WON":"GANADO"}
     else if(p.estado==="perdido"){s.className="pc-state no";s.textContent=isEn()?"MISSED":"NO SE DIO"}
