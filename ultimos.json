@@ -1,6 +1,62 @@
 {
     "picks":  [
                   {
+                      "fecha":  "12/12",
+                      "liga":  "Serie B",
+                      "partido":  "Sampdoria – Vicenza",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.67",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "LaLiga",
+                      "partido":  "Málaga – FC Barcelona",
+                      "pick":  "Ambos equipos anotan: Sí",
+                      "cuota":  "1.80",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Championship",
+                      "partido":  "Sheffield United – Burnley",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "1.91",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Bundesliga",
+                      "partido":  "Borussia Dortmund – FC Augsburg",
+                      "pick":  "Tarjetas: Más de 3,5 en el partido",
+                      "cuota":  "2.20",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "SC Paderborn 07 – SV Elversberg",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Serie B",
+                      "partido":  "Mantova – Benevento",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.73",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Segunda División",
+                      "partido":  "Leganés – AD Ceuta FC",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.80",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "11/12",
                       "liga":  "A-League Men",
                       "partido":  "Auckland FC – Sydney FC",
@@ -12,17 +68,17 @@
                       "fecha":  "11/12",
                       "liga":  "NBA",
                       "partido":  "Boston Celtics – San Antonio Spurs",
-                      "pick":  "Neemias Queta – Más de 16,5 puntos, rebotes y asistencias",
-                      "cuota":  "1.57",
-                      "estado":  "perdido"
+                      "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
+                      "cuota":  "1.75",
+                      "estado":  "ganado"
                   },
                   {
                       "fecha":  "11/12",
                       "liga":  "NBA",
                       "partido":  "Boston Celtics – San Antonio Spurs",
-                      "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
-                      "cuota":  "1.75",
-                      "estado":  "ganado"
+                      "pick":  "Neemias Queta – Más de 16,5 puntos, rebotes y asistencias",
+                      "cuota":  "1.57",
+                      "estado":  "perdido"
                   },
                   {
                       "fecha":  "11/12",
@@ -103,62 +159,6 @@
                       "pick":  "Córners: Más de 9,5 en el partido",
                       "cuota":  "1.93",
                       "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "10/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "SC Freiburg – Panathinaikos FC",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.87",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "10/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "FC Kairat Almaty – Universitatea Craiova",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.62",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "10/12",
-                      "liga":  "Saudi Pro League",
-                      "partido":  "Al Faisaly – Al-Khaleej",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.80",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Colombia - Primera A",
-                      "partido":  "Atlético Nacional – Once Caldas",
-                      "pick":  "Atlético Nacional gana",
-                      "cuota":  "1.78",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Colombia - Primera A",
-                      "partido":  "Independiente Santa Fe – Independiente Medellín",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.62",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Amistoso internacional",
-                      "partido":  "Perú – Panamá",
-                      "pick":  "Menos de 3,5 goles",
-                      "cuota":  "1.37",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "09/12",
-                      "liga":  "Chile - Liga de Ascenso",
-                      "partido":  "CD Antofagasta – San Luis de Quillota",
-                      "pick":  "Más de 1,5 goles",
-                      "cuota":  "1.34",
-                      "estado":  "ganado"
                   }
               ]
 }
