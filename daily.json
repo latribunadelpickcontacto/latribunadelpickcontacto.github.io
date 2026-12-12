@@ -1,6 +1,22 @@
 {
-    "fecha":  "13/12",
+    "fecha":  "12/12",
     "picks":  [
+                  {
+                      "fecha":  "12/12",
+                      "hora":  "9:00 am",
+                      "deporte":  "Soñadora",
+                      "liga":  "Combinada de cuota alta",
+                      "partido":  "La Soñadora · 4 picks",
+                      "pick":  "Málaga – FC Barcelona: Ambos equipos anotan: Sí\nMantova – Benevento: Tarjetas: Menos de 5,5 en el partido\nSheffield United – Burnley: Tarjetas: Menos de 4,5 en el partido\nBorussia Dortmund – FC Augsburg: Tarjetas: Más de 3,5 en el partido",
+                      "cuota":  "13.09",
+                      "stake":  "0.5",
+                      "prob":  "",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0,
+                      "sonadora":  true,
+                      "recibe":  "$1.309.000"
+                  },
                   {
                       "fecha":  "12/12",
                       "hora":  "9:00 am",
@@ -53,48 +69,6 @@
                       "cuota":  "1.91",
                       "stake":  "1",
                       "prob":  "48",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "hora":  "1:00 pm",
-                      "deporte":  "NFL",
-                      "liga":  "NFL",
-                      "partido":  "Miami Dolphins – Chicago Bears",
-                      "pick":  "Rome Odunze – 40 o más yardas de recepción",
-                      "cuota":  "1.52",
-                      "stake":  "1",
-                      "prob":  "86",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "hora":  "1:00 pm",
-                      "deporte":  "NFL",
-                      "liga":  "NFL",
-                      "partido":  "New York Jets – Denver Broncos",
-                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
-                      "cuota":  "1.72",
-                      "stake":  "1",
-                      "prob":  "78",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "hora":  "4:25 pm",
-                      "deporte":  "NFL",
-                      "liga":  "NFL",
-                      "partido":  "San Francisco 49ers – Los Angeles Rams",
-                      "pick":  "Christian McCaffrey – Anota touchdown",
-                      "cuota":  "1.65",
-                      "stake":  "1",
-                      "prob":  "77",
                       "estado":  "abierto",
                       "reto":  false,
                       "dia":  0
