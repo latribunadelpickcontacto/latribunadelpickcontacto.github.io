@@ -284,6 +284,31 @@ document.addEventListener("DOMContentLoaded",function(){
       <div class="kpi"><b id="kB">–</b><span class="es">combinadas (aparte)</span><span class="en">parlays (separate)</span></div>
       <div class="kpi"><b id="kS">–</b><span class="es">soñadoras (aparte)</span><span class="en">dream parlays (separate)</span></div>
     </div>
+    <style>
+    #ult{margin:0 0 26px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px}
+    #ult .u-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 4px}
+    #ult .u-head h3{margin:0;font-size:1.25rem}
+    #ult .u-big{font:700 1.7rem var(--sans);color:var(--acc)}
+    #ult .u-sub{margin:0 0 14px;font-size:.88rem;opacity:.8}
+    #ult .u-dots{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}
+    #ult .u-dots i{flex:1 1 0;min-width:22px;max-width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;color:#0B0C0E}
+    #ult .u-dots i.g{background:linear-gradient(180deg,#E5C77B,#C5A059)}#ult .u-dots i.p{background:#8f4a4a;color:#fff}#ult .u-dots i.n{background:#555;color:#fff}
+    #ult .u-bar{height:10px;border-radius:6px;background:#8f4a4a;overflow:hidden;margin:0 0 16px}#ult .u-bar b{display:block;height:100%;background:linear-gradient(90deg,#C5A059,#E5C77B)}
+    #ult .u-list{display:grid;gap:8px;margin:0 0 12px}
+    #ult .u-it{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;background:rgba(255,255,255,.04);border-left:5px solid #555}
+    #ult .u-it.g{border-left-color:#C5A059}#ult .u-it.p{border-left-color:#8f4a4a}
+    #ult .u-ic{font-size:1.3rem}
+    #ult .u-t{font-weight:600;font-size:.95rem;line-height:1.3}#ult .u-t small{display:block;font-weight:400;opacity:.65;font-size:.78rem;margin-top:2px}
+    #ult .u-r{text-align:right;white-space:nowrap;font-size:.85rem}#ult .u-r b{display:block;font-size:1.05rem}
+    #ult .u-more{margin:0 0 10px;font-size:.82rem;opacity:.7}
+    </style>
+    <div id="ult" hidden>
+      <div class="u-head"><h3><span class="es">Últimos 20 picks</span><span class="en">Last 20 picks</span></h3><span class="u-big" id="uBig"></span></div>
+      <p class="u-sub" id="uSub"></p>
+      <div class="u-dots" id="uDots"></div>
+      <div class="u-bar"><b id="uFill"></b></div>
+      <div class="u-list" id="uList"></div>
+    </div>
     <div class="st-tabs" role="tablist">
       <button type="button" data-v="dias" class="on"><span class="es">Por día</span><span class="en">By day</span></button>
       <button type="button" data-v="semanas"><span class="es">Por semana</span><span class="en">By week</span></button>
@@ -291,18 +316,9 @@ document.addEventListener("DOMContentLoaded",function(){
     </div>
     <p class="note" id="stLeg" style="margin:0 0 8px"><span class="es"><b style="color:#C5A059">&#9632;</b> ganados · <b style="color:#8f4a4a">&#9632;</b> perdidos · la altura es la cantidad de picks jugados · arriba: ganados/jugados · abajo: neto de picks del día (en miles de pesos)</span><span class="en"><b style="color:#C5A059">&#9632;</b> won · <b style="color:#8f4a4a">&#9632;</b> lost · bar height = picks played · top: won/played · bottom: net of the day (thousands of pesos)</span></p>
     <div id="stChart" class="st-chart" aria-hidden="true"></div>
-    <div class="tblwrap"><table id="stTable"></table></div>
-    <p class="note" id="stMas" style="margin:10px 0 6px"><span class="es">La tabla muestra los 5 períodos más recientes. El historial completo (todos los días, semanas y meses) se descarga en Excel.</span><span class="en">The table shows the 5 most recent periods. The full history (all days, weeks and months) can be downloaded as Excel.</span></p>
+    <p class="note" id="stMas" style="margin:10px 0 6px"><span class="es">El detalle completo de cada día, semana y mes, con ganados, perdidos, apostado, recibido y neto, se descarga en Excel.</span><span class="en">The full detail of every day, week and month, with wins, losses, staked, received and net, can be downloaded as Excel.</span></p>
     <button type="button" id="stDl" class="btn" style="margin:0 0 14px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:inherit;cursor:pointer"><span class="es">&#11015; Descargar todos los datos (Excel)</span><span class="en">&#11015; Download all data (Excel)</span></button>
     <p class="note" id="stNote"></p>
-    <style>#ultTable td,#ultTable th{padding:8px 8px;font-size:.84rem;line-height:1.35}</style>
-    <div id="ult" hidden style="margin:26px 0 10px">
-      <h3 style="margin:0 0 10px"><span class="es">Últimos 20 picks</span><span class="en">Last 20 picks</span></h3>
-      <div class="tblwrap"><table id="ultTable">
-        <thead><tr><th><span class="es">Fecha</span><span class="en">Date</span></th><th><span class="es">Partido</span><span class="en">Match</span></th><th>Pick</th><th><span class="es">Cuota</span><span class="en">Odds</span></th><th><span class="es">Resultado</span><span class="en">Result</span></th></tr></thead>
-        <tbody></tbody>
-      </table></div>
-    </div>
     <script>
     (function(){
       var R={ganado:["\u2705","Ganado","Won","#7fd18c"],perdido:["\u274C","Perdido","Lost","#e08585"],nulo:["\u2796","Nulo","Void","#c9c9c9"]};
@@ -310,18 +326,26 @@ document.addEventListener("DOMContentLoaded",function(){
       function bi(el,es,en){[["es",es],["en",en]].forEach(function(x){var s=document.createElement("span");s.className=x[0];s.textContent=x[1];el.appendChild(s)})}
       var todos=null;
       function pintar(d){
-        var tb=document.querySelector("#ultTable tbody"); tb.innerHTML="";
-        if(!d||!d.picks||!d.picks.length){document.getElementById("ult").hidden=true;return}
-        d.picks.forEach(function(p){
-          var tr=document.createElement("tr"), r=R[p.estado]||R.nulo;
-          celda(tr,p.fecha);
-          var m=celda(tr,p.partido), l=document.createElement("small");
-          l.textContent=p.liga; l.style.display="block"; l.style.opacity=".65"; m.appendChild(l);
-          celda(tr,p.pick); celda(tr,p.cuota);
-          var c=celda(tr); c.style.color=r[3]; c.style.whiteSpace="nowrap"; c.appendChild(document.createTextNode(r[0]+" ")); bi(c,r[1],r[2]);
-          tb.appendChild(tr);
+        var box=document.getElementById("ult");
+        if(!d||!d.picks||!d.picks.length){box.hidden=true;return}
+        var L=d.picks, en=document.documentElement.lang==="en"||document.body.classList.contains("en");
+        var g=L.filter(function(p){return p.estado==="ganado"}).length, pe=L.filter(function(p){return p.estado==="perdido"}).length, jug=g+pe;
+        document.getElementById("uBig").textContent=(jug?Math.round(g*100/jug):0)+"%";
+        var rach=0; for(var i=0;i<L.length;i++){if(L[i].estado==="ganado")rach++; else if(L[i].estado==="perdido")break}
+        document.getElementById("uSub").textContent=g+" ganados de "+jug+" cerrados"+(rach>1?" · racha actual: "+rach+" seguidos":"");
+        document.getElementById("uFill").style.width=(jug?g*100/jug:0)+"%";
+        var dots=document.getElementById("uDots"); dots.innerHTML="";
+        L.slice().reverse().forEach(function(p){var i=document.createElement("i"); i.className=p.estado==="ganado"?"g":p.estado==="perdido"?"p":"n"; i.textContent=p.estado==="ganado"?"\u2713":p.estado==="perdido"?"\u2715":"\u2013"; i.title=p.fecha+" · "+p.partido+" · "+p.pick; dots.appendChild(i)});
+        var ls=document.getElementById("uList"); ls.innerHTML="";
+        L.forEach(function(p){
+          var r=R[p.estado]||R.nulo, it=document.createElement("div"); it.className="u-it "+(p.estado==="ganado"?"g":p.estado==="perdido"?"p":"n");
+          var ic=document.createElement("span"); ic.className="u-ic"; ic.textContent=r[0]; it.appendChild(ic);
+          var t=document.createElement("div"); t.className="u-t"; t.appendChild(document.createTextNode(p.pick));
+          var sm=document.createElement("small"); sm.textContent=p.fecha+" · "+p.partido+" · "+p.liga; t.appendChild(sm); it.appendChild(t);
+          var rr=document.createElement("div"); rr.className="u-r"; rr.style.color=r[3]; var bb=document.createElement("b"); bb.textContent="@"+p.cuota; rr.appendChild(bb); bi(rr,r[1],r[2]); it.appendChild(rr);
+          ls.appendChild(it);
         });
-        document.getElementById("ult").hidden=false;
+        box.hidden=false;
       }
       window.pintarUltimos=function(lista){pintar(lista?{picks:lista}:todos)};
       fetch("ultimos.json?v="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(d){todos=d; var on=document.querySelector(".dp-tabs button.on"); if(on&&on.getAttribute("data-d")==="todos") pintar(d)}).catch(function(){});
@@ -512,18 +536,7 @@ document.addEventListener("DOMContentLoaded",function(){
       var s=document.createElement("span");s.textContent=lab(r.k);b.appendChild(s);
       var n=document.createElement("small");n.className=net>=0?"pos":"neg";n.textContent=k$(net);b.appendChild(n);
       ch.appendChild(b)});
-    var en=isEn();
-    var h=en?["Period","Played","Won","Lost","Staked","Received","Net"]:["Periodo","Jugados","Ganados","Perdidos","Apostado","Recibido","Neto"]; if(window.innerWidth<=600){h=en?["Day","Pl.","W","L","Staked","Recv.","Net"]:["Día","Jug.","G","P","Apost.","Recib.","Neto"]}
-    var mob=window.innerWidth<=600; function f$(n){n=Math.abs(Math.round(n||0)); return (mob?Math.round(n/1000):n).toLocaleString("es-CO")} function mn(n){return mob?((n<0?"-":"+")+Math.abs(Math.round(n/1000)).toLocaleString("es-CO")):money(n)}
-    function line(lbl,n,g,p,a,gan,per,tr){var net=(gan||0)-(per||0),c=net>=0?"pos":"neg";return "<tr"+(tr?" class='"+tr+"'":"")+"><td>"+lbl+"</td><td class='m'>"+n+"</td><td class='m'>"+g+"</td><td class='m'>"+p+"</td><td class='m'>"+f$(a)+"</td><td class='m'><b>"+f$(rec(a,gan,per))+"</b></td><td class='"+c+"'>"+mn(net)+"</td></tr>"}
-    var t='<tr>'+h.map(function(x){return "<th>"+x+"</th>"}).join("")+'</tr>';
-    rows.slice(-5).forEach(function(r){
-      t+="<tr class='dayh'><td colspan='7'><b>"+lab(r.k)+"</b> · "+(en?"pick hit rate ":"acierto en picks ")+pct(r.pg,r.pn)+"</td></tr>";
-      t+=line("<b>"+(en?"Picks":"Picks")+"</b>",r.pn,r.pg,r.pp,r.pa,r.pgan,r.pper,"tot");
-      if(r.cn) t+=line("<i>"+(en?"Parlays*":"Combinadas*")+"</i>",r.cn,r.cg,r.cp,r.ca,r.cgan,r.cper,"son");
-      if(r.sn) t+=line("<i>"+(en?"Dream parlays*":"Soñadoras*")+"</i>",r.sn,r.sg,r.sp,r.sa,r.sgan,r.sper,"son");
-    });
-    document.getElementById("stTable").innerHTML=t;
+    var en=isEn(), mob=window.innerWidth<=600;
     document.getElementById("stNote").textContent=(isEn()?"Figures in COP"+(mob?", in thousands":"")+". Each day is a fixed figure: everything played and settled that day (free and VIP), with amount staked, amount received (what the winning picks paid, stake included) and net. A week is the sum of its days (Monday to Sunday). *Parlays and dream parlays (high-odds, VIP only) are reported separately and are not part of the hit rate or the net result. All figures are calculated with a fixed stake of 1 unit per pick and per parlay (dream parlays use 0.5). 1 unit = COP":"Cifras en pesos (COP)"+(mob?", en miles":"")+". Cada día es una cifra fija: todo lo jugado y cerrado ese día (gratis y VIP), con lo apostado, lo recibido (lo que pagaron los aciertos, apuesta incluida) y el neto. La semana es la suma de sus días (lunes a domingo). *Las combinadas y las soñadoras (combinadas de cuota alta, solo VIP) se reportan aparte y no entran en el acierto ni en el neto. Todas las cifras están calculadas con stake fijo de 1 unidad por pick y por combinada (las soñadoras usan 0,5). 1 unidad = COP")+(ST.unidad||0).toLocaleString("es-CO")+". "+(isEn()?"Past performance does not guarantee future results.":"Rendimientos pasados no garantizan resultados futuros.");
     document.getElementById("stats").hidden=false;
     var nx=document.querySelector(".nextrep"); if(nx) nx.style.display="none";
@@ -536,7 +549,7 @@ document.addEventListener("DOMContentLoaded",function(){
       ST=x?{unidad:ALL.unidad,actualizado:ALL.actualizado,total:x.total,dias:x.dias,semanas:x.semanas,meses:x.meses}:ALL;
       var vacio=!!x&&!x.dias.length;
       document.getElementById("dpVacio").hidden=!vacio;
-      ["stChart","stTable","stLeg","stMas","stDl","stNote"].forEach(function(i){var e=document.getElementById(i); e.style.display=vacio?"none":""});
+      ["stChart","stLeg","stMas","stDl","stNote"].forEach(function(i){var e=document.getElementById(i); e.style.display=vacio?"none":""});
       document.querySelector("#stats .kpis").style.display=vacio?"none":"";
       document.querySelector("#stats .st-tabs").style.display=vacio?"none":"";
       ["kB","kS"].forEach(function(i){document.getElementById(i).parentNode.style.display=x?"none":""});
