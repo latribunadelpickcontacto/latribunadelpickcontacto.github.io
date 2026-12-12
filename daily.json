@@ -39,7 +39,7 @@
                       "cuota":  "1.75",
                       "stake":  "1",
                       "prob":  "77",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0
                   },
@@ -53,7 +53,7 @@
                       "cuota":  "1.57",
                       "stake":  "1",
                       "prob":  "73",
-                      "estado":  "abierto",
+                      "estado":  "perdido",
                       "reto":  false,
                       "dia":  0
                   },
