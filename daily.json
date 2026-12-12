@@ -11,7 +11,7 @@
                       "cuota":  "13.09",
                       "stake":  "0.5",
                       "prob":  "",
-                      "estado":  "abierto",
+                      "estado":  "perdido",
                       "reto":  false,
                       "dia":  0,
                       "sonadora":  true,
@@ -27,7 +27,7 @@
                       "cuota":  "1.73",
                       "stake":  "1",
                       "prob":  "53",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0
                   },
@@ -41,7 +41,7 @@
                       "cuota":  "1.52",
                       "stake":  "1",
                       "prob":  "62",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  true,
                       "dia":  2
                   },
@@ -55,7 +55,7 @@
                       "cuota":  "1.67",
                       "stake":  "1",
                       "prob":  "55",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0
                   },
