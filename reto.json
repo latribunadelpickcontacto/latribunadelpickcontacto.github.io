@@ -25,6 +25,16 @@
                      "estado":  "ganado",
                      "apuesta":  152000,
                      "despues":  231040
+                 },
+                 {
+                     "dia":  3,
+                     "fecha":  "13/12",
+                     "partido":  "Crystal Palace – Manchester United",
+                     "pick":  "Más de 2,5 goles",
+                     "cuota":  "1.53",
+                     "estado":  "abierto",
+                     "apuesta":  231040,
+                     "despues":  231040
                  }
              ]
 }
