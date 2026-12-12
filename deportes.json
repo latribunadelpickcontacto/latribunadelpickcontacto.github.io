@@ -1044,6 +1044,14 @@
                    "ultimos":  [
                                    {
                                        "fecha":  "11/12",
+                                       "liga":  "A-League Men",
+                                       "partido":  "Auckland FC – Sydney FC",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "1.62",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "11/12",
                                        "liga":  "División Profesional",
                                        "partido":  "Oriente Petrolero – CDT Real Oruro",
                                        "pick":  "Menos de 4,5 goles",
@@ -1193,14 +1201,6 @@
                                        "pick":  "Más de 2,5 goles",
                                        "cuota":  "1.50",
                                        "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "09/12",
-                                       "liga":  "Champions League",
-                                       "partido":  "LASK – Fenerbahçe",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.47",
-                                       "estado":  "ganado"
                                    }
                                ]
                },
