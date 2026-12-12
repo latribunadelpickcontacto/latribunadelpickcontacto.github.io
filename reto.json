@@ -1,8 +1,8 @@
 {
     "inicio":  100000,
     "meta":  5000000,
-    "acumulado":  152000,
-    "maximo":  152000,
+    "acumulado":  231040,
+    "maximo":  231040,
     "estado":  "en curso",
     "rondas":  1,
     "dias":  [
@@ -22,9 +22,9 @@
                      "partido":  "SC Paderborn 07 – SV Elversberg",
                      "pick":  "Más de 2,5 goles",
                      "cuota":  "1.52",
-                     "estado":  "abierto",
+                     "estado":  "ganado",
                      "apuesta":  152000,
-                     "despues":  152000
+                     "despues":  231040
                  }
              ]
 }
