@@ -18,6 +18,30 @@
                   },
                   {
                       "fecha":  "13/12",
+                      "liga":  "NFL",
+                      "partido":  "New York Jets – Denver Broncos",
+                      "pick":  "Gana Denver Broncos",
+                      "cuota":  "1.65",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "NFL",
+                      "partido":  "Miami Dolphins – Chicago Bears",
+                      "pick":  "Rome Odunze – 40 o más yardas de recepción",
+                      "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "NFL",
+                      "partido":  "New York Jets – Denver Broncos",
+                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
+                      "cuota":  "1.72",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "13/12",
                       "liga":  "Serie A",
                       "partido":  "Parma – Fiorentina",
                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
@@ -106,18 +130,18 @@
                   },
                   {
                       "fecha":  "12/12",
-                      "liga":  "Bundesliga",
-                      "partido":  "Borussia Dortmund – FC Augsburg",
-                      "pick":  "Tarjetas: Más de 3,5 en el partido",
-                      "cuota":  "2.20",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
                       "liga":  "Alemania - Bundesliga",
                       "partido":  "SC Paderborn 07 – SV Elversberg",
                       "pick":  "Más de 2,5 goles",
                       "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Bundesliga",
+                      "partido":  "Borussia Dortmund – FC Augsburg",
+                      "pick":  "Tarjetas: Más de 3,5 en el partido",
+                      "cuota":  "2.20",
                       "estado":  "ganado"
                   },
                   {
@@ -134,30 +158,6 @@
                       "partido":  "Leganés – AD Ceuta FC",
                       "pick":  "Más de 2,5 goles",
                       "cuota":  "1.80",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "A-League Men",
-                      "partido":  "Auckland FC – Sydney FC",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.62",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "NBA",
-                      "partido":  "Boston Celtics – San Antonio Spurs",
-                      "pick":  "Neemias Queta – Más de 16,5 puntos, rebotes y asistencias",
-                      "cuota":  "1.57",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "NBA",
-                      "partido":  "Boston Celtics – San Antonio Spurs",
-                      "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
-                      "cuota":  "1.75",
                       "estado":  "ganado"
                   }
               ]
