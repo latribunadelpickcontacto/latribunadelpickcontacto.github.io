@@ -1,6 +1,78 @@
 {
     "picks":  [
                   {
+                      "fecha":  "13/12",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Crystal Palace – Manchester United",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.53",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "Serie B",
+                      "partido":  "Modena – Catanzaro",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "1.90",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "Serie A",
+                      "partido":  "Parma – Fiorentina",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "1.57",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "Eliteserien",
+                      "partido":  "Rosenborg – KFUM Oslo",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.72",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "Serie B",
+                      "partido":  "Virtus Entella – Arezzo",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.75",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "Eredivisie",
+                      "partido":  "Willem II – ADO Den Haag",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.65",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "LaLiga",
+                      "partido":  "Atlético Madrid – Valencia",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "2.05",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "Serie A",
+                      "partido":  "Lazio – AS Roma",
+                      "pick":  "Tarjetas: Menos de 6,5 en el partido",
+                      "cuota":  "1.90",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "Eredivisie",
+                      "partido":  "PSV – Telstar",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.70",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "12/12",
                       "liga":  "MLS",
                       "partido":  "Vancouver Whitecaps – St. Louis City",
@@ -34,18 +106,18 @@
                   },
                   {
                       "fecha":  "12/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "SC Paderborn 07 – SV Elversberg",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
                       "liga":  "Bundesliga",
                       "partido":  "Borussia Dortmund – FC Augsburg",
                       "pick":  "Tarjetas: Más de 3,5 en el partido",
                       "cuota":  "2.20",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "SC Paderborn 07 – SV Elversberg",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.52",
                       "estado":  "ganado"
                   },
                   {
@@ -87,78 +159,6 @@
                       "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
                       "cuota":  "1.75",
                       "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "División Profesional",
-                      "partido":  "Oriente Petrolero – CDT Real Oruro",
-                      "pick":  "Menos de 4,5 goles",
-                      "cuota":  "1.83",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "LaLiga",
-                      "partido":  "Elche – Sevilla",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.91",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "Italia - Serie A",
-                      "partido":  "Udinese – Frosinone",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "Bundesliga",
-                      "partido":  "Hamburger SV – FC Schalke 04",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.78",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "Saudi Pro League",
-                      "partido":  "Al-Kholood – Al-Hilal",
-                      "pick":  "Ambos equipos anotan: Sí",
-                      "cuota":  "1.88",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "Saudi Pro League",
-                      "partido":  "Al-Qadsiah – Al-Fateh",
-                      "pick":  "Menos de 4,5 goles",
-                      "cuota":  "1.57",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "11/12",
-                      "liga":  "A-League Men",
-                      "partido":  "Perth Glory – Melbourne City",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.62",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "10/12",
-                      "liga":  "Copa Chile",
-                      "partido":  "Colo-Colo – O\u0027Higgins",
-                      "pick":  "Córners: Menos de 10,5 en el partido",
-                      "cuota":  "1.85",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "10/12",
-                      "liga":  "UEFA Europa League",
-                      "partido":  "Benfica – OFI Crete",
-                      "pick":  "Tarjetas: Más de 3,5 en el partido",
-                      "cuota":  "2.05",
-                      "estado":  "perdido"
                   }
               ]
 }
