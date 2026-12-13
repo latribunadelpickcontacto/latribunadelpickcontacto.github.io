@@ -2,22 +2,6 @@
     "fecha":  "13/12",
     "picks":  [
                   {
-                      "fecha":  "12/12",
-                      "hora":  "9:00 am",
-                      "deporte":  "Soñadora",
-                      "liga":  "Combinada de cuota alta",
-                      "partido":  "La Soñadora · 4 picks",
-                      "pick":  "Málaga – FC Barcelona: Ambos equipos anotan: Sí\nMantova – Benevento: Tarjetas: Menos de 5,5 en el partido\nSheffield United – Burnley: Tarjetas: Menos de 4,5 en el partido\nBorussia Dortmund – FC Augsburg: Tarjetas: Más de 3,5 en el partido",
-                      "cuota":  "13.09",
-                      "stake":  "0.5",
-                      "prob":  "",
-                      "estado":  "perdido",
-                      "reto":  false,
-                      "dia":  0,
-                      "sonadora":  true,
-                      "recibe":  "$1.309.000"
-                  },
-                  {
                       "fecha":  "13/12",
                       "hora":  "6:15 am",
                       "deporte":  "Fútbol",
@@ -102,6 +86,20 @@
                       "estado":  "abierto",
                       "reto":  false,
                       "dia":  0
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "hora":  "2:00 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Crystal Palace – Manchester United",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.53",
+                      "stake":  "1",
+                      "prob":  "62",
+                      "estado":  "abierto",
+                      "reto":  true,
+                      "dia":  3
                   },
                   {
                       "fecha":  "13/12",
