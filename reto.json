@@ -1,8 +1,8 @@
 {
     "inicio":  100000,
     "meta":  5000000,
-    "acumulado":  231040,
-    "maximo":  231040,
+    "acumulado":  353491,
+    "maximo":  353491,
     "estado":  "en curso",
     "rondas":  1,
     "dias":  [
@@ -32,9 +32,9 @@
                      "partido":  "Crystal Palace – Manchester United",
                      "pick":  "Más de 2,5 goles",
                      "cuota":  "1.53",
-                     "estado":  "abierto",
+                     "estado":  "ganado",
                      "apuesta":  231040,
-                     "despues":  231040
+                     "despues":  353491
                  }
              ]
 }
