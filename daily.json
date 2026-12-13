@@ -11,25 +11,9 @@
                       "cuota":  "1.70",
                       "stake":  "1",
                       "prob":  "55",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "hora":  "6:15 am",
-                      "deporte":  "Soñadora",
-                      "liga":  "Combinada de cuota alta",
-                      "partido":  "La Soñadora · 4 picks",
-                      "pick":  "Lazio – AS Roma: Tarjetas: Menos de 6,5 en el partido\nPSV – Telstar: Ambos anotan: Sí\nAtlético Madrid – Valencia: Ambos anotan: Sí\nModena – Catanzaro: Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "12.58",
-                      "stake":  "0.5",
-                      "prob":  "",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0,
-                      "sonadora":  true,
-                      "recibe":  "$1.258.000"
                   },
                   {
                       "fecha":  "13/12",
@@ -41,7 +25,7 @@
                       "cuota":  "1.65",
                       "stake":  "1",
                       "prob":  "58",
-                      "estado":  "abierto",
+                      "estado":  "perdido",
                       "reto":  false,
                       "dia":  0
                   },
@@ -55,7 +39,7 @@
                       "cuota":  "1.57",
                       "stake":  "1",
                       "prob":  "59",
-                      "estado":  "abierto",
+                      "estado":  "perdido",
                       "reto":  false,
                       "dia":  0
                   },
@@ -97,7 +81,7 @@
                       "cuota":  "1.53",
                       "stake":  "1",
                       "prob":  "62",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  true,
                       "dia":  3
                   },
