@@ -1695,11 +1695,11 @@
             },
     "nfl":  {
                 "total":  {
-                              "pn":  0,
-                              "pg":  0,
+                              "pn":  3,
+                              "pg":  3,
                               "pp":  0,
-                              "pa":  0,
-                              "pgan":  0,
+                              "pa":  300000,
+                              "pgan":  189000,
                               "pper":  0,
                               "cn":  0,
                               "cg":  0,
@@ -1713,25 +1713,129 @@
                               "sa":  0,
                               "sgan":  0,
                               "sper":  0,
-                              "prec":  0,
+                              "prec":  489000,
                               "crec":  0,
                               "srec":  0,
-                              "netoP":  0,
+                              "netoP":  189000,
                               "netoC":  0,
                               "netoS":  0,
-                              "neto":  0
+                              "neto":  189000
                           },
                 "dias":  [
-
+                             {
+                                 "k":  "2026-12-13",
+                                 "pn":  3,
+                                 "pg":  3,
+                                 "pp":  0,
+                                 "pa":  300000,
+                                 "pgan":  189000,
+                                 "pper":  0,
+                                 "cn":  0,
+                                 "cg":  0,
+                                 "cp":  0,
+                                 "ca":  0,
+                                 "cgan":  0,
+                                 "cper":  0,
+                                 "sn":  0,
+                                 "sg":  0,
+                                 "sp":  0,
+                                 "sa":  0,
+                                 "sgan":  0,
+                                 "sper":  0,
+                                 "prec":  489000,
+                                 "crec":  0,
+                                 "srec":  0,
+                                 "netoP":  189000,
+                                 "netoC":  0,
+                                 "netoS":  0,
+                                 "neto":  189000
+                             }
                          ],
                 "semanas":  [
-
+                                {
+                                    "k":  "2026-12-07",
+                                    "pn":  3,
+                                    "pg":  3,
+                                    "pp":  0,
+                                    "pa":  300000,
+                                    "pgan":  189000,
+                                    "pper":  0,
+                                    "cn":  0,
+                                    "cg":  0,
+                                    "cp":  0,
+                                    "ca":  0,
+                                    "cgan":  0,
+                                    "cper":  0,
+                                    "sn":  0,
+                                    "sg":  0,
+                                    "sp":  0,
+                                    "sa":  0,
+                                    "sgan":  0,
+                                    "sper":  0,
+                                    "prec":  489000,
+                                    "crec":  0,
+                                    "srec":  0,
+                                    "netoP":  189000,
+                                    "netoC":  0,
+                                    "netoS":  0,
+                                    "neto":  189000
+                                }
                             ],
                 "meses":  [
-
+                              {
+                                  "k":  "2026-12",
+                                  "pn":  3,
+                                  "pg":  3,
+                                  "pp":  0,
+                                  "pa":  300000,
+                                  "pgan":  189000,
+                                  "pper":  0,
+                                  "cn":  0,
+                                  "cg":  0,
+                                  "cp":  0,
+                                  "ca":  0,
+                                  "cgan":  0,
+                                  "cper":  0,
+                                  "sn":  0,
+                                  "sg":  0,
+                                  "sp":  0,
+                                  "sa":  0,
+                                  "sgan":  0,
+                                  "sper":  0,
+                                  "prec":  489000,
+                                  "crec":  0,
+                                  "srec":  0,
+                                  "netoP":  189000,
+                                  "netoC":  0,
+                                  "netoS":  0,
+                                  "neto":  189000
+                              }
                           ],
                 "ultimos":  [
-
+                                {
+                                    "fecha":  "13/12",
+                                    "liga":  "NFL",
+                                    "partido":  "New York Jets – Denver Broncos",
+                                    "pick":  "Gana Denver Broncos",
+                                    "cuota":  "1.65",
+                                    "estado":  "ganado"
+                                },
+                                {
+                                    "fecha":  "13/12",
+                                    "liga":  "NFL",
+                                    "partido":  "New York Jets – Denver Broncos",
+                                    "pick":  "Pat Bryant – 30 o más yardas de recepción",
+                                    "cuota":  "1.72",
+                                    "estado":  "ganado"
+                                },
+                                {
+                                    "fecha":  "13/12",
+                                    "liga":  "NFL",
+                                    "partido":  "Miami Dolphins – Chicago Bears",
+                                    "pick":  "Rome Odunze – 40 o más yardas de recepción",
+                                    "cuota":  "1.52",
+                                    "estado":  "ganado"
+                                }
                             ]
             }
 }
