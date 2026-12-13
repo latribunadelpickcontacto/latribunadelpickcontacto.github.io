@@ -2,6 +2,14 @@
     "picks":  [
                   {
                       "fecha":  "12/12",
+                      "liga":  "MLS",
+                      "partido":  "Vancouver Whitecaps – St. Louis City",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "1.91",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "12/12",
                       "liga":  "Serie B",
                       "partido":  "Sampdoria – Vicenza",
                       "pick":  "Tarjetas: Menos de 5,5 en el partido",
@@ -26,18 +34,18 @@
                   },
                   {
                       "fecha":  "12/12",
-                      "liga":  "Bundesliga",
-                      "partido":  "Borussia Dortmund – FC Augsburg",
-                      "pick":  "Tarjetas: Más de 3,5 en el partido",
-                      "cuota":  "2.20",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
                       "liga":  "Alemania - Bundesliga",
                       "partido":  "SC Paderborn 07 – SV Elversberg",
                       "pick":  "Más de 2,5 goles",
                       "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "12/12",
+                      "liga":  "Bundesliga",
+                      "partido":  "Borussia Dortmund – FC Augsburg",
+                      "pick":  "Tarjetas: Más de 3,5 en el partido",
+                      "cuota":  "2.20",
                       "estado":  "ganado"
                   },
                   {
@@ -68,17 +76,17 @@
                       "fecha":  "11/12",
                       "liga":  "NBA",
                       "partido":  "Boston Celtics – San Antonio Spurs",
-                      "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
-                      "cuota":  "1.75",
-                      "estado":  "ganado"
+                      "pick":  "Neemias Queta – Más de 16,5 puntos, rebotes y asistencias",
+                      "cuota":  "1.57",
+                      "estado":  "perdido"
                   },
                   {
                       "fecha":  "11/12",
                       "liga":  "NBA",
                       "partido":  "Boston Celtics – San Antonio Spurs",
-                      "pick":  "Neemias Queta – Más de 16,5 puntos, rebotes y asistencias",
-                      "cuota":  "1.57",
-                      "estado":  "perdido"
+                      "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
+                      "cuota":  "1.75",
+                      "estado":  "ganado"
                   },
                   {
                       "fecha":  "11/12",
@@ -150,14 +158,6 @@
                       "partido":  "Benfica – OFI Crete",
                       "pick":  "Tarjetas: Más de 3,5 en el partido",
                       "cuota":  "2.05",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "10/12",
-                      "liga":  "UEFA Europa League",
-                      "partido":  "Jagiellonia Białystok – Crystal Palace",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.93",
                       "estado":  "perdido"
                   }
               ]
