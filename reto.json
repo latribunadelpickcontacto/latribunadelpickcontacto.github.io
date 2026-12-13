@@ -35,6 +35,16 @@
                      "estado":  "ganado",
                      "apuesta":  231040,
                      "despues":  353491
+                 },
+                 {
+                     "dia":  4,
+                     "fecha":  "14/12",
+                     "partido":  "Benfica – Sporting Braga",
+                     "pick":  "Más de 2,5 goles",
+                     "cuota":  "1.57",
+                     "estado":  "abierto",
+                     "apuesta":  353491,
+                     "despues":  353491
                  }
              ]
 }
