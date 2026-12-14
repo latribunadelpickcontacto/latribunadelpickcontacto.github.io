@@ -1695,12 +1695,12 @@
             },
     "nfl":  {
                 "total":  {
-                              "pn":  3,
+                              "pn":  5,
                               "pg":  3,
-                              "pp":  0,
-                              "pa":  300000,
+                              "pp":  2,
+                              "pa":  500000,
                               "pgan":  189000,
-                              "pper":  0,
+                              "pper":  200000,
                               "cn":  0,
                               "cg":  0,
                               "cp":  0,
@@ -1716,20 +1716,20 @@
                               "prec":  489000,
                               "crec":  0,
                               "srec":  0,
-                              "netoP":  189000,
+                              "netoP":  -11000,
                               "netoC":  0,
                               "netoS":  0,
-                              "neto":  189000
+                              "neto":  -11000
                           },
                 "dias":  [
                              {
                                  "k":  "2026-12-13",
-                                 "pn":  3,
+                                 "pn":  5,
                                  "pg":  3,
-                                 "pp":  0,
-                                 "pa":  300000,
+                                 "pp":  2,
+                                 "pa":  500000,
                                  "pgan":  189000,
-                                 "pper":  0,
+                                 "pper":  200000,
                                  "cn":  0,
                                  "cg":  0,
                                  "cp":  0,
@@ -1745,21 +1745,21 @@
                                  "prec":  489000,
                                  "crec":  0,
                                  "srec":  0,
-                                 "netoP":  189000,
+                                 "netoP":  -11000,
                                  "netoC":  0,
                                  "netoS":  0,
-                                 "neto":  189000
+                                 "neto":  -11000
                              }
                          ],
                 "semanas":  [
                                 {
                                     "k":  "2026-12-07",
-                                    "pn":  3,
+                                    "pn":  5,
                                     "pg":  3,
-                                    "pp":  0,
-                                    "pa":  300000,
+                                    "pp":  2,
+                                    "pa":  500000,
                                     "pgan":  189000,
-                                    "pper":  0,
+                                    "pper":  200000,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -1775,21 +1775,21 @@
                                     "prec":  489000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  189000,
+                                    "netoP":  -11000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  189000
+                                    "neto":  -11000
                                 }
                             ],
                 "meses":  [
                               {
                                   "k":  "2026-12",
-                                  "pn":  3,
+                                  "pn":  5,
                                   "pg":  3,
-                                  "pp":  0,
-                                  "pa":  300000,
+                                  "pp":  2,
+                                  "pa":  500000,
                                   "pgan":  189000,
-                                  "pper":  0,
+                                  "pper":  200000,
                                   "cn":  0,
                                   "cg":  0,
                                   "cp":  0,
@@ -1805,13 +1805,37 @@
                                   "prec":  489000,
                                   "crec":  0,
                                   "srec":  0,
-                                  "netoP":  189000,
+                                  "netoP":  -11000,
                                   "netoC":  0,
                                   "netoS":  0,
-                                  "neto":  189000
+                                  "neto":  -11000
                               }
                           ],
                 "ultimos":  [
+                                {
+                                    "fecha":  "13/12",
+                                    "liga":  "NFL",
+                                    "partido":  "San Francisco 49ers – Los Angeles Rams",
+                                    "pick":  "Christian McCaffrey – Anota touchdown",
+                                    "cuota":  "1.65",
+                                    "estado":  "perdido"
+                                },
+                                {
+                                    "fecha":  "13/12",
+                                    "liga":  "NFL",
+                                    "partido":  "Las Vegas Raiders – Los Angeles Chargers",
+                                    "pick":  "Gana Las Vegas Raiders",
+                                    "cuota":  "1.62",
+                                    "estado":  "perdido"
+                                },
+                                {
+                                    "fecha":  "13/12",
+                                    "liga":  "NFL",
+                                    "partido":  "Miami Dolphins – Chicago Bears",
+                                    "pick":  "Rome Odunze – 40 o más yardas de recepción",
+                                    "cuota":  "1.52",
+                                    "estado":  "ganado"
+                                },
                                 {
                                     "fecha":  "13/12",
                                     "liga":  "NFL",
@@ -1826,14 +1850,6 @@
                                     "partido":  "New York Jets – Denver Broncos",
                                     "pick":  "Pat Bryant – 30 o más yardas de recepción",
                                     "cuota":  "1.72",
-                                    "estado":  "ganado"
-                                },
-                                {
-                                    "fecha":  "13/12",
-                                    "liga":  "NFL",
-                                    "partido":  "Miami Dolphins – Chicago Bears",
-                                    "pick":  "Rome Odunze – 40 o más yardas de recepción",
-                                    "cuota":  "1.52",
                                     "estado":  "ganado"
                                 }
                             ]
