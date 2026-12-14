@@ -2,6 +2,22 @@
     "picks":  [
                   {
                       "fecha":  "13/12",
+                      "liga":  "NFL",
+                      "partido":  "San Francisco 49ers – Los Angeles Rams",
+                      "pick":  "Christian McCaffrey – Anota touchdown",
+                      "cuota":  "1.65",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "NFL",
+                      "partido":  "Las Vegas Raiders – Los Angeles Chargers",
+                      "pick":  "Gana Las Vegas Raiders",
+                      "cuota":  "1.62",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "13/12",
                       "liga":  "Inglaterra - Premier League",
                       "partido":  "Crystal Palace – Manchester United",
                       "pick":  "Más de 2,5 goles",
@@ -130,14 +146,6 @@
                   },
                   {
                       "fecha":  "12/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "SC Paderborn 07 – SV Elversberg",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
                       "liga":  "Bundesliga",
                       "partido":  "Borussia Dortmund – FC Augsburg",
                       "pick":  "Tarjetas: Más de 3,5 en el partido",
@@ -146,18 +154,10 @@
                   },
                   {
                       "fecha":  "12/12",
-                      "liga":  "Serie B",
-                      "partido":  "Mantova – Benevento",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.73",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
-                      "liga":  "Segunda División",
-                      "partido":  "Leganés – AD Ceuta FC",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "SC Paderborn 07 – SV Elversberg",
                       "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.80",
+                      "cuota":  "1.52",
                       "estado":  "ganado"
                   }
               ]
