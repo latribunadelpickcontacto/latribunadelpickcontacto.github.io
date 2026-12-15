@@ -1,6 +1,14 @@
 {
     "picks":  [
                   {
+                      "fecha":  "14/12",
+                      "liga":  "Países Bajos - Eerste Divisie",
+                      "partido":  "FC Emmen – Helmond Sport",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "13/12",
                       "liga":  "NFL",
                       "partido":  "San Francisco 49ers – Los Angeles Rams",
@@ -36,6 +44,14 @@
                       "fecha":  "13/12",
                       "liga":  "NFL",
                       "partido":  "New York Jets – Denver Broncos",
+                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
+                      "cuota":  "1.72",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "13/12",
+                      "liga":  "NFL",
+                      "partido":  "New York Jets – Denver Broncos",
                       "pick":  "Gana Denver Broncos",
                       "cuota":  "1.65",
                       "estado":  "ganado"
@@ -46,14 +62,6 @@
                       "partido":  "Miami Dolphins – Chicago Bears",
                       "pick":  "Rome Odunze – 40 o más yardas de recepción",
                       "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "NFL",
-                      "partido":  "New York Jets – Denver Broncos",
-                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
-                      "cuota":  "1.72",
                       "estado":  "ganado"
                   },
                   {
@@ -150,14 +158,6 @@
                       "partido":  "Borussia Dortmund – FC Augsburg",
                       "pick":  "Tarjetas: Más de 3,5 en el partido",
                       "cuota":  "2.20",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "SC Paderborn 07 – SV Elversberg",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.52",
                       "estado":  "ganado"
                   }
               ]
