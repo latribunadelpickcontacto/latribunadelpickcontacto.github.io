@@ -1,6 +1,38 @@
 {
     "picks":  [
                   {
+                      "fecha":  "15/12",
+                      "liga":  "Italia - Copa Italia",
+                      "partido":  "Bologna – Palermo",
+                      "pick":  "Tarjetas: Más de 3,5 en el partido",
+                      "cuota":  "2.47",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "15/12",
+                      "liga":  "España - Copa del Rey",
+                      "partido":  "Real Zaragoza – Barcelona",
+                      "pick":  "Tarjetas: Más de 4,5 en el partido",
+                      "cuota":  "2.65",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "15/12",
+                      "liga":  "Chipre - First Division",
+                      "partido":  "Omonia Aradippou – Omonia Nicosia",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "2.12",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "15/12",
+                      "liga":  "Arabia Saudita - Professional League",
+                      "partido":  "Al-Hazem – Al-Qadsiah",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "1.55",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "14/12",
                       "liga":  "NBA",
                       "partido":  "Houston Rockets – New York Knicks",
@@ -127,38 +159,6 @@
                       "pick":  "Ambos anotan: Sí",
                       "cuota":  "1.72",
                       "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Serie B",
-                      "partido":  "Virtus Entella – Arezzo",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.75",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Eredivisie",
-                      "partido":  "Willem II – ADO Den Haag",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.65",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "LaLiga",
-                      "partido":  "Atlético Madrid – Valencia",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "2.05",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Serie A",
-                      "partido":  "Lazio – AS Roma",
-                      "pick":  "Tarjetas: Menos de 6,5 en el partido",
-                      "cuota":  "1.90",
-                      "estado":  "perdido"
                   }
               ]
 }
