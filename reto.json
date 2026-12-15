@@ -45,6 +45,16 @@
                      "estado":  "ganado",
                      "apuesta":  353491,
                      "despues":  537306
+                 },
+                 {
+                     "dia":  5,
+                     "fecha":  "15/12",
+                     "partido":  "Al-Hazem – Al-Qadsiah",
+                     "pick":  "Córners: Más de 9,5 en el partido",
+                     "cuota":  "1.55",
+                     "estado":  "abierto",
+                     "apuesta":  537306,
+                     "despues":  537306
                  }
              ]
 }
