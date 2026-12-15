@@ -1,48 +1,6 @@
 {
-    "fecha":  "14/12",
+    "fecha":  "15/12",
     "picks":  [
-                  {
-                      "fecha":  "14/12",
-                      "hora":  "2:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Países Bajos - Eerste Divisie",
-                      "partido":  "FC Emmen – Helmond Sport",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.52",
-                      "stake":  "1",
-                      "prob":  "61",
-                      "estado":  "abierto",
-                      "reto":  true,
-                      "dia":  4
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "hora":  "3:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "LaLiga",
-                      "partido":  "Espanyol – Celta Vigo",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "2.37",
-                      "stake":  "1",
-                      "prob":  "39",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "hora":  "3:15 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Liga Portugal",
-                      "partido":  "Benfica – Braga",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.65",
-                      "stake":  "1",
-                      "prob":  "56",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
                   {
                       "fecha":  "14/12",
                       "hora":  "7:30 pm",
@@ -81,6 +39,20 @@
                       "cuota":  "1.50",
                       "stake":  "1",
                       "prob":  "80",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
+                  },
+                  {
+                      "fecha":  "15/12",
+                      "hora":  "12:00 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "Chipre - First Division",
+                      "partido":  "Omonia Aradippou – Omonia Nicosia",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "2.12",
+                      "stake":  "1",
+                      "prob":  "44",
                       "estado":  "abierto",
                       "reto":  false,
                       "dia":  0
