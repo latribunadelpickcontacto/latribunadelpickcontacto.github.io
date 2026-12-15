@@ -1,8 +1,8 @@
 {
     "inicio":  100000,
     "meta":  5000000,
-    "acumulado":  353491,
-    "maximo":  353491,
+    "acumulado":  537306,
+    "maximo":  537306,
     "estado":  "en curso",
     "rondas":  1,
     "dias":  [
@@ -42,9 +42,9 @@
                      "partido":  "FC Emmen – Helmond Sport",
                      "pick":  "Córners: Más de 9,5 en el partido",
                      "cuota":  "1.52",
-                     "estado":  "abierto",
+                     "estado":  "ganado",
                      "apuesta":  353491,
-                     "despues":  353491
+                     "despues":  537306
                  }
              ]
 }
