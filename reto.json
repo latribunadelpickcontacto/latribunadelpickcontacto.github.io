@@ -1,8 +1,8 @@
 {
     "inicio":  100000,
     "meta":  5000000,
-    "acumulado":  537306,
-    "maximo":  537306,
+    "acumulado":  832824,
+    "maximo":  832824,
     "estado":  "en curso",
     "rondas":  1,
     "dias":  [
@@ -52,9 +52,9 @@
                      "partido":  "Al-Hazem – Al-Qadsiah",
                      "pick":  "Córners: Más de 9,5 en el partido",
                      "cuota":  "1.55",
-                     "estado":  "abierto",
+                     "estado":  "ganado",
                      "apuesta":  537306,
-                     "despues":  537306
+                     "despues":  832824
                  }
              ]
 }
