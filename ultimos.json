@@ -2,6 +2,54 @@
     "picks":  [
                   {
                       "fecha":  "14/12",
+                      "liga":  "NBA",
+                      "partido":  "Houston Rockets – New York Knicks",
+                      "pick":  "Gana Houston Rockets",
+                      "cuota":  "1.57",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "14/12",
+                      "liga":  "NBA",
+                      "partido":  "Memphis Grizzlies – Golden State Warriors",
+                      "pick":  "Stephen Curry – Más de 21,5 puntos",
+                      "cuota":  "1.60",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "14/12",
+                      "liga":  "NBA",
+                      "partido":  "Boston Celtics – Washington Wizards",
+                      "pick":  "AJ Dybantsa – Más de 14,5 puntos",
+                      "cuota":  "1.60",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "14/12",
+                      "liga":  "NBA",
+                      "partido":  "Charlotte Hornets – Toronto Raptors",
+                      "pick":  "Moussa Diabaté – Más de 1,5 asistencias",
+                      "cuota":  "1.67",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "14/12",
+                      "liga":  "Liga Portugal",
+                      "partido":  "Benfica – Braga",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.65",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "14/12",
+                      "liga":  "LaLiga",
+                      "partido":  "Espanyol – Celta Vigo",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "2.37",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "14/12",
                       "liga":  "Países Bajos - Eerste Divisie",
                       "partido":  "FC Emmen – Helmond Sport",
                       "pick":  "Córners: Más de 9,5 en el partido",
@@ -43,9 +91,9 @@
                   {
                       "fecha":  "13/12",
                       "liga":  "NFL",
-                      "partido":  "New York Jets – Denver Broncos",
-                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
-                      "cuota":  "1.72",
+                      "partido":  "Miami Dolphins – Chicago Bears",
+                      "pick":  "Rome Odunze – 40 o más yardas de recepción",
+                      "cuota":  "1.52",
                       "estado":  "ganado"
                   },
                   {
@@ -59,9 +107,9 @@
                   {
                       "fecha":  "13/12",
                       "liga":  "NFL",
-                      "partido":  "Miami Dolphins – Chicago Bears",
-                      "pick":  "Rome Odunze – 40 o más yardas de recepción",
-                      "cuota":  "1.52",
+                      "partido":  "New York Jets – Denver Broncos",
+                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
+                      "cuota":  "1.72",
                       "estado":  "ganado"
                   },
                   {
@@ -111,54 +159,6 @@
                       "pick":  "Tarjetas: Menos de 6,5 en el partido",
                       "cuota":  "1.90",
                       "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Eredivisie",
-                      "partido":  "PSV – Telstar",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.70",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
-                      "liga":  "MLS",
-                      "partido":  "Vancouver Whitecaps – St. Louis City",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.91",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "12/12",
-                      "liga":  "Serie B",
-                      "partido":  "Sampdoria – Vicenza",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.67",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
-                      "liga":  "LaLiga",
-                      "partido":  "Málaga – FC Barcelona",
-                      "pick":  "Ambos equipos anotan: Sí",
-                      "cuota":  "1.80",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "12/12",
-                      "liga":  "Championship",
-                      "partido":  "Sheffield United – Burnley",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.91",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "12/12",
-                      "liga":  "Bundesliga",
-                      "partido":  "Borussia Dortmund – FC Augsburg",
-                      "pick":  "Tarjetas: Más de 3,5 en el partido",
-                      "cuota":  "2.20",
-                      "estado":  "ganado"
                   }
               ]
 }
