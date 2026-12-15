@@ -2,48 +2,6 @@
     "fecha":  "15/12",
     "picks":  [
                   {
-                      "fecha":  "14/12",
-                      "hora":  "7:30 pm",
-                      "deporte":  "NBA",
-                      "liga":  "NBA",
-                      "partido":  "Boston Celtics – Washington Wizards",
-                      "pick":  "AJ Dybantsa – Más de 14,5 puntos",
-                      "cuota":  "1.60",
-                      "stake":  "1",
-                      "prob":  "76",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "hora":  "8:00 pm",
-                      "deporte":  "NBA",
-                      "liga":  "NBA",
-                      "partido":  "Memphis Grizzlies – Golden State Warriors",
-                      "pick":  "Stephen Curry – Más de 21,5 puntos",
-                      "cuota":  "1.60",
-                      "stake":  "1",
-                      "prob":  "82",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "hora":  "8:30 pm",
-                      "deporte":  "NBA",
-                      "liga":  "NBA",
-                      "partido":  "Houston Rockets – New York Knicks",
-                      "pick":  "Alperen Sengun – Más de 16,5 puntos",
-                      "cuota":  "1.50",
-                      "stake":  "1",
-                      "prob":  "80",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
                       "fecha":  "15/12",
                       "hora":  "9:50 am",
                       "deporte":  "Fútbol",
