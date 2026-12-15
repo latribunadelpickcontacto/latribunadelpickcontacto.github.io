@@ -45,6 +45,20 @@
                   },
                   {
                       "fecha":  "15/12",
+                      "hora":  "9:50 am",
+                      "deporte":  "Fútbol",
+                      "liga":  "Arabia Saudita - Professional League",
+                      "partido":  "Al-Hazem – Al-Qadsiah",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "1.55",
+                      "stake":  "1",
+                      "prob":  "60",
+                      "estado":  "abierto",
+                      "reto":  true,
+                      "dia":  5
+                  },
+                  {
+                      "fecha":  "15/12",
                       "hora":  "12:00 pm",
                       "deporte":  "Fútbol",
                       "liga":  "Chipre - First Division",
