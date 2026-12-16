@@ -42,6 +42,20 @@
                       "estado":  "abierto",
                       "reto":  false,
                       "dia":  0
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "hora":  "1:00 pm",
+                      "deporte":  "Fútbol",
+                      "liga":  "España - Copa del Rey",
+                      "partido":  "Girona – Alavés",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.55",
+                      "stake":  "1",
+                      "prob":  "60",
+                      "estado":  "abierto",
+                      "reto":  true,
+                      "dia":  6
                   }
               ]
 }
