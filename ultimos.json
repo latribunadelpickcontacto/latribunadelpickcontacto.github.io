@@ -1,6 +1,62 @@
 {
     "picks":  [
                   {
+                      "fecha":  "16/12",
+                      "liga":  "Italia - Copa Italia",
+                      "partido":  "Napoli – Fiorentina",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.60",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "liga":  "España - Copa del Rey",
+                      "partido":  "UE Sant Andreu – Valencia",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.80",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "liga":  "España - Copa del Rey",
+                      "partido":  "Rayo Majadahonda – Osasuna",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.27",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "liga":  "España - Copa del Rey",
+                      "partido":  "Girona – Alavés",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.55",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Fayha – Al-Nassr",
+                      "pick":  "Tarjetas: Más de 2,5 en el partido",
+                      "cuota":  "1.60",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Shabab – Neom SC",
+                      "pick":  "Tarjetas: Menos de 3,5 en el partido",
+                      "cuota":  "2.12",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Fateh – Al-Kholood",
+                      "pick":  "Córners: Más de 11,5 en el partido",
+                      "cuota":  "2.65",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "15/12",
                       "liga":  "Italia - Copa Italia",
                       "partido":  "Bologna – Palermo",
@@ -103,62 +159,6 @@
                       "pick":  "Gana Las Vegas Raiders",
                       "cuota":  "1.62",
                       "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Crystal Palace – Manchester United",
-                      "pick":  "Más de 2,5 goles",
-                      "cuota":  "1.53",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Serie B",
-                      "partido":  "Modena – Catanzaro",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.90",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "NFL",
-                      "partido":  "Miami Dolphins – Chicago Bears",
-                      "pick":  "Rome Odunze – 40 o más yardas de recepción",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "NFL",
-                      "partido":  "New York Jets – Denver Broncos",
-                      "pick":  "Gana Denver Broncos",
-                      "cuota":  "1.65",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "NFL",
-                      "partido":  "New York Jets – Denver Broncos",
-                      "pick":  "Pat Bryant – 30 o más yardas de recepción",
-                      "cuota":  "1.72",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Serie A",
-                      "partido":  "Parma – Fiorentina",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "1.57",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "Eliteserien",
-                      "partido":  "Rosenborg – KFUM Oslo",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.72",
-                      "estado":  "ganado"
                   }
               ]
 }
