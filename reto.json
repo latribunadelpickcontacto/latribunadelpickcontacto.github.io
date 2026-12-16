@@ -3,7 +3,7 @@
     "meta":  5000000,
     "acumulado":  832824,
     "maximo":  832824,
-    "estado":  "en curso",
+    "estado":  "perdido",
     "rondas":  1,
     "dias":  [
                  {
@@ -62,9 +62,9 @@
                      "partido":  "Girona – Alavés",
                      "pick":  "Córners: Más de 8,5 en el partido",
                      "cuota":  "1.55",
-                     "estado":  "abierto",
+                     "estado":  "perdido",
                      "apuesta":  832824,
-                     "despues":  832824
+                     "despues":  0
                  }
              ]
 }
