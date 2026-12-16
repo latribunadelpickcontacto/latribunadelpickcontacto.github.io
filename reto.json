@@ -1,70 +1,20 @@
 {
     "inicio":  100000,
     "meta":  1000000,
-    "acumulado":  832824,
-    "maximo":  832824,
-    "estado":  "perdido",
-    "rondas":  1,
+    "acumulado":  100000,
+    "maximo":  100000,
+    "estado":  "en curso",
+    "rondas":  2,
     "dias":  [
                  {
                      "dia":  1,
-                     "fecha":  "11/12",
-                     "partido":  "Udinese – Frosinone",
-                     "pick":  "Córners: Más de 9,5 en el partido",
-                     "cuota":  "1.52",
-                     "estado":  "ganado",
-                     "apuesta":  100000,
-                     "despues":  152000
-                 },
-                 {
-                     "dia":  2,
-                     "fecha":  "12/12",
-                     "partido":  "SC Paderborn 07 – SV Elversberg",
-                     "pick":  "Más de 2,5 goles",
-                     "cuota":  "1.52",
-                     "estado":  "ganado",
-                     "apuesta":  152000,
-                     "despues":  231040
-                 },
-                 {
-                     "dia":  3,
-                     "fecha":  "13/12",
-                     "partido":  "Crystal Palace – Manchester United",
-                     "pick":  "Más de 2,5 goles",
-                     "cuota":  "1.53",
-                     "estado":  "ganado",
-                     "apuesta":  231040,
-                     "despues":  353491
-                 },
-                 {
-                     "dia":  4,
-                     "fecha":  "14/12",
-                     "partido":  "FC Emmen – Helmond Sport",
-                     "pick":  "Córners: Más de 9,5 en el partido",
-                     "cuota":  "1.52",
-                     "estado":  "ganado",
-                     "apuesta":  353491,
-                     "despues":  537306
-                 },
-                 {
-                     "dia":  5,
-                     "fecha":  "15/12",
-                     "partido":  "Al-Hazem – Al-Qadsiah",
-                     "pick":  "Córners: Más de 9,5 en el partido",
-                     "cuota":  "1.55",
-                     "estado":  "ganado",
-                     "apuesta":  537306,
-                     "despues":  832824
-                 },
-                 {
-                     "dia":  6,
-                     "fecha":  "16/12",
-                     "partido":  "Girona – Alavés",
+                     "fecha":  "17/12",
+                     "partido":  "Atalanta – Mjällby",
                      "pick":  "Córners: Más de 8,5 en el partido",
-                     "cuota":  "1.55",
-                     "estado":  "perdido",
-                     "apuesta":  832824,
-                     "despues":  0
+                     "cuota":  "1.52",
+                     "estado":  "abierto",
+                     "apuesta":  100000,
+                     "despues":  100000
                  }
              ]
 }
