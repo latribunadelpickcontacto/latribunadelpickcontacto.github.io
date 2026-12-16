@@ -1,6 +1,6 @@
 {
     "inicio":  100000,
-    "meta":  5000000,
+    "meta":  1000000,
     "acumulado":  832824,
     "maximo":  832824,
     "estado":  "perdido",
