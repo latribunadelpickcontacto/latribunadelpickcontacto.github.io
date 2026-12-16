@@ -55,6 +55,16 @@
                      "estado":  "ganado",
                      "apuesta":  537306,
                      "despues":  832824
+                 },
+                 {
+                     "dia":  6,
+                     "fecha":  "16/12",
+                     "partido":  "Girona – Alavés",
+                     "pick":  "Córners: Más de 8,5 en el partido",
+                     "cuota":  "1.55",
+                     "estado":  "abierto",
+                     "apuesta":  832824,
+                     "despues":  832824
                  }
              ]
 }
