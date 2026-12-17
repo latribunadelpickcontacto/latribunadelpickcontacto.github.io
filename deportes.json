@@ -1241,17 +1241,17 @@
                                    {
                                        "fecha":  "17/12",
                                        "liga":  "UEFA Conference League",
-                                       "partido":  "Inter Club d\u0027Escaldes – Aarhus",
+                                       "partido":  "Jablonec – Iberia 1999",
                                        "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                                       "cuota":  "2.02",
-                                       "estado":  "ganado"
+                                       "cuota":  "2.22",
+                                       "estado":  "perdido"
                                    },
                                    {
                                        "fecha":  "17/12",
                                        "liga":  "UEFA Conference League",
-                                       "partido":  "Jablonec – Iberia 1999",
+                                       "partido":  "Universitatea Craiova – FC Copenhagen",
                                        "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                                       "cuota":  "2.22",
+                                       "cuota":  "2.00",
                                        "estado":  "perdido"
                                    },
                                    {
@@ -1265,18 +1265,10 @@
                                    {
                                        "fecha":  "17/12",
                                        "liga":  "UEFA Conference League",
-                                       "partido":  "Borac Banja Luka – Riga",
-                                       "pick":  "Córners: Más de 10,5 en el partido",
-                                       "cuota":  "2.67",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "17/12",
-                                       "liga":  "UEFA Conference League",
-                                       "partido":  "CSKA Sofia – Thun",
-                                       "pick":  "Córners: Más de 10,5 en el partido",
-                                       "cuota":  "2.45",
-                                       "estado":  "perdido"
+                                       "partido":  "Inter Club d\u0027Escaldes – Aarhus",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "2.02",
+                                       "estado":  "ganado"
                                    },
                                    {
                                        "fecha":  "17/12",
@@ -1297,22 +1289,6 @@
                                    {
                                        "fecha":  "17/12",
                                        "liga":  "UEFA Conference League",
-                                       "partido":  "Ajax – Getafe",
-                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                                       "cuota":  "2.05",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "17/12",
-                                       "liga":  "UEFA Conference League",
-                                       "partido":  "Universitatea Craiova – FC Copenhagen",
-                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                                       "cuota":  "2.00",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "17/12",
-                                       "liga":  "UEFA Conference League",
                                        "partido":  "Pafos – Hearts",
                                        "pick":  "Tarjetas: Menos de 4,5 en el partido",
                                        "cuota":  "2.80",
@@ -1321,9 +1297,9 @@
                                    {
                                        "fecha":  "17/12",
                                        "liga":  "UEFA Conference League",
-                                       "partido":  "Pafos – Hearts",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.55",
+                                       "partido":  "Ajax – Getafe",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "2.05",
                                        "estado":  "perdido"
                                    },
                                    {
@@ -1337,25 +1313,17 @@
                                    {
                                        "fecha":  "17/12",
                                        "liga":  "UEFA Conference League",
-                                       "partido":  "Kauno Žalgiris – SC Freiburg",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.72",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "17/12",
-                                       "liga":  "Noruega - Eliteserien",
-                                       "partido":  "Kongsvinger – Ham-Kam",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.57",
+                                       "partido":  "Borac Banja Luka – Riga",
+                                       "pick":  "Córners: Más de 10,5 en el partido",
+                                       "cuota":  "2.67",
                                        "estado":  "perdido"
                                    },
                                    {
                                        "fecha":  "17/12",
-                                       "liga":  "Arabia Saudí - Pro League",
-                                       "partido":  "Al-Hilal – Abha",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.26",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "CSKA Sofia – Thun",
+                                       "pick":  "Córners: Más de 10,5 en el partido",
+                                       "cuota":  "2.45",
                                        "estado":  "perdido"
                                    },
                                    {
@@ -1397,6 +1365,38 @@
                                        "pick":  "Córners: Más de 8,5 en el partido",
                                        "cuota":  "1.55",
                                        "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "16/12",
+                                       "liga":  "Arabia Saudí - Pro League",
+                                       "partido":  "Al-Fayha – Al-Nassr",
+                                       "pick":  "Tarjetas: Más de 2,5 en el partido",
+                                       "cuota":  "1.60",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "16/12",
+                                       "liga":  "Arabia Saudí - Pro League",
+                                       "partido":  "Al-Shabab – Neom SC",
+                                       "pick":  "Tarjetas: Menos de 3,5 en el partido",
+                                       "cuota":  "2.12",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "16/12",
+                                       "liga":  "Arabia Saudí - Pro League",
+                                       "partido":  "Al-Fateh – Al-Kholood",
+                                       "pick":  "Córners: Más de 11,5 en el partido",
+                                       "cuota":  "2.65",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "15/12",
+                                       "liga":  "Italia - Copa Italia",
+                                       "partido":  "Bologna – Palermo",
+                                       "pick":  "Tarjetas: Más de 3,5 en el partido",
+                                       "cuota":  "2.47",
+                                       "estado":  "ganado"
                                    }
                                ]
                },
