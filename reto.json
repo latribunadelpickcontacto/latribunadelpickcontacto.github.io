@@ -1,8 +1,8 @@
 {
     "inicio":  100000,
     "meta":  1000000,
-    "acumulado":  100000,
-    "maximo":  100000,
+    "acumulado":  152000,
+    "maximo":  152000,
     "estado":  "en curso",
     "rondas":  2,
     "dias":  [
@@ -12,9 +12,9 @@
                      "partido":  "Atalanta – Mjällby",
                      "pick":  "Córners: Más de 8,5 en el partido",
                      "cuota":  "1.52",
-                     "estado":  "abierto",
+                     "estado":  "ganado",
                      "apuesta":  100000,
-                     "despues":  100000
+                     "despues":  152000
                  }
              ]
 }
