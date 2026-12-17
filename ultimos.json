@@ -1,11 +1,139 @@
 {
     "picks":  [
                   {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Inter Club d\u0027Escaldes – Aarhus",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "2.02",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Jablonec – Iberia 1999",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "2.22",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Nordsjælland – Kuopion PS",
+                      "pick":  "Tarjetas: Menos de 3,5 en el partido",
+                      "cuota":  "2.65",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Borac Banja Luka – Riga",
+                      "pick":  "Córners: Más de 10,5 en el partido",
+                      "cuota":  "2.67",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "CSKA Sofia – Thun",
+                      "pick":  "Córners: Más de 10,5 en el partido",
+                      "cuota":  "2.45",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Braga – Egnatia",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "2.22",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Atalanta – Mjällby",
+                      "pick":  "Córners: Más de 10,5 en el partido",
+                      "cuota":  "2.45",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Ajax – Getafe",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "2.05",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Universitatea Craiova – FC Copenhagen",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "2.00",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Pafos – Hearts",
+                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                      "cuota":  "2.80",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Atalanta – Mjällby",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Pafos – Hearts",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.55",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "UEFA Conference League",
+                      "partido":  "Kauno Žalgiris – SC Freiburg",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.72",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "Noruega - Eliteserien",
+                      "partido":  "Kongsvinger – Ham-Kam",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.57",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "17/12",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Hilal – Abha",
+                      "pick":  "Más de 2,5 goles",
+                      "cuota":  "1.26",
+                      "estado":  "perdido"
+                  },
+                  {
                       "fecha":  "16/12",
                       "liga":  "Colombia - Primera A",
                       "partido":  "Atlético Bucaramanga – Independiente Santa Fe",
                       "pick":  "Goles: Más de 1,5 en el partido",
                       "cuota":  "1.37",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "16/12",
+                      "liga":  "España - Copa del Rey",
+                      "partido":  "Rayo Majadahonda – Osasuna",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.27",
                       "estado":  "ganado"
                   },
                   {
@@ -27,137 +155,9 @@
                   {
                       "fecha":  "16/12",
                       "liga":  "España - Copa del Rey",
-                      "partido":  "Rayo Majadahonda – Osasuna",
-                      "pick":  "Goles: Más de 1,5 en el partido",
-                      "cuota":  "1.27",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "16/12",
-                      "liga":  "España - Copa del Rey",
                       "partido":  "Girona – Alavés",
                       "pick":  "Córners: Más de 8,5 en el partido",
                       "cuota":  "1.55",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "16/12",
-                      "liga":  "Arabia Saudí - Pro League",
-                      "partido":  "Al-Fayha – Al-Nassr",
-                      "pick":  "Tarjetas: Más de 2,5 en el partido",
-                      "cuota":  "1.60",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "16/12",
-                      "liga":  "Arabia Saudí - Pro League",
-                      "partido":  "Al-Shabab – Neom SC",
-                      "pick":  "Tarjetas: Menos de 3,5 en el partido",
-                      "cuota":  "2.12",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "16/12",
-                      "liga":  "Arabia Saudí - Pro League",
-                      "partido":  "Al-Fateh – Al-Kholood",
-                      "pick":  "Córners: Más de 11,5 en el partido",
-                      "cuota":  "2.65",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "15/12",
-                      "liga":  "España - Copa del Rey",
-                      "partido":  "Real Zaragoza – Barcelona",
-                      "pick":  "Tarjetas: Más de 4,5 en el partido",
-                      "cuota":  "2.65",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "15/12",
-                      "liga":  "Italia - Copa Italia",
-                      "partido":  "Bologna – Palermo",
-                      "pick":  "Tarjetas: Más de 3,5 en el partido",
-                      "cuota":  "2.47",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "15/12",
-                      "liga":  "Chipre - First Division",
-                      "partido":  "Omonia Aradippou – Omonia Nicosia",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "2.12",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "15/12",
-                      "liga":  "Arabia Saudita - Professional League",
-                      "partido":  "Al-Hazem – Al-Qadsiah",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.55",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "liga":  "NBA",
-                      "partido":  "Houston Rockets – New York Knicks",
-                      "pick":  "Gana Houston Rockets",
-                      "cuota":  "1.57",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "liga":  "NBA",
-                      "partido":  "Memphis Grizzlies – Golden State Warriors",
-                      "pick":  "Stephen Curry – Más de 21,5 puntos",
-                      "cuota":  "1.60",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "liga":  "NBA",
-                      "partido":  "Boston Celtics – Washington Wizards",
-                      "pick":  "AJ Dybantsa – Más de 14,5 puntos",
-                      "cuota":  "1.60",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "liga":  "NBA",
-                      "partido":  "Charlotte Hornets – Toronto Raptors",
-                      "pick":  "Moussa Diabaté – Más de 1,5 asistencias",
-                      "cuota":  "1.67",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "liga":  "Liga Portugal",
-                      "partido":  "Benfica – Braga",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.65",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "liga":  "LaLiga",
-                      "partido":  "Espanyol – Celta Vigo",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "2.37",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "14/12",
-                      "liga":  "Países Bajos - Eerste Divisie",
-                      "partido":  "FC Emmen – Helmond Sport",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "NFL",
-                      "partido":  "San Francisco 49ers – Los Angeles Rams",
-                      "pick":  "Christian McCaffrey – Anota touchdown",
-                      "cuota":  "1.65",
                       "estado":  "perdido"
                   }
               ]
