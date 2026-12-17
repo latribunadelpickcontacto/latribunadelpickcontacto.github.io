@@ -1,12 +1,12 @@
 {
     "futbol":  {
                    "total":  {
-                                 "pn":  284,
-                                 "pg":  198,
-                                 "pp":  86,
-                                 "pa":  28400000,
-                                 "pgan":  9368000,
-                                 "pper":  8600000,
+                                 "pn":  295,
+                                 "pg":  203,
+                                 "pp":  92,
+                                 "pa":  29500000,
+                                 "pgan":  9954000,
+                                 "pper":  9200000,
                                  "cn":  0,
                                  "cg":  0,
                                  "cp":  0,
@@ -19,13 +19,13 @@
                                  "sa":  0,
                                  "sgan":  0,
                                  "sper":  0,
-                                 "prec":  29168000,
+                                 "prec":  30254000,
                                  "crec":  0,
                                  "srec":  0,
-                                 "netoP":  768000,
+                                 "netoP":  754000,
                                  "netoC":  0,
                                  "netoS":  0,
-                                 "neto":  768000
+                                 "neto":  754000
                              },
                    "dias":  [
                                 {
@@ -505,6 +505,34 @@
                                     "neto":  -227000
                                 },
                                 {
+                                    "k":  "2026-12-03",
+                                    "pn":  2,
+                                    "pg":  0,
+                                    "pp":  2,
+                                    "pa":  200000,
+                                    "pgan":  0,
+                                    "pper":  200000,
+                                    "cn":  0,
+                                    "cg":  0,
+                                    "cp":  0,
+                                    "ca":  0,
+                                    "cgan":  0,
+                                    "cper":  0,
+                                    "sn":  0,
+                                    "sg":  0,
+                                    "sp":  0,
+                                    "sa":  0,
+                                    "sgan":  0,
+                                    "sper":  0,
+                                    "prec":  0,
+                                    "crec":  0,
+                                    "srec":  0,
+                                    "netoP":  -200000,
+                                    "netoC":  0,
+                                    "netoS":  0,
+                                    "neto":  -200000
+                                },
+                                {
                                     "k":  "2026-11-15",
                                     "pn":  18,
                                     "pg":  14,
@@ -757,34 +785,6 @@
                                     "neto":  -186000
                                 },
                                 {
-                                    "k":  "2026-11-16",
-                                    "pn":  10,
-                                    "pg":  5,
-                                    "pp":  5,
-                                    "pa":  1000000,
-                                    "pgan":  191000,
-                                    "pper":  500000,
-                                    "cn":  0,
-                                    "cg":  0,
-                                    "cp":  0,
-                                    "ca":  0,
-                                    "cgan":  0,
-                                    "cper":  0,
-                                    "sn":  0,
-                                    "sg":  0,
-                                    "sp":  0,
-                                    "sa":  0,
-                                    "sgan":  0,
-                                    "sper":  0,
-                                    "prec":  691000,
-                                    "crec":  0,
-                                    "srec":  0,
-                                    "netoP":  -309000,
-                                    "netoC":  0,
-                                    "netoS":  0,
-                                    "neto":  -309000
-                                },
-                                {
                                     "k":  "2026-11-12",
                                     "pn":  6,
                                     "pg":  6,
@@ -813,13 +813,13 @@
                                     "neto":  233000
                                 },
                                 {
-                                    "k":  "2026-12-03",
-                                    "pn":  2,
-                                    "pg":  0,
-                                    "pp":  2,
-                                    "pa":  200000,
-                                    "pgan":  0,
-                                    "pper":  200000,
+                                    "k":  "2026-12-13",
+                                    "pn":  9,
+                                    "pg":  4,
+                                    "pp":  5,
+                                    "pa":  900000,
+                                    "pgan":  300000,
+                                    "pper":  500000,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -832,7 +832,7 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  0,
+                                    "prec":  700000,
                                     "crec":  0,
                                     "srec":  0,
                                     "netoP":  -200000,
@@ -867,6 +867,34 @@
                                     "netoC":  0,
                                     "netoS":  0,
                                     "neto":  269000
+                                },
+                                {
+                                    "k":  "2026-11-16",
+                                    "pn":  10,
+                                    "pg":  5,
+                                    "pp":  5,
+                                    "pa":  1000000,
+                                    "pgan":  191000,
+                                    "pper":  500000,
+                                    "cn":  0,
+                                    "cg":  0,
+                                    "cp":  0,
+                                    "ca":  0,
+                                    "cgan":  0,
+                                    "cper":  0,
+                                    "sn":  0,
+                                    "sg":  0,
+                                    "sp":  0,
+                                    "sa":  0,
+                                    "sgan":  0,
+                                    "sper":  0,
+                                    "prec":  691000,
+                                    "crec":  0,
+                                    "srec":  0,
+                                    "netoP":  -309000,
+                                    "netoC":  0,
+                                    "netoS":  0,
+                                    "neto":  -309000
                                 },
                                 {
                                     "k":  "2026-12-11",
@@ -925,13 +953,13 @@
                                     "neto":  -160000
                                 },
                                 {
-                                    "k":  "2026-12-13",
-                                    "pn":  9,
-                                    "pg":  4,
-                                    "pp":  5,
-                                    "pa":  900000,
-                                    "pgan":  300000,
-                                    "pper":  500000,
+                                    "k":  "2026-12-17",
+                                    "pn":  11,
+                                    "pg":  5,
+                                    "pp":  6,
+                                    "pa":  1100000,
+                                    "pgan":  586000,
+                                    "pper":  600000,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -944,13 +972,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  700000,
+                                    "prec":  1086000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  -200000,
+                                    "netoP":  -14000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  -200000
+                                    "neto":  -14000
                                 },
                                 {
                                     "k":  "2026-12-05",
@@ -1068,12 +1096,12 @@
                                    },
                                    {
                                        "k":  "2026-12-14",
-                                       "pn":  17,
-                                       "pg":  14,
-                                       "pp":  3,
-                                       "pa":  1700000,
-                                       "pgan":  1244000,
-                                       "pper":  300000,
+                                       "pn":  28,
+                                       "pg":  19,
+                                       "pp":  9,
+                                       "pa":  2800000,
+                                       "pgan":  1830000,
+                                       "pper":  900000,
                                        "cn":  0,
                                        "cg":  0,
                                        "cp":  0,
@@ -1086,13 +1114,13 @@
                                        "sa":  0,
                                        "sgan":  0,
                                        "sper":  0,
-                                       "prec":  2644000,
+                                       "prec":  3730000,
                                        "crec":  0,
                                        "srec":  0,
-                                       "netoP":  944000,
+                                       "netoP":  930000,
                                        "netoC":  0,
                                        "netoS":  0,
-                                       "neto":  944000
+                                       "neto":  930000
                                    },
                                    {
                                        "k":  "2026-11-09",
@@ -1154,12 +1182,12 @@
                    "meses":  [
                                  {
                                      "k":  "2026-12",
-                                     "pn":  102,
-                                     "pg":  66,
-                                     "pp":  36,
-                                     "pa":  10200000,
-                                     "pgan":  4150000,
-                                     "pper":  3600000,
+                                     "pn":  113,
+                                     "pg":  71,
+                                     "pp":  42,
+                                     "pa":  11300000,
+                                     "pgan":  4736000,
+                                     "pper":  4200000,
                                      "cn":  0,
                                      "cg":  0,
                                      "cp":  0,
@@ -1172,13 +1200,13 @@
                                      "sa":  0,
                                      "sgan":  0,
                                      "sper":  0,
-                                     "prec":  10750000,
+                                     "prec":  11836000,
                                      "crec":  0,
                                      "srec":  0,
-                                     "netoP":  550000,
+                                     "netoP":  536000,
                                      "netoC":  0,
                                      "netoS":  0,
-                                     "neto":  550000
+                                     "neto":  536000
                                  },
                                  {
                                      "k":  "2026-11",
@@ -1211,11 +1239,139 @@
                              ],
                    "ultimos":  [
                                    {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Inter Club d\u0027Escaldes – Aarhus",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "2.02",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Jablonec – Iberia 1999",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "2.22",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Nordsjælland – Kuopion PS",
+                                       "pick":  "Tarjetas: Menos de 3,5 en el partido",
+                                       "cuota":  "2.65",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Borac Banja Luka – Riga",
+                                       "pick":  "Córners: Más de 10,5 en el partido",
+                                       "cuota":  "2.67",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "CSKA Sofia – Thun",
+                                       "pick":  "Córners: Más de 10,5 en el partido",
+                                       "cuota":  "2.45",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Braga – Egnatia",
+                                       "pick":  "Córners: Más de 9,5 en el partido",
+                                       "cuota":  "2.22",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Atalanta – Mjällby",
+                                       "pick":  "Córners: Más de 10,5 en el partido",
+                                       "cuota":  "2.45",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Ajax – Getafe",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "2.05",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Universitatea Craiova – FC Copenhagen",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "2.00",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Pafos – Hearts",
+                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
+                                       "cuota":  "2.80",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Pafos – Hearts",
+                                       "pick":  "Más de 2,5 goles",
+                                       "cuota":  "1.55",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Atalanta – Mjällby",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.52",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "UEFA Conference League",
+                                       "partido":  "Kauno Žalgiris – SC Freiburg",
+                                       "pick":  "Más de 2,5 goles",
+                                       "cuota":  "1.72",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "Noruega - Eliteserien",
+                                       "partido":  "Kongsvinger – Ham-Kam",
+                                       "pick":  "Más de 2,5 goles",
+                                       "cuota":  "1.57",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "17/12",
+                                       "liga":  "Arabia Saudí - Pro League",
+                                       "partido":  "Al-Hilal – Abha",
+                                       "pick":  "Más de 2,5 goles",
+                                       "cuota":  "1.26",
+                                       "estado":  "perdido"
+                                   },
+                                   {
                                        "fecha":  "16/12",
                                        "liga":  "Colombia - Primera A",
                                        "partido":  "Atlético Bucaramanga – Independiente Santa Fe",
                                        "pick":  "Goles: Más de 1,5 en el partido",
                                        "cuota":  "1.37",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "16/12",
+                                       "liga":  "España - Copa del Rey",
+                                       "partido":  "Rayo Majadahonda – Osasuna",
+                                       "pick":  "Goles: Más de 1,5 en el partido",
+                                       "cuota":  "1.27",
                                        "estado":  "ganado"
                                    },
                                    {
@@ -1237,137 +1393,9 @@
                                    {
                                        "fecha":  "16/12",
                                        "liga":  "España - Copa del Rey",
-                                       "partido":  "Rayo Majadahonda – Osasuna",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.27",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "16/12",
-                                       "liga":  "España - Copa del Rey",
                                        "partido":  "Girona – Alavés",
                                        "pick":  "Córners: Más de 8,5 en el partido",
                                        "cuota":  "1.55",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "16/12",
-                                       "liga":  "Arabia Saudí - Pro League",
-                                       "partido":  "Al-Fayha – Al-Nassr",
-                                       "pick":  "Tarjetas: Más de 2,5 en el partido",
-                                       "cuota":  "1.60",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "16/12",
-                                       "liga":  "Arabia Saudí - Pro League",
-                                       "partido":  "Al-Shabab – Neom SC",
-                                       "pick":  "Tarjetas: Menos de 3,5 en el partido",
-                                       "cuota":  "2.12",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "16/12",
-                                       "liga":  "Arabia Saudí - Pro League",
-                                       "partido":  "Al-Fateh – Al-Kholood",
-                                       "pick":  "Córners: Más de 11,5 en el partido",
-                                       "cuota":  "2.65",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "15/12",
-                                       "liga":  "España - Copa del Rey",
-                                       "partido":  "Real Zaragoza – Barcelona",
-                                       "pick":  "Tarjetas: Más de 4,5 en el partido",
-                                       "cuota":  "2.65",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "15/12",
-                                       "liga":  "Italia - Copa Italia",
-                                       "partido":  "Bologna – Palermo",
-                                       "pick":  "Tarjetas: Más de 3,5 en el partido",
-                                       "cuota":  "2.47",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "15/12",
-                                       "liga":  "Chipre - First Division",
-                                       "partido":  "Omonia Aradippou – Omonia Nicosia",
-                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                                       "cuota":  "2.12",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "15/12",
-                                       "liga":  "Arabia Saudita - Professional League",
-                                       "partido":  "Al-Hazem – Al-Qadsiah",
-                                       "pick":  "Córners: Más de 9,5 en el partido",
-                                       "cuota":  "1.55",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "14/12",
-                                       "liga":  "Liga Portugal",
-                                       "partido":  "Benfica – Braga",
-                                       "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                                       "cuota":  "1.65",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "14/12",
-                                       "liga":  "LaLiga",
-                                       "partido":  "Espanyol – Celta Vigo",
-                                       "pick":  "Córners: Más de 9,5 en el partido",
-                                       "cuota":  "2.37",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "14/12",
-                                       "liga":  "Países Bajos - Eerste Divisie",
-                                       "partido":  "FC Emmen – Helmond Sport",
-                                       "pick":  "Córners: Más de 9,5 en el partido",
-                                       "cuota":  "1.52",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "13/12",
-                                       "liga":  "Inglaterra - Premier League",
-                                       "partido":  "Crystal Palace – Manchester United",
-                                       "pick":  "Más de 2,5 goles",
-                                       "cuota":  "1.53",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "13/12",
-                                       "liga":  "Serie B",
-                                       "partido":  "Modena – Catanzaro",
-                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                                       "cuota":  "1.90",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "13/12",
-                                       "liga":  "Serie A",
-                                       "partido":  "Parma – Fiorentina",
-                                       "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                                       "cuota":  "1.57",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "13/12",
-                                       "liga":  "Eliteserien",
-                                       "partido":  "Rosenborg – KFUM Oslo",
-                                       "pick":  "Ambos anotan: Sí",
-                                       "cuota":  "1.72",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "13/12",
-                                       "liga":  "Serie B",
-                                       "partido":  "Virtus Entella – Arezzo",
-                                       "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                                       "cuota":  "1.75",
                                        "estado":  "perdido"
                                    }
                                ]
