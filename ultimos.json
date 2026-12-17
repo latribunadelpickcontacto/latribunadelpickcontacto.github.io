@@ -2,6 +2,14 @@
     "picks":  [
                   {
                       "fecha":  "16/12",
+                      "liga":  "Colombia - Primera A",
+                      "partido":  "Atlético Bucaramanga – Independiente Santa Fe",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.37",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "16/12",
                       "liga":  "Italia - Copa Italia",
                       "partido":  "Napoli – Fiorentina",
                       "pick":  "Ambos anotan: Sí",
@@ -58,18 +66,18 @@
                   },
                   {
                       "fecha":  "15/12",
-                      "liga":  "Italia - Copa Italia",
-                      "partido":  "Bologna – Palermo",
-                      "pick":  "Tarjetas: Más de 3,5 en el partido",
-                      "cuota":  "2.47",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "15/12",
                       "liga":  "España - Copa del Rey",
                       "partido":  "Real Zaragoza – Barcelona",
                       "pick":  "Tarjetas: Más de 4,5 en el partido",
                       "cuota":  "2.65",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "15/12",
+                      "liga":  "Italia - Copa Italia",
+                      "partido":  "Bologna – Palermo",
+                      "pick":  "Tarjetas: Más de 3,5 en el partido",
+                      "cuota":  "2.47",
                       "estado":  "ganado"
                   },
                   {
@@ -150,14 +158,6 @@
                       "partido":  "San Francisco 49ers – Los Angeles Rams",
                       "pick":  "Christian McCaffrey – Anota touchdown",
                       "cuota":  "1.65",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "13/12",
-                      "liga":  "NFL",
-                      "partido":  "Las Vegas Raiders – Los Angeles Chargers",
-                      "pick":  "Gana Las Vegas Raiders",
-                      "cuota":  "1.62",
                       "estado":  "perdido"
                   }
               ]
