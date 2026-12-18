@@ -3,7 +3,7 @@
     "meta":  1000000,
     "acumulado":  152000,
     "maximo":  152000,
-    "estado":  "en curso",
+    "estado":  "perdido",
     "rondas":  2,
     "dias":  [
                  {
@@ -22,9 +22,9 @@
                      "partido":  "Kasımpaşa – Fenerbahçe",
                      "pick":  "Más de 2,5 goles en el partido",
                      "cuota":  "1.53",
-                     "estado":  "abierto",
+                     "estado":  "perdido",
                      "apuesta":  152000,
-                     "despues":  152000
+                     "despues":  0
                  }
              ]
 }
