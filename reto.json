@@ -15,6 +15,16 @@
                      "estado":  "ganado",
                      "apuesta":  100000,
                      "despues":  152000
+                 },
+                 {
+                     "dia":  2,
+                     "fecha":  "18/12",
+                     "partido":  "Kasımpaşa – Fenerbahçe",
+                     "pick":  "Más de 2,5 goles en el partido",
+                     "cuota":  "1.53",
+                     "estado":  "abierto",
+                     "apuesta":  152000,
+                     "despues":  152000
                  }
              ]
 }
