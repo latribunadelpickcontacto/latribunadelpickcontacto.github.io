@@ -2,48 +2,6 @@
     "fecha":  "19/12",
     "picks":  [
                   {
-                      "fecha":  "18/12",
-                      "hora":  "7:30 pm",
-                      "deporte":  "NBA",
-                      "liga":  "NBA",
-                      "partido":  "Brooklyn Nets – Orlando Magic",
-                      "pick":  "Julius Randle – Más de 18,5 puntos",
-                      "cuota":  "1.53",
-                      "stake":  "1",
-                      "prob":  "78",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "hora":  "8:00 pm",
-                      "deporte":  "NBA",
-                      "liga":  "NBA",
-                      "partido":  "Miami Heat – Los Angeles Clippers",
-                      "pick":  "Darius Garland – Más de 5,5 asistencias",
-                      "cuota":  "1.50",
-                      "stake":  "1",
-                      "prob":  "77",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "hora":  "8:00 pm",
-                      "deporte":  "NBA",
-                      "liga":  "NBA",
-                      "partido":  "New Orleans Pelicans – Sacramento Kings",
-                      "pick":  "Zion Williamson – Más de 21,5 puntos",
-                      "cuota":  "1.60",
-                      "stake":  "1",
-                      "prob":  "79",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
                       "fecha":  "19/12",
                       "hora":  "8:00 am",
                       "deporte":  "Fútbol",
