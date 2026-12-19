@@ -1,6 +1,102 @@
 {
     "picks":  [
                   {
+                      "fecha":  "19/12",
+                      "liga":  "Países Bajos - VriendenLoterij Eredivisie",
+                      "partido":  "FC Utrecht – SC Heerenveen",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.50",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Alemania - 2. Bundesliga",
+                      "partido":  "VfL Bochum – 1. FC Magdeburg",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.50",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Países Bajos - Eerste Divisie",
+                      "partido":  "Almere City – Vitesse",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.45",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Países Bajos - VriendenLoterij Eredivisie",
+                      "partido":  "Excelsior – AZ Alkmaar",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.60",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Premier League",
+                      "partido":  "Bournemouth – Coventry City",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.57",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "Mainz 05 – 1. FC Köln",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.50",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "SV Elversberg – Hamburger SV",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.53",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "FC Augsburg – SC Paderborn",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.44",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Serie B",
+                      "partido":  "Juve Stabia – Mantova",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.55",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "LaLiga",
+                      "partido":  "Sevilla – Racing de Santander",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.47",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Turquía - Süper Lig",
+                      "partido":  "Başakşehir – Erzurumspor",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.60",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "19/12",
+                      "liga":  "Alemania - 2. Bundesliga",
+                      "partido":  "Karlsruher SC – Dynamo Dresden",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.47",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "18/12",
                       "liga":  "Italia - Serie A",
                       "partido":  "Lecce – Inter",
@@ -26,14 +122,6 @@
                   },
                   {
                       "fecha":  "18/12",
-                      "liga":  "Países Bajos - Eerste Divisie",
-                      "partido":  "Volendam – Emmen",
-                      "pick":  "Córners: Más de 11,5 en el partido",
-                      "cuota":  "2.50",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "18/12",
                       "liga":  "Países Bajos - VriendenLoterij Eredivisie",
                       "partido":  "Telstar – Willem II",
                       "pick":  "Goles: Más de 3,5 en el partido",
@@ -42,10 +130,10 @@
                   },
                   {
                       "fecha":  "18/12",
-                      "liga":  "Arabia Saudí - Pro League",
-                      "partido":  "Al-Taawoun – Al Faisaly",
-                      "pick":  "Goles: Más de 3,5 en el partido",
-                      "cuota":  "3.10",
+                      "liga":  "Países Bajos - Eerste Divisie",
+                      "partido":  "Volendam – Emmen",
+                      "pick":  "Córners: Más de 11,5 en el partido",
+                      "cuota":  "2.50",
                       "estado":  "perdido"
                   },
                   {
@@ -58,107 +146,19 @@
                   },
                   {
                       "fecha":  "18/12",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Taawoun – Al Faisaly",
+                      "pick":  "Goles: Más de 3,5 en el partido",
+                      "cuota":  "3.10",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "18/12",
                       "liga":  "Turquía - Süper Lig",
                       "partido":  "Kasımpaşa – Fenerbahçe",
                       "pick":  "Más de 2,5 goles en el partido",
                       "cuota":  "1.53",
                       "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Jablonec – Iberia 1999",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "2.22",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Universitatea Craiova – FC Copenhagen",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "2.00",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Nordsjælland – Kuopion PS",
-                      "pick":  "Tarjetas: Menos de 3,5 en el partido",
-                      "cuota":  "2.65",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Inter Club d\u0027Escaldes – Aarhus",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "2.02",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Braga – Egnatia",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "2.22",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Atalanta – Mjällby",
-                      "pick":  "Córners: Más de 10,5 en el partido",
-                      "cuota":  "2.45",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Pafos – Hearts",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "2.80",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Ajax – Getafe",
-                      "pick":  "Tarjetas: Menos de 4,5 en el partido",
-                      "cuota":  "2.05",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Atalanta – Mjällby",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "Borac Banja Luka – Riga",
-                      "pick":  "Córners: Más de 10,5 en el partido",
-                      "cuota":  "2.67",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "17/12",
-                      "liga":  "UEFA Conference League",
-                      "partido":  "CSKA Sofia – Thun",
-                      "pick":  "Córners: Más de 10,5 en el partido",
-                      "cuota":  "2.45",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "16/12",
-                      "liga":  "Colombia - Primera A",
-                      "partido":  "Atlético Bucaramanga – Independiente Santa Fe",
-                      "pick":  "Goles: Más de 1,5 en el partido",
-                      "cuota":  "1.37",
-                      "estado":  "ganado"
                   }
               ]
 }
