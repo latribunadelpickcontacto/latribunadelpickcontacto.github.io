@@ -75,9 +75,9 @@
                   {
                       "fecha":  "19/12",
                       "liga":  "Alemania - Bundesliga",
-                      "partido":  "Mainz 05 – 1. FC Köln",
+                      "partido":  "FC Augsburg – SC Paderborn",
                       "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.50",
+                      "cuota":  "1.44",
                       "estado":  "ganado"
                   },
                   {
@@ -91,9 +91,9 @@
                   {
                       "fecha":  "19/12",
                       "liga":  "Alemania - Bundesliga",
-                      "partido":  "FC Augsburg – SC Paderborn",
+                      "partido":  "Mainz 05 – 1. FC Köln",
                       "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.44",
+                      "cuota":  "1.50",
                       "estado":  "ganado"
                   },
                   {
@@ -130,34 +130,34 @@
                   },
                   {
                       "fecha":  "18/12",
-                      "liga":  "Italia - Serie A",
-                      "partido":  "Lecce – Inter",
-                      "pick":  "Córners: Más de 10,5 en el partido",
-                      "cuota":  "2.42",
+                      "liga":  "NBA",
+                      "partido":  "Miami Heat – Los Angeles Clippers",
+                      "pick":  "Darius Garland – Más de 5,5 asistencias",
+                      "cuota":  "1.50",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "18/12",
+                      "liga":  "NBA",
+                      "partido":  "New Orleans Pelicans – Sacramento Kings",
+                      "pick":  "Zion Williamson – Más de 21,5 puntos",
+                      "cuota":  "1.60",
                       "estado":  "perdido"
                   },
                   {
                       "fecha":  "18/12",
-                      "liga":  "Italia - Serie B",
-                      "partido":  "Verona – Cremonese",
-                      "pick":  "Córners: Más de 10,5 en el partido",
-                      "cuota":  "2.85",
+                      "liga":  "NBA",
+                      "partido":  "Brooklyn Nets – Orlando Magic",
+                      "pick":  "Julius Randle – Más de 18,5 puntos",
+                      "cuota":  "1.53",
                       "estado":  "ganado"
                   },
                   {
                       "fecha":  "18/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "Bayern München – Werder Bremen",
-                      "pick":  "Córners: Menos de 9,5 en el partido",
-                      "cuota":  "2.62",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "Países Bajos - Eerste Divisie",
-                      "partido":  "Volendam – Emmen",
-                      "pick":  "Córners: Más de 11,5 en el partido",
-                      "cuota":  "2.50",
+                      "liga":  "NBA",
+                      "partido":  "Charlotte Hornets – Oklahoma City Thunder",
+                      "pick":  "Gana Oklahoma City Thunder",
+                      "cuota":  "1.55",
                       "estado":  "perdido"
                   }
               ]
