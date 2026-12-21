@@ -1,6 +1,38 @@
 {
     "picks":  [
                   {
+                      "fecha":  "20/12",
+                      "liga":  "Serie A",
+                      "partido":  "Atalanta – Napoli",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.44",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "20/12",
+                      "liga":  "Premier League",
+                      "partido":  "Arsenal – Manchester United",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.47",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "20/12",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "1. FC Union Berlin – TSG Hoffenheim",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.44",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "20/12",
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "1. FC Union Berlin – TSG Hoffenheim",
+                      "pick":  "Ambos anotan: Sí",
+                      "cuota":  "1.45",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "19/12",
                       "liga":  "Países Bajos - VriendenLoterij Eredivisie",
                       "partido":  "FC Utrecht – SC Heerenveen",
@@ -106,14 +138,6 @@
                   },
                   {
                       "fecha":  "18/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "Bayern München – Werder Bremen",
-                      "pick":  "Córners: Menos de 9,5 en el partido",
-                      "cuota":  "2.62",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "18/12",
                       "liga":  "Italia - Serie B",
                       "partido":  "Verona – Cremonese",
                       "pick":  "Córners: Más de 10,5 en el partido",
@@ -122,11 +146,11 @@
                   },
                   {
                       "fecha":  "18/12",
-                      "liga":  "Países Bajos - VriendenLoterij Eredivisie",
-                      "partido":  "Telstar – Willem II",
-                      "pick":  "Goles: Más de 3,5 en el partido",
-                      "cuota":  "2.52",
-                      "estado":  "perdido"
+                      "liga":  "Alemania - Bundesliga",
+                      "partido":  "Bayern München – Werder Bremen",
+                      "pick":  "Córners: Menos de 9,5 en el partido",
+                      "cuota":  "2.62",
+                      "estado":  "ganado"
                   },
                   {
                       "fecha":  "18/12",
@@ -134,30 +158,6 @@
                       "partido":  "Volendam – Emmen",
                       "pick":  "Córners: Más de 11,5 en el partido",
                       "cuota":  "2.50",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "Italia - Serie A",
-                      "partido":  "Frosinone – Lazio",
-                      "pick":  "Tarjetas: Menos de 3,5 en el partido",
-                      "cuota":  "2.72",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "Arabia Saudí - Pro League",
-                      "partido":  "Al-Taawoun – Al Faisaly",
-                      "pick":  "Goles: Más de 3,5 en el partido",
-                      "cuota":  "3.10",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "Turquía - Süper Lig",
-                      "partido":  "Kasımpaşa – Fenerbahçe",
-                      "pick":  "Más de 2,5 goles en el partido",
-                      "cuota":  "1.53",
                       "estado":  "perdido"
                   }
               ]
