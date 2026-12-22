@@ -1,6 +1,118 @@
 {
     "picks":  [
                   {
+                      "fecha":  "21/12",
+                      "liga":  "NBA",
+                      "partido":  "Los Angeles Clippers – Denver Nuggets",
+                      "pick":  "Derrick Jones Jr. – Más de 6,5 puntos",
+                      "cuota":  "1.62",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "NBA",
+                      "partido":  "Los Angeles Lakers – Indiana Pacers",
+                      "pick":  "Walker Kessler – Más de 9,5 rebotes",
+                      "cuota":  "1.53",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "NBA",
+                      "partido":  "New Orleans Pelicans – Memphis Grizzlies",
+                      "pick":  "Zion Williamson – Más de 19,5 puntos",
+                      "cuota":  "1.60",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "NBA",
+                      "partido":  "Orlando Magic – Sacramento Kings",
+                      "pick":  "Zach LaVine – Más de 2,5 rebotes",
+                      "cuota":  "1.52",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "NBA",
+                      "partido":  "Charlotte Hornets – Philadelphia 76ers",
+                      "pick":  "VJ Edgecombe – Más de 3,5 asistencias",
+                      "cuota":  "1.75",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "NBA",
+                      "partido":  "Charlotte Hornets – Philadelphia 76ers",
+                      "pick":  "Charlotte Hornets +1,5 (hándicap)",
+                      "cuota":  "1.87",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "Portugal - Liga Portugal Betclic",
+                      "partido":  "Famalicão – Porto",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.26",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "España - LaLiga",
+                      "partido":  "Athletic Club – Real Betis",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.55",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Chelsea – Aston Villa",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.57",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "España - Segunda División",
+                      "partido":  "Celta Fortuna – Eldense",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.28",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "Rumania - Superliga",
+                      "partido":  "U. Craiova – Oțelul Galați",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.22",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Ittihad – Al-Shabab",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.47",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "Turquía - Trendyol Süper Lig",
+                      "partido":  "Trabzonspor – Kocaelispor",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.26",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "21/12",
+                      "liga":  "Chipre - First Division",
+                      "partido":  "Olympiakos Nicosia – Pafos",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.25",
+                      "estado":  "perdido"
+                  },
+                  {
                       "fecha":  "20/12",
                       "liga":  "Serie A",
                       "partido":  "Atalanta – Napoli",
@@ -47,118 +159,6 @@
                       "pick":  "Ambos anotan: Sí",
                       "cuota":  "1.50",
                       "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Países Bajos - Eerste Divisie",
-                      "partido":  "Almere City – Vitesse",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.45",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Países Bajos - VriendenLoterij Eredivisie",
-                      "partido":  "Excelsior – AZ Alkmaar",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.60",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Premier League",
-                      "partido":  "Bournemouth – Coventry City",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.57",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "FC Augsburg – SC Paderborn",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.44",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "SV Elversberg – Hamburger SV",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.53",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "Mainz 05 – 1. FC Köln",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.50",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Serie B",
-                      "partido":  "Juve Stabia – Mantova",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.55",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "LaLiga",
-                      "partido":  "Sevilla – Racing de Santander",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.47",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Turquía - Süper Lig",
-                      "partido":  "Başakşehir – Erzurumspor",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.60",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Alemania - 2. Bundesliga",
-                      "partido":  "Karlsruher SC – Dynamo Dresden",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.47",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "NBA",
-                      "partido":  "Miami Heat – Los Angeles Clippers",
-                      "pick":  "Darius Garland – Más de 5,5 asistencias",
-                      "cuota":  "1.50",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "NBA",
-                      "partido":  "New Orleans Pelicans – Sacramento Kings",
-                      "pick":  "Zion Williamson – Más de 21,5 puntos",
-                      "cuota":  "1.60",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "NBA",
-                      "partido":  "Brooklyn Nets – Orlando Magic",
-                      "pick":  "Julius Randle – Más de 18,5 puntos",
-                      "cuota":  "1.53",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "18/12",
-                      "liga":  "NBA",
-                      "partido":  "Charlotte Hornets – Oklahoma City Thunder",
-                      "pick":  "Gana Oklahoma City Thunder",
-                      "cuota":  "1.55",
-                      "estado":  "perdido"
                   }
               ]
 }
