@@ -42,6 +42,48 @@
                       "estado":  "abierto",
                       "reto":  false,
                       "dia":  0
+                  },
+                  {
+                      "fecha":  "22/12",
+                      "hora":  "8:00 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Oklahoma City Thunder – Detroit Pistons",
+                      "pick":  "Ausar Thompson – Más de 9,5 puntos",
+                      "cuota":  "1.55",
+                      "stake":  "1",
+                      "prob":  "78",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
+                  },
+                  {
+                      "fecha":  "22/12",
+                      "hora":  "8:00 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Oklahoma City Thunder – Detroit Pistons",
+                      "pick":  "Daniss Jenkins – Más de 13,5 puntos",
+                      "cuota":  "1.62",
+                      "stake":  "1",
+                      "prob":  "77",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
+                  },
+                  {
+                      "fecha":  "22/12",
+                      "hora":  "10:30 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Golden State Warriors – Dallas Mavericks",
+                      "pick":  "Stephen Curry – Más de 22,5 puntos",
+                      "cuota":  "1.55",
+                      "stake":  "1",
+                      "prob":  "82",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
                   }
               ]
 }
