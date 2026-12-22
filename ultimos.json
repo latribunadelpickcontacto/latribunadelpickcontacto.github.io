@@ -1,6 +1,22 @@
 {
     "picks":  [
                   {
+                      "fecha":  "22/12",
+                      "liga":  "Portugal - Liga Portugal Betclic",
+                      "partido":  "Sporting CP – Estoril Praia",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.44",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "22/12",
+                      "liga":  "Portugal - Liga Portugal Betclic",
+                      "partido":  "Sporting Braga – Académico Viseu",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.42",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "21/12",
                       "liga":  "NBA",
                       "partido":  "Los Angeles Clippers – Denver Nuggets",
@@ -142,22 +158,6 @@
                       "partido":  "1. FC Union Berlin – TSG Hoffenheim",
                       "pick":  "Ambos anotan: Sí",
                       "cuota":  "1.45",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Países Bajos - VriendenLoterij Eredivisie",
-                      "partido":  "FC Utrecht – SC Heerenveen",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.50",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "19/12",
-                      "liga":  "Alemania - 2. Bundesliga",
-                      "partido":  "VfL Bochum – 1. FC Magdeburg",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.50",
                       "estado":  "ganado"
                   }
               ]
