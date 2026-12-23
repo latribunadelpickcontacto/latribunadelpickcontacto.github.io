@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de apuestas combinadas y stake | La Tribuna del Pick</title>
+<meta name="description" content="Calcula gratis la cuota de una combinada, cuánto se recibe y cuánto apartar de tu presupuesto en cada pick. +18.">
+<link rel="canonical" href="https://latribunadelpick.com/calculadora/">
+<meta property="og:title" content="Calculadora de combinadas y stake">
+<meta property="og:image" content="https://latribunadelpick.com/og-image.png">
+<style>
+body{margin:0;background:#0B0C0E;color:#E9E6DF;font:17px/1.6 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:620px;margin:0 auto;padding:24px 18px 60px}
+a{color:#E5C77B}h1{font:600 1.7rem/1.25 Georgia,serif}h2{font-size:1.15rem;color:#E5C77B;margin:0 0 8px}
+.c{background:#141619;border:1px solid rgba(212,175,55,.2);border-radius:12px;padding:16px 18px;margin:16px 0}
+label{display:block;margin:10px 0 4px;color:#9a968d;font-size:.9rem}
+input{box-sizing:border-box;width:100%;background:#0B0C0E;color:#E9E6DF;border:1px solid #333;border-radius:8px;padding:10px;font-size:1rem}
+button{margin-top:10px;background:none;color:#E5C77B;border:1px solid #E5C77B;border-radius:8px;padding:8px 14px;cursor:pointer}
+output{display:block;margin-top:14px;font-weight:600;white-space:pre-line}.m{color:#9a968d;font-size:.9rem}
+</style>
+</head>
+<body><main>
+<p class="m"><a href="/">La Tribuna del Pick</a> &middot; <a href="/pronosticos/">Pronósticos</a> &middot; <a href="/aprende/">Aprende</a></p>
+<h1>Calculadora de combinadas y stake</h1>
+<div class="c"><h2>Combinada</h2>
+<label for="v">Valor apostado ($)</label><input id="v" type="number" min="0" inputmode="decimal" value="10000">
+<label>Cuota de cada pick</label><div id="cs"></div>
+<button type="button" id="mas">+ Agregar pick</button>
+<output id="r1"></output></div>
+<div class="c"><h2>Stake</h2>
+<label for="b">Tu presupuesto total ($)</label><input id="b" type="number" min="0" inputmode="decimal" value="100000">
+<label for="p">Porcentaje por pick (%)</label><input id="p" type="number" min="0" max="100" step="0.5" inputmode="decimal" value="2">
+<output id="r2"></output></div>
+<p><a href="/aprende/que-es-una-combinada/">Qué es una combinada</a> &middot; <a href="/aprende/que-es-el-stake/">Qué es el stake</a></p>
+<p class="m">+18. Juega con responsabilidad: ningún pick garantiza ganar. Los cálculos son informativos.</p>
+</main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},cs=$("cs");
+var pesos=function(n){return "$"+Math.round(n).toLocaleString("es-CO")};
+function fila(){var i=document.createElement("input");i.type="number";i.step="0.01";i.min="1";i.inputMode="decimal";i.placeholder="Ej: 1.50";i.style.marginBottom="6px";i.setAttribute("aria-label","Cuota");cs.appendChild(i)}
+function calc(){
+ var c=[].map.call(cs.children,function(i){return parseFloat(i.value)}).filter(function(x){return x>1});
+ var v=parseFloat($("v").value)||0,t=c.reduce(function(a,x){return a*x},1);
+ $("r1").textContent=c.length?"Cuota total: "+t.toFixed(2)+"\nSe recibe: "+pesos(v*t)+"\nGanancia: "+pesos(v*t-v):"Escribe al menos una cuota mayor que 1.";
+ var b=parseFloat($("b").value)||0,p=parseFloat($("p").value)||0;
+ $("r2").textContent="Por cada pick: "+pesos(b*p/100);
+}
+fila();fila();
+$("mas").onclick=function(){if(cs.children.length<15){fila()}};
+document.addEventListener("input",calc);calc();
+if(location.hostname==="latribunadelpick.com")fetch("https://abacus.jasoncameron.dev/hit/latribunadelpick-web/visitas").catch(function(){});
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cd1e2f4eb78a48a99faa0058f4ed5c37"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
