@@ -2,6 +2,14 @@
     "picks":  [
                   {
                       "fecha":  "22/12",
+                      "liga":  "NBA",
+                      "partido":  "Washington Wizards – Toronto Raptors",
+                      "pick":  "Anthony Davis – Más de 34,5 puntos + rebotes + asistencias",
+                      "cuota":  "1.60",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "22/12",
                       "liga":  "Portugal - Liga Portugal Betclic",
                       "partido":  "Sporting CP – Estoril Praia",
                       "pick":  "Córners: Más de 8,5 en el partido",
@@ -150,14 +158,6 @@
                       "partido":  "1. FC Union Berlin – TSG Hoffenheim",
                       "pick":  "Goles: Más de 2,5 en el partido",
                       "cuota":  "1.44",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "20/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "1. FC Union Berlin – TSG Hoffenheim",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.45",
                       "estado":  "ganado"
                   }
               ]
