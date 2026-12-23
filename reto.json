@@ -2,8 +2,8 @@
     "tema":  "reyes",
     "inicio":  100000,
     "meta":  1000000,
-    "acumulado":  100000,
-    "maximo":  100000,
+    "acumulado":  150000,
+    "maximo":  150000,
     "estado":  "en curso",
     "rondas":  1,
     "dias":  [
@@ -13,9 +13,9 @@
                      "partido":  "Al-Ahli – Al-Nassr",
                      "pick":  "Más de 2,5 goles en el partido",
                      "cuota":  "1.50",
-                     "estado":  "abierto",
+                     "estado":  "ganado",
                      "apuesta":  100000,
-                     "despues":  100000
+                     "despues":  150000
                  }
              ]
 }
