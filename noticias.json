@@ -1,66 +1,66 @@
 {
     "noticias":  [
                      {
-                         "t":  "¿Se despidió? Santa Fe perdería a una figura para la Libertadores",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/se-despidio-santa-fe-perderia-a-una-figura-para-la-libertadores-487598",
+                         "t":  "En cabeza de Chaux y Baldomero, Medellín anunció 5 salidas para 2027",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/en-cabeza-de-chaux-y-baldomero-medellin-anuncio-5-salidas-para-2027-451897",
                          "f":  "Win Sports",
-                         "d":  "2026-12-23T13:30:41Z",
+                         "d":  "2026-12-23T18:21:29Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Nahuel Bustos agradece a Santa Fe y Talleres lo espera",
-                         "u":  "https://colombia.as.com/futbol/nahuel-bustos-agradece-a-santa-fe-y-talleres-lo-espera-f202612-n/",
+                         "t":  "Wuilker Faríñez habría acordado llegar a Atlético Nacional y dejó a Junior buscando arquero",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/wuilker-farinez-habria-acordado-llegar-a-atletico-nacional-y-dejo-a-junior-buscando-arquero-3611520",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-23T18:07:13Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Nacional firmaría a campeón con Independiente Santa Fe",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-firmaria-a-campeon-con-independiente-santa-fe-487653",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-23T17:57:15Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Nacional va por Fagúndez: conozca los detalles de la operación que incluye a un jugador",
+                         "u":  "https://caracol.com.co/2026/12/23/atletico-nacional-va-por-fagundez-conozca-los-detalles-de-la-operacion-que-incluye-a-un-jugador/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-23T17:53:04Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Las entradas para ver al Barça en El Molinón costarán entre 110 y 200 euros para el público",
+                         "u":  "https://www.marca.com/futbol/sporting/2026/12/23/entradas-ver-barca-molinon-costaran-110-200-euros-publico-general.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-23T17:20:16Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "El primer once titular del Junior de Jorge Bava",
+                         "u":  "https://colombia.as.com/futbol/el-primer-once-titular-del-junior-de-jorge-bava-f202612-n/",
                          "f":  "AS",
-                         "d":  "2026-12-23T13:28:15Z",
+                         "d":  "2026-12-23T17:19:11Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "\"¿Qué dice un socio del Barça el día de su presentación como entrenador del Real Madrid? No va a pasar...\"",
-                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/23/luis-enrique-conexion-especial-mourinho-me-gusta-quienes-miedo-decir-cosas.html",
+                         "t":  "La felicitación navideña del Real Madrid",
+                         "u":  "https://www.marca.com/futbol/real-madrid/2026/12/23/felicitacion-navidena-real-madr-video.html",
                          "f":  "Marca",
-                         "d":  "2026-12-23T13:24:16Z",
+                         "d":  "2026-12-23T17:12:11Z",
                          "z":  "eu"
                      },
                      {
-                         "t":  "Calendario del América de Cali en 2027: repase acá los partidos y clásicos del primer semestre",
-                         "u":  "https://caracol.com.co/2026/12/23/calendario-del-america-de-cali-en-2027-repase-aca-los-partidos-y-clasicos-del-primer-semestre/",
+                         "t":  "Junior de Barranquilla tendrá un arranque exigente en Liga Colombiana 2027: así quedó su calendario",
+                         "u":  "https://caracol.com.co/2026/12/23/junior-de-barranquilla-tendra-un-arranque-exigente-en-liga-colombiana-2027-asi-quedo-su-calendario/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-23T13:23:05Z",
+                         "d":  "2026-12-23T16:12:06Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "¿Atlético Nacional buscaría a \u0027Titi\u0027 Rodríguez y a Franco Fagúndez?",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-buscaria-a-titi-rodriguez-y-franco-fagundez-487579",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-23T12:59:00Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Szczeny: \"Probablemente sea mi último año en el Barça\"",
-                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/23/szczeny-probablemente-sea-mi-ultimo-ano-barca.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-23T11:54:43Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Nacional y Millonarios se pelean por un nuevo fichaje clave para 2027",
-                         "u":  "https://www.marca.com/co/2026/12/23/nacional-millonarios-pelean-nuevo-fichaje-clave-2027.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-23T10:17:46Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Luis Fernando Montoya denuncia falta de respaldo de Once Caldas a 22 años del ataque",
-                         "u":  "https://www.marca.com/co/2026/12/23/luis-fernando-montoya-denuncia-falta-respaldo-once-caldas-22-anos-ataque.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-23T10:07:27Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Luis Díaz y su confesión con el Bayern Múnich: “No me sentía completamente cómodo”",
-                         "u":  "https://caracol.com.co/2026/12/22/luis-diaz-y-su-confesion-con-el-bayern-munich-no-me-sentia-completamente-comodo/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-22T14:24:00Z",
+                         "t":  "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
+                         "u":  "https://as.com/futbol/luis-enrique-no-me-importaria-enfrentarme-al-madrid-al-barca-no-lo-quiero-ni-en-pintura-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-23T12:26:34Z",
                          "z":  "eu"
                      }
                  ]
