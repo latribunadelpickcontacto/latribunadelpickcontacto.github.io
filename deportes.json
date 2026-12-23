@@ -1570,11 +1570,11 @@
                },
     "nba":  {
                 "total":  {
-                              "pn":  31,
-                              "pg":  17,
+                              "pn":  33,
+                              "pg":  19,
                               "pp":  14,
-                              "pa":  3100000,
-                              "pgan":  928000,
+                              "pa":  3300000,
+                              "pgan":  1045000,
                               "pper":  1400000,
                               "cn":  0,
                               "cg":  0,
@@ -1588,13 +1588,13 @@
                               "sa":  0,
                               "sgan":  0,
                               "sper":  0,
-                              "prec":  2628000,
+                              "prec":  2945000,
                               "crec":  0,
                               "srec":  0,
-                              "netoP":  -472000,
+                              "netoP":  -355000,
                               "netoC":  0,
                               "netoS":  0,
-                              "neto":  -472000
+                              "neto":  -355000
                           },
                 "dias":  [
                              {
@@ -1655,11 +1655,11 @@
                              },
                              {
                                  "k":  "2026-12-22",
-                                 "pn":  1,
-                                 "pg":  0,
+                                 "pn":  3,
+                                 "pg":  2,
                                  "pp":  1,
-                                 "pa":  100000,
-                                 "pgan":  0,
+                                 "pa":  300000,
+                                 "pgan":  117000,
                                  "pper":  100000,
                                  "cn":  0,
                                  "cg":  0,
@@ -1673,13 +1673,13 @@
                                  "sa":  0,
                                  "sgan":  0,
                                  "sper":  0,
-                                 "prec":  0,
+                                 "prec":  317000,
                                  "crec":  0,
                                  "srec":  0,
-                                 "netoP":  -100000,
+                                 "netoP":  17000,
                                  "netoC":  0,
                                  "netoS":  0,
-                                 "neto":  -100000
+                                 "neto":  17000
                              },
                              {
                                  "k":  "2026-12-18",
@@ -1853,11 +1853,11 @@
                 "semanas":  [
                                 {
                                     "k":  "2026-12-21",
-                                    "pn":  7,
-                                    "pg":  4,
+                                    "pn":  9,
+                                    "pg":  6,
                                     "pp":  3,
-                                    "pa":  700000,
-                                    "pgan":  277000,
+                                    "pa":  900000,
+                                    "pgan":  394000,
                                     "pper":  300000,
                                     "cn":  0,
                                     "cg":  0,
@@ -1871,13 +1871,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  677000,
+                                    "prec":  994000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  -23000,
+                                    "netoP":  94000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  -23000
+                                    "neto":  94000
                                 },
                                 {
                                     "k":  "2026-11-30",
@@ -2023,11 +2023,11 @@
                 "meses":  [
                               {
                                   "k":  "2026-12",
-                                  "pn":  20,
-                                  "pg":  11,
+                                  "pn":  22,
+                                  "pg":  13,
                                   "pp":  9,
-                                  "pa":  2000000,
-                                  "pgan":  730000,
+                                  "pa":  2200000,
+                                  "pgan":  847000,
                                   "pper":  900000,
                                   "cn":  0,
                                   "cg":  0,
@@ -2041,13 +2041,13 @@
                                   "sa":  0,
                                   "sgan":  0,
                                   "sper":  0,
-                                  "prec":  1830000,
+                                  "prec":  2147000,
                                   "crec":  0,
                                   "srec":  0,
-                                  "netoP":  -170000,
+                                  "netoP":  -53000,
                                   "netoC":  0,
                                   "netoS":  0,
-                                  "neto":  -170000
+                                  "neto":  -53000
                               },
                               {
                                   "k":  "2026-11",
@@ -2079,6 +2079,22 @@
                               }
                           ],
                 "ultimos":  [
+                                {
+                                    "fecha":  "22/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Oklahoma City Thunder – Detroit Pistons",
+                                    "pick":  "Ausar Thompson – Más de 9,5 puntos",
+                                    "cuota":  "1.55",
+                                    "estado":  "ganado"
+                                },
+                                {
+                                    "fecha":  "22/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Oklahoma City Thunder – Detroit Pistons",
+                                    "pick":  "Daniss Jenkins – Más de 13,5 puntos",
+                                    "cuota":  "1.62",
+                                    "estado":  "ganado"
+                                },
                                 {
                                     "fecha":  "22/12",
                                     "liga":  "NBA",
@@ -2163,16 +2179,16 @@
                                     "fecha":  "18/12",
                                     "liga":  "NBA",
                                     "partido":  "Charlotte Hornets – Oklahoma City Thunder",
-                                    "pick":  "Isaiah Hartenstein – Más de 8,5 rebotes",
-                                    "cuota":  "1.57",
+                                    "pick":  "Gana Oklahoma City Thunder",
+                                    "cuota":  "1.55",
                                     "estado":  "perdido"
                                 },
                                 {
                                     "fecha":  "18/12",
                                     "liga":  "NBA",
                                     "partido":  "Charlotte Hornets – Oklahoma City Thunder",
-                                    "pick":  "Gana Oklahoma City Thunder",
-                                    "cuota":  "1.55",
+                                    "pick":  "Isaiah Hartenstein – Más de 8,5 rebotes",
+                                    "cuota":  "1.57",
                                     "estado":  "perdido"
                                 },
                                 {
@@ -2221,22 +2237,6 @@
                                     "partido":  "Boston Celtics – San Antonio Spurs",
                                     "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
                                     "cuota":  "1.75",
-                                    "estado":  "ganado"
-                                },
-                                {
-                                    "fecha":  "11/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Boston Celtics – San Antonio Spurs",
-                                    "pick":  "Neemias Queta – Más de 16,5 puntos, rebotes y asistencias",
-                                    "cuota":  "1.57",
-                                    "estado":  "perdido"
-                                },
-                                {
-                                    "fecha":  "04/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Atlanta Hawks – Philadelphia 76ers",
-                                    "pick":  "Atlanta Hawks +1,5 (hándicap)",
-                                    "cuota":  "1.88",
                                     "estado":  "ganado"
                                 }
                             ]
