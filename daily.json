@@ -1,48 +1,6 @@
 {
-    "fecha":  "22/12",
+    "fecha":  "23/12",
     "picks":  [
-                  {
-                      "fecha":  "22/12",
-                      "hora":  "1:00 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Portugal - Liga Portugal 2",
-                      "partido":  "FC Porto B – Sporting CP B",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.40",
-                      "stake":  "1",
-                      "prob":  "66",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "22/12",
-                      "hora":  "1:45 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Portugal - Liga Portugal Betclic",
-                      "partido":  "Sporting Braga – Académico Viseu",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.42",
-                      "stake":  "1",
-                      "prob":  "65",
-                      "estado":  "ganado",
-                      "reto":  false,
-                      "dia":  0
-                  },
-                  {
-                      "fecha":  "22/12",
-                      "hora":  "3:45 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Portugal - Liga Portugal Betclic",
-                      "partido":  "Sporting CP – Estoril Praia",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.44",
-                      "stake":  "1",
-                      "prob":  "64",
-                      "estado":  "ganado",
-                      "reto":  false,
-                      "dia":  0
-                  },
                   {
                       "fecha":  "22/12",
                       "hora":  "8:00 pm",
@@ -81,6 +39,20 @@
                       "cuota":  "1.55",
                       "stake":  "1",
                       "prob":  "82",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "hora":  "11:00 am",
+                      "deporte":  "Fútbol",
+                      "liga":  "Arabia Saudita - Supercopa",
+                      "partido":  "Al-Ahli – Al-Nassr",
+                      "pick":  "Más de 2,5 goles en el partido",
+                      "cuota":  "1.50",
+                      "stake":  "1",
+                      "prob":  "62",
                       "estado":  "abierto",
                       "reto":  false,
                       "dia":  0
