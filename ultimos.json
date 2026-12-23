@@ -1,6 +1,14 @@
 {
     "picks":  [
                   {
+                      "fecha":  "23/12",
+                      "liga":  "Arabia Saudita - Supercopa",
+                      "partido":  "Al-Ahli – Al-Nassr",
+                      "pick":  "Más de 2,5 goles en el partido",
+                      "cuota":  "1.50",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "22/12",
                       "liga":  "NBA",
                       "partido":  "Oklahoma City Thunder – Detroit Pistons",
@@ -150,14 +158,6 @@
                       "partido":  "Trabzonspor – Kocaelispor",
                       "pick":  "Goles: Más de 1,5 en el partido",
                       "cuota":  "1.26",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "Chipre - First Division",
-                      "partido":  "Olympiakos Nicosia – Pafos",
-                      "pick":  "Goles: Más de 1,5 en el partido",
-                      "cuota":  "1.25",
                       "estado":  "perdido"
                   }
               ]
