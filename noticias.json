@@ -1,31 +1,45 @@
 {
     "noticias":  [
                      {
-                         "t":  "En cabeza de Chaux y Baldomero, Medellín anunció 5 salidas para 2027",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/en-cabeza-de-chaux-y-baldomero-medellin-anuncio-5-salidas-para-2027-451897",
+                         "t":  "América de Cali sumaría su primer refuerzo para 2027 desde Europa",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-sumaria-su-primer-refuerzo-para-2027-desde-europa-487678",
                          "f":  "Win Sports",
-                         "d":  "2026-12-23T18:21:29Z",
+                         "d":  "2026-12-23T19:13:34Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Wuilker Faríñez habría acordado llegar a Atlético Nacional y dejó a Junior buscando arquero",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/wuilker-farinez-habria-acordado-llegar-a-atletico-nacional-y-dejo-a-junior-buscando-arquero-3611520",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-23T18:07:13Z",
+                         "t":  "El Pulso Del Fútbol | ¿Cuál necesita más fichajes: Nacional, América, Millonarios o Junior?",
+                         "u":  "https://colombia.as.com/videos/el-pulso-del-futbol/el-pulso-del-futbol-cual-necesita-mas-fichajes-nacional-america-millonarios-o-junior-f202612-v/",
+                         "f":  "AS",
+                         "d":  "2026-12-23T18:55:55Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Atlético Nacional firmaría a campeón con Independiente Santa Fe",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-firmaria-a-campeon-con-independiente-santa-fe-487653",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-23T17:57:15Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Atlético Nacional va por Fagúndez: conozca los detalles de la operación que incluye a un jugador",
-                         "u":  "https://caracol.com.co/2026/12/23/atletico-nacional-va-por-fagundez-conozca-los-detalles-de-la-operacion-que-incluye-a-un-jugador/",
+                         "t":  "Independiente Medellín sacude su plantilla: confirmó cinco jugadores que no continuarán en el club",
+                         "u":  "https://caracol.com.co/2026/12/23/independiente-medellin-sacude-su-plantilla-confirmo-cinco-jugadores-que-no-continuaran-en-el-club/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-23T17:53:04Z",
+                         "d":  "2026-12-23T18:49:14Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Bucaramanga confirmó decisión de última hora con Fabián Sambueza",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/bucaramanga-confirmo-decision-de-ultima-hora-con-fabian-sambueza-451855",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-23T18:45:11Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Calendario del América de Cali en la Liga 2027-I: fechas de todos sus partidos y de los clásicos en el primer semestre",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/calendario-del-america-de-cali-en-la-liga-2027-i-fechas-de-todos-sus-partidos-y-de-los-clasicos-en-el-primer-semestre-3611523",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-23T18:25:36Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Medellín confirma salidas de Chaux, Ichazo y más jugadores",
+                         "u":  "https://colombia.as.com/futbol/medellin-confirma-salidas-de-chaux-ichazo-y-mas-jugadores-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-23T18:09:58Z",
                          "z":  "co"
                      },
                      {
@@ -36,25 +50,11 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "El primer once titular del Junior de Jorge Bava",
-                         "u":  "https://colombia.as.com/futbol/el-primer-once-titular-del-junior-de-jorge-bava-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-23T17:19:11Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "La felicitación navideña del Real Madrid",
                          "u":  "https://www.marca.com/futbol/real-madrid/2026/12/23/felicitacion-navidena-real-madr-video.html",
                          "f":  "Marca",
                          "d":  "2026-12-23T17:12:11Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Junior de Barranquilla tendrá un arranque exigente en Liga Colombiana 2027: así quedó su calendario",
-                         "u":  "https://caracol.com.co/2026/12/23/junior-de-barranquilla-tendra-un-arranque-exigente-en-liga-colombiana-2027-asi-quedo-su-calendario/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-23T16:12:06Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "Luis Enrique: “No me importaría enfrentarme al Madrid, al Barça no lo quiero ni en pintura”",
