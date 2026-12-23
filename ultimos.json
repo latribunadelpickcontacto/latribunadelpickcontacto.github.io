@@ -3,6 +3,22 @@
                   {
                       "fecha":  "22/12",
                       "liga":  "NBA",
+                      "partido":  "Oklahoma City Thunder – Detroit Pistons",
+                      "pick":  "Ausar Thompson – Más de 9,5 puntos",
+                      "cuota":  "1.55",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "22/12",
+                      "liga":  "NBA",
+                      "partido":  "Oklahoma City Thunder – Detroit Pistons",
+                      "pick":  "Daniss Jenkins – Más de 13,5 puntos",
+                      "cuota":  "1.62",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "22/12",
+                      "liga":  "NBA",
                       "partido":  "Washington Wizards – Toronto Raptors",
                       "pick":  "Anthony Davis – Más de 34,5 puntos + rebotes + asistencias",
                       "cuota":  "1.60",
@@ -143,22 +159,6 @@
                       "pick":  "Goles: Más de 1,5 en el partido",
                       "cuota":  "1.25",
                       "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "20/12",
-                      "liga":  "Serie A",
-                      "partido":  "Atalanta – Napoli",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.44",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "20/12",
-                      "liga":  "Premier League",
-                      "partido":  "Arsenal – Manchester United",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.47",
-                      "estado":  "ganado"
                   }
               ]
 }
