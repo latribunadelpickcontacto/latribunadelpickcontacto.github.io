@@ -15,6 +15,51 @@
                       "reto":  true,
                       "dia":  1,
                       "tema":  "reyes"
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "hora":  "7:00 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Orlando Magic – Charlotte Hornets",
+                      "pick":  "Desmond Bane – Más de 16,5 puntos",
+                      "cuota":  "1.55",
+                      "stake":  "1",
+                      "prob":  "78",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0,
+                      "tema":  ""
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "hora":  "7:30 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Brooklyn Nets – San Antonio Spurs",
+                      "pick":  "Julius Randle – Más de 27,5 puntos + rebotes + asistencias",
+                      "cuota":  "1.57",
+                      "stake":  "1",
+                      "prob":  "79",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0,
+                      "tema":  ""
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "hora":  "10:00 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Los Angeles Lakers – Denver Nuggets",
+                      "pick":  "Derrick Jones Jr. – Más de 10,5 puntos + rebotes + asistencias",
+                      "cuota":  "1.52",
+                      "stake":  "1",
+                      "prob":  "83",
+                      "estado":  "abierto",
+                      "reto":  false,
+                      "dia":  0,
+                      "tema":  ""
                   }
               ]
 }
