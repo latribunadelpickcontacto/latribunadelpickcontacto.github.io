@@ -1,30 +1,21 @@
 {
+    "tema":  "reyes",
     "inicio":  100000,
     "meta":  1000000,
-    "acumulado":  152000,
-    "maximo":  152000,
-    "estado":  "perdido",
-    "rondas":  2,
+    "acumulado":  100000,
+    "maximo":  100000,
+    "estado":  "en curso",
+    "rondas":  1,
     "dias":  [
                  {
                      "dia":  1,
-                     "fecha":  "17/12",
-                     "partido":  "Atalanta – Mjällby",
-                     "pick":  "Córners: Más de 8,5 en el partido",
-                     "cuota":  "1.52",
-                     "estado":  "ganado",
-                     "apuesta":  100000,
-                     "despues":  152000
-                 },
-                 {
-                     "dia":  2,
-                     "fecha":  "18/12",
-                     "partido":  "Kasımpaşa – Fenerbahçe",
+                     "fecha":  "23/12",
+                     "partido":  "Al-Ahli – Al-Nassr",
                      "pick":  "Más de 2,5 goles en el partido",
-                     "cuota":  "1.53",
-                     "estado":  "perdido",
-                     "apuesta":  152000,
-                     "despues":  0
+                     "cuota":  "1.50",
+                     "estado":  "abierto",
+                     "apuesta":  100000,
+                     "despues":  100000
                  }
              ]
 }
