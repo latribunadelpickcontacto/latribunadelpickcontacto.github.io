@@ -25,6 +25,14 @@
                       "estado":  "ganado"
                   },
                   {
+                      "fecha":  "22/12",
+                      "liga":  "Portugal - Liga Portugal 2",
+                      "partido":  "FC Porto B – Sporting CP B",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.40",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "21/12",
                       "liga":  "NBA",
                       "partido":  "Los Angeles Clippers – Denver Nuggets",
@@ -150,14 +158,6 @@
                       "partido":  "Arsenal – Manchester United",
                       "pick":  "Goles: Más de 2,5 en el partido",
                       "cuota":  "1.47",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "20/12",
-                      "liga":  "Alemania - Bundesliga",
-                      "partido":  "1. FC Union Berlin – TSG Hoffenheim",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.44",
                       "estado":  "ganado"
                   }
               ]
