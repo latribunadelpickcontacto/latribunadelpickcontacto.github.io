@@ -1,24 +1,59 @@
 {
     "noticias":  [
                      {
+                         "t":  "El Betis aplaza a febrero la posible marcha de Manu Fajardo al Liverpool",
+                         "u":  "https://www.marca.com/futbol/betis/2026/12/24/betis-aplaza-febrero-posible-marcha-manu-fajardo-liverpoo.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-24T12:48:35Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Dejan una bici sin candado en el Emirates y la reacción de la afición del Arsenal es para aplaudir",
+                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/24/dejan-bici-candado-emirates-reaccion-aficion-arsenal-aplaudir-video.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-24T12:32:15Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Santa Fe anunció el regreso de Harold Santiago Mosquera: “Estoy de vuelta donde nunca debí irme”",
+                         "u":  "https://caracol.com.co/2026/12/24/santa-fe-anuncio-el-regreso-de-harold-santiago-mosquera-estoy-de-vuelta-donde-nunca-debi-irme/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-24T12:03:52Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "UEFA, FIFA y los 50.000 folios del Real Madrid sobre el Caso Negreira",
+                         "u":  "https://as.com/futbol/uefa-fifa-y-los-50000-folios-del-real-madrid-sobre-el-caso-negreira-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-24T10:00:16Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Jhon Jáder Durán regresa al FPC y enciende las expectativas",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/jhon-jader-duran-regresa-al-fpc-y-enciende-las-expectativas-451789",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-24T02:44:43Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Equipo del FPC anuncia numerosa salida para la próxima temporada",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/equipo-del-fpc-anuncia-numerosa-salida-para-la-proxima-temporada-451823",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-24T02:17:28Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Santa Fe asegura su base para 2027: estos son los jugadores que renovaron con el campeón",
+                         "u":  "https://caracol.com.co/2026/12/24/santa-fe-asegura-su-base-para-2027-estos-son-los-jugadores-que-renovaron-con-el-campeon/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-24T02:09:37Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Nicolás Chiesa, nuevo técnico de Deportivo Cali",
                          "u":  "https://colombia.as.com/futbol/nicolas-chiesa-nuevo-tecnico-de-deportivo-cali-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-24T01:06:25Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Junior fichó a un campeón con Santa Fe para reforzar su plantel",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/junior-ficho-a-un-campeon-con-santa-fe-para-reforzar-su-plantel-451828",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-24T00:35:08Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Los mejores goles de Junior en la Liga BetPlay 2026",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/los-mejores-goles-de-junior-en-la-liga-betplay-2026-451931",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-24T00:15:29Z",
                          "z":  "co"
                      },
                      {
@@ -27,41 +62,6 @@
                          "f":  "El Tiempo",
                          "d":  "2026-12-23T23:46:27Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "Daniel Torres y Hugo Rodallega renuevan con Santa Fe",
-                         "u":  "https://colombia.as.com/futbol/daniel-torres-y-hugo-rodallega-renuevan-con-santa-fe-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-23T22:56:01Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Atlético Bucaramanga confirma el adiós de Fabián Sambueza tras tres temporadas y más de 130 partidos con el equipo",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-confirma-el-adios-de-fabian-sambueza-tras-tres-temporadas-y-mas-de-130-partidos-con-el-equipo-3611600",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-23T22:43:16Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Las entradas para ver al Barça en El Molinón costarán entre 110 y 200 euros para el público",
-                         "u":  "https://www.marca.com/futbol/sporting/2026/12/23/entradas-ver-barca-molinon-costaran-110-200-euros-publico-general.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-23T17:20:16Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "El Real Madrid blinda a sus gemelos de oro",
-                         "u":  "https://www.marca.com/futbol/real-madrid/2026/12/23/real-madrid-blinda-gemelos-oro-valdebebas.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-23T14:25:53Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Luis Díaz y su confesión con el Bayern Múnich: “No me sentía completamente cómodo”",
-                         "u":  "https://caracol.com.co/2026/12/22/luis-diaz-y-su-confesion-con-el-bayern-munich-no-me-sentia-completamente-comodo/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-22T14:24:00Z",
-                         "z":  "eu"
                      }
                  ]
 }
