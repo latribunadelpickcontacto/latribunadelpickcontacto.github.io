@@ -1,6 +1,48 @@
 {
     "noticias":  [
                      {
+                         "t":  "Fagúndez se queda: Santa Fe hace un esfuerzo y lo compra a Santos Laguna",
+                         "u":  "https://colombia.as.com/futbol/fagundez-se-queda-santa-fe-hace-un-esfuerzo-y-lo-compra-a-santos-laguna-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-24T19:12:52Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Edwin Cardona y el mensaje que llamó la atención en Nacional",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/edwin-cardona-y-el-mensaje-que-llamo-la-atencion-en-nacional-487812",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-24T18:49:52Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Independiente Santa Fe adquirió a Franco Fagúndez",
+                         "u":  "https://caracol.com.co/2026/12/24/independiente-santa-fe-adquirio-a-franco-fagundez/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-24T18:33:40Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Junior tendría en la mira a un nominado al Premio Puskás",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/junior-tendria-en-la-mira-a-un-nominado-al-premio-puskas-487809",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-24T18:32:48Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Independiente Medellín confirma la salida de cinco jugadores para 2027 y se queda sin arqueros",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-confirma-la-salida-de-cinco-jugadores-para-2027-y-se-queda-sin-arqueros-3611799",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-24T18:08:27Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Harold Santiago Mosquera regresa a Independiente Santa Fe",
+                         "u":  "https://colombia.as.com/futbol/harold-santiago-mosquera-regresa-a-independiente-santa-fe-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-24T16:33:51Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "El Betis aplaza a febrero la posible marcha de Manu Fajardo al Liverpool",
                          "u":  "https://www.marca.com/futbol/betis/2026/12/24/betis-aplaza-febrero-posible-marcha-manu-fajardo-liverpoo.html",
                          "f":  "Marca",
@@ -15,53 +57,11 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Santa Fe anunció el regreso de Harold Santiago Mosquera: “Estoy de vuelta donde nunca debí irme”",
-                         "u":  "https://caracol.com.co/2026/12/24/santa-fe-anuncio-el-regreso-de-harold-santiago-mosquera-estoy-de-vuelta-donde-nunca-debi-irme/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-24T12:03:52Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "El emotivo adiós entre lágrimas de Mackalister Silva a Millonarios",
-                         "u":  "https://www.marca.com/co/2026/12/24/emotivo-adios-lagrimas-mackalister-silva-millonarios.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-24T10:23:03Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "UEFA, FIFA y los 50.000 folios del Real Madrid sobre el Caso Negreira",
                          "u":  "https://as.com/futbol/uefa-fifa-y-los-50000-folios-del-real-madrid-sobre-el-caso-negreira-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-24T10:00:16Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Deportivo Cali anuncia a Nicolás Chiesa como su nuevo DT: detalles del fichaje",
-                         "u":  "https://www.marca.com/co/2026/12/24/deportivo-cali-anuncia-nicolas-chiesa-nuevo-dt-detalles-fichaje.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-24T09:59:35Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Jhon Jáder Durán regresa al FPC y enciende las expectativas",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/jhon-jader-duran-regresa-al-fpc-y-enciende-las-expectativas-451789",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-24T02:44:43Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Equipo del FPC anuncia numerosa salida para la próxima temporada",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/equipo-del-fpc-anuncia-numerosa-salida-para-la-proxima-temporada-451823",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-24T02:17:28Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Santa Fe asegura su base para 2027: estos son los jugadores que renovaron con el campeón",
-                         "u":  "https://caracol.com.co/2026/12/24/santa-fe-asegura-su-base-para-2027-estos-son-los-jugadores-que-renovaron-con-el-campeon/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-24T02:09:37Z",
-                         "z":  "co"
                      }
                  ]
 }
