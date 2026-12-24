@@ -2136,6 +2136,54 @@
                           ],
                 "ultimos":  [
                                 {
+                                    "fecha":  "23/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Los Angeles Lakers – Denver Nuggets",
+                                    "pick":  "Derrick Jones Jr. – Más de 10,5 puntos + rebotes + asistencias",
+                                    "cuota":  "1.52",
+                                    "estado":  "ganado"
+                                },
+                                {
+                                    "fecha":  "23/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Philadelphia 76ers – Houston Rockets",
+                                    "pick":  "Alperen Sengun – Más de 6,5 asistencias",
+                                    "cuota":  "1.75",
+                                    "estado":  "ganado"
+                                },
+                                {
+                                    "fecha":  "23/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Brooklyn Nets – San Antonio Spurs",
+                                    "pick":  "Julius Randle – Más de 27,5 puntos + rebotes + asistencias",
+                                    "cuota":  "1.57",
+                                    "estado":  "ganado"
+                                },
+                                {
+                                    "fecha":  "23/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Boston Celtics – Portland Trail Blazers",
+                                    "pick":  "Jayson Tatum – Más de 5,5 asistencias",
+                                    "cuota":  "1.60",
+                                    "estado":  "perdido"
+                                },
+                                {
+                                    "fecha":  "23/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Miami Heat – Chicago Bulls",
+                                    "pick":  "Davion Mitchell – Más de 7,5 asistencias",
+                                    "cuota":  "1.57",
+                                    "estado":  "ganado"
+                                },
+                                {
+                                    "fecha":  "23/12",
+                                    "liga":  "NBA",
+                                    "partido":  "Orlando Magic – Charlotte Hornets",
+                                    "pick":  "Desmond Bane – Más de 16,5 puntos",
+                                    "cuota":  "1.55",
+                                    "estado":  "ganado"
+                                },
+                                {
                                     "fecha":  "22/12",
                                     "liga":  "NBA",
                                     "partido":  "Oklahoma City Thunder – Detroit Pistons",
@@ -2246,54 +2294,6 @@
                                     "pick":  "Isaiah Hartenstein – Más de 8,5 rebotes",
                                     "cuota":  "1.57",
                                     "estado":  "perdido"
-                                },
-                                {
-                                    "fecha":  "18/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Toronto Raptors – Golden State Warriors",
-                                    "pick":  "Yaxel Lendeborg – Más de 6,5 rebotes",
-                                    "cuota":  "1.62",
-                                    "estado":  "perdido"
-                                },
-                                {
-                                    "fecha":  "14/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Houston Rockets – New York Knicks",
-                                    "pick":  "Gana Houston Rockets",
-                                    "cuota":  "1.57",
-                                    "estado":  "perdido"
-                                },
-                                {
-                                    "fecha":  "14/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Memphis Grizzlies – Golden State Warriors",
-                                    "pick":  "Stephen Curry – Más de 21,5 puntos",
-                                    "cuota":  "1.60",
-                                    "estado":  "ganado"
-                                },
-                                {
-                                    "fecha":  "14/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Boston Celtics – Washington Wizards",
-                                    "pick":  "AJ Dybantsa – Más de 14,5 puntos",
-                                    "cuota":  "1.60",
-                                    "estado":  "ganado"
-                                },
-                                {
-                                    "fecha":  "14/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Charlotte Hornets – Toronto Raptors",
-                                    "pick":  "Moussa Diabaté – Más de 1,5 asistencias",
-                                    "cuota":  "1.67",
-                                    "estado":  "ganado"
-                                },
-                                {
-                                    "fecha":  "11/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Boston Celtics – San Antonio Spurs",
-                                    "pick":  "De\u0027Aaron Fox – Más de 1,5 pérdidas de balón",
-                                    "cuota":  "1.75",
-                                    "estado":  "ganado"
                                 }
                             ]
             },
