@@ -2,6 +2,54 @@
     "picks":  [
                   {
                       "fecha":  "23/12",
+                      "liga":  "NBA",
+                      "partido":  "Los Angeles Lakers – Denver Nuggets",
+                      "pick":  "Derrick Jones Jr. – Más de 10,5 puntos + rebotes + asistencias",
+                      "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "liga":  "NBA",
+                      "partido":  "Philadelphia 76ers – Houston Rockets",
+                      "pick":  "Alperen Sengun – Más de 6,5 asistencias",
+                      "cuota":  "1.75",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "liga":  "NBA",
+                      "partido":  "Brooklyn Nets – San Antonio Spurs",
+                      "pick":  "Julius Randle – Más de 27,5 puntos + rebotes + asistencias",
+                      "cuota":  "1.57",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "liga":  "NBA",
+                      "partido":  "Boston Celtics – Portland Trail Blazers",
+                      "pick":  "Jayson Tatum – Más de 5,5 asistencias",
+                      "cuota":  "1.60",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "liga":  "NBA",
+                      "partido":  "Miami Heat – Chicago Bulls",
+                      "pick":  "Davion Mitchell – Más de 7,5 asistencias",
+                      "cuota":  "1.57",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "23/12",
+                      "liga":  "NBA",
+                      "partido":  "Orlando Magic – Charlotte Hornets",
+                      "pick":  "Desmond Bane – Más de 16,5 puntos",
+                      "cuota":  "1.55",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "23/12",
                       "liga":  "Arabia Saudita - Supercopa",
                       "partido":  "Al-Ahli – Al-Nassr",
                       "pick":  "Más de 2,5 goles en el partido",
@@ -111,54 +159,6 @@
                       "pick":  "Goles: Más de 1,5 en el partido",
                       "cuota":  "1.26",
                       "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "España - LaLiga",
-                      "partido":  "Athletic Club – Real Betis",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.55",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Chelsea – Aston Villa",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.57",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "España - Segunda División",
-                      "partido":  "Celta Fortuna – Eldense",
-                      "pick":  "Goles: Más de 1,5 en el partido",
-                      "cuota":  "1.28",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "Rumania - Superliga",
-                      "partido":  "U. Craiova – Oțelul Galați",
-                      "pick":  "Goles: Más de 1,5 en el partido",
-                      "cuota":  "1.22",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "Arabia Saudí - Pro League",
-                      "partido":  "Al-Ittihad – Al-Shabab",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.47",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "Turquía - Trendyol Süper Lig",
-                      "partido":  "Trabzonspor – Kocaelispor",
-                      "pick":  "Goles: Más de 1,5 en el partido",
-                      "cuota":  "1.26",
-                      "estado":  "perdido"
                   }
               ]
 }
