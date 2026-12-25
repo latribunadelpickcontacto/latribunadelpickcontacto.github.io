@@ -1,6 +1,22 @@
 {
     "picks":  [
                   {
+                      "fecha":  "24/12",
+                      "liga":  "NFL",
+                      "partido":  "Philadelphia Eagles – Houston Texans",
+                      "pick":  "C.J. Stroud – Más de 199,5 yardas de pase",
+                      "cuota":  "1.50",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "24/12",
+                      "liga":  "NFL",
+                      "partido":  "Philadelphia Eagles – Houston Texans",
+                      "pick":  "Más de 34,5 puntos",
+                      "cuota":  "1.78",
+                      "estado":  "perdido"
+                  },
+                  {
                       "fecha":  "23/12",
                       "liga":  "NBA",
                       "partido":  "Los Angeles Lakers – Denver Nuggets",
@@ -142,22 +158,6 @@
                       "partido":  "Charlotte Hornets – Philadelphia 76ers",
                       "pick":  "VJ Edgecombe – Más de 3,5 asistencias",
                       "cuota":  "1.75",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "NBA",
-                      "partido":  "Charlotte Hornets – Philadelphia 76ers",
-                      "pick":  "Charlotte Hornets +1,5 (hándicap)",
-                      "cuota":  "1.87",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "Portugal - Liga Portugal Betclic",
-                      "partido":  "Famalicão – Porto",
-                      "pick":  "Goles: Más de 1,5 en el partido",
-                      "cuota":  "1.26",
                       "estado":  "ganado"
                   }
               ]
