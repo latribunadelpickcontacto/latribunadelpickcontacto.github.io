@@ -16,6 +16,16 @@
                      "estado":  "ganado",
                      "apuesta":  100000,
                      "despues":  150000
+                 },
+                 {
+                     "dia":  2,
+                     "fecha":  "26/12",
+                     "partido":  "Newcastle United – Manchester City",
+                     "pick":  "Ambos anotan: Sí",
+                     "cuota":  "1.50",
+                     "estado":  "abierto",
+                     "apuesta":  150000,
+                     "despues":  150000
                  }
              ]
 }
