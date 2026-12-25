@@ -2299,12 +2299,12 @@
             },
     "nfl":  {
                 "total":  {
-                              "pn":  5,
+                              "pn":  7,
                               "pg":  3,
-                              "pp":  2,
-                              "pa":  500000,
+                              "pp":  4,
+                              "pa":  700000,
                               "pgan":  189000,
-                              "pper":  200000,
+                              "pper":  400000,
                               "cn":  0,
                               "cg":  0,
                               "cp":  0,
@@ -2320,10 +2320,10 @@
                               "prec":  489000,
                               "crec":  0,
                               "srec":  0,
-                              "netoP":  -11000,
+                              "netoP":  -211000,
                               "netoC":  0,
                               "netoS":  0,
-                              "neto":  -11000
+                              "neto":  -211000
                           },
                 "dias":  [
                              {
@@ -2353,9 +2353,65 @@
                                  "netoC":  0,
                                  "netoS":  0,
                                  "neto":  -11000
+                             },
+                             {
+                                 "k":  "2026-12-24",
+                                 "pn":  2,
+                                 "pg":  0,
+                                 "pp":  2,
+                                 "pa":  200000,
+                                 "pgan":  0,
+                                 "pper":  200000,
+                                 "cn":  0,
+                                 "cg":  0,
+                                 "cp":  0,
+                                 "ca":  0,
+                                 "cgan":  0,
+                                 "cper":  0,
+                                 "sn":  0,
+                                 "sg":  0,
+                                 "sp":  0,
+                                 "sa":  0,
+                                 "sgan":  0,
+                                 "sper":  0,
+                                 "prec":  0,
+                                 "crec":  0,
+                                 "srec":  0,
+                                 "netoP":  -200000,
+                                 "netoC":  0,
+                                 "netoS":  0,
+                                 "neto":  -200000
                              }
                          ],
                 "semanas":  [
+                                {
+                                    "k":  "2026-12-21",
+                                    "pn":  2,
+                                    "pg":  0,
+                                    "pp":  2,
+                                    "pa":  200000,
+                                    "pgan":  0,
+                                    "pper":  200000,
+                                    "cn":  0,
+                                    "cg":  0,
+                                    "cp":  0,
+                                    "ca":  0,
+                                    "cgan":  0,
+                                    "cper":  0,
+                                    "sn":  0,
+                                    "sg":  0,
+                                    "sp":  0,
+                                    "sa":  0,
+                                    "sgan":  0,
+                                    "sper":  0,
+                                    "prec":  0,
+                                    "crec":  0,
+                                    "srec":  0,
+                                    "netoP":  -200000,
+                                    "netoC":  0,
+                                    "netoS":  0,
+                                    "neto":  -200000
+                                },
                                 {
                                     "k":  "2026-12-07",
                                     "pn":  5,
@@ -2388,12 +2444,12 @@
                 "meses":  [
                               {
                                   "k":  "2026-12",
-                                  "pn":  5,
+                                  "pn":  7,
                                   "pg":  3,
-                                  "pp":  2,
-                                  "pa":  500000,
+                                  "pp":  4,
+                                  "pa":  700000,
                                   "pgan":  189000,
-                                  "pper":  200000,
+                                  "pper":  400000,
                                   "cn":  0,
                                   "cg":  0,
                                   "cp":  0,
@@ -2409,13 +2465,29 @@
                                   "prec":  489000,
                                   "crec":  0,
                                   "srec":  0,
-                                  "netoP":  -11000,
+                                  "netoP":  -211000,
                                   "netoC":  0,
                                   "netoS":  0,
-                                  "neto":  -11000
+                                  "neto":  -211000
                               }
                           ],
                 "ultimos":  [
+                                {
+                                    "fecha":  "24/12",
+                                    "liga":  "NFL",
+                                    "partido":  "Philadelphia Eagles – Houston Texans",
+                                    "pick":  "C.J. Stroud – Más de 199,5 yardas de pase",
+                                    "cuota":  "1.50",
+                                    "estado":  "perdido"
+                                },
+                                {
+                                    "fecha":  "24/12",
+                                    "liga":  "NFL",
+                                    "partido":  "Philadelphia Eagles – Houston Texans",
+                                    "pick":  "Más de 34,5 puntos",
+                                    "cuota":  "1.78",
+                                    "estado":  "perdido"
+                                },
                                 {
                                     "fecha":  "13/12",
                                     "liga":  "NFL",
@@ -2444,16 +2516,16 @@
                                     "fecha":  "13/12",
                                     "liga":  "NFL",
                                     "partido":  "New York Jets – Denver Broncos",
-                                    "pick":  "Gana Denver Broncos",
-                                    "cuota":  "1.65",
+                                    "pick":  "Pat Bryant – 30 o más yardas de recepción",
+                                    "cuota":  "1.72",
                                     "estado":  "ganado"
                                 },
                                 {
                                     "fecha":  "13/12",
                                     "liga":  "NFL",
                                     "partido":  "New York Jets – Denver Broncos",
-                                    "pick":  "Pat Bryant – 30 o más yardas de recepción",
-                                    "cuota":  "1.72",
+                                    "pick":  "Gana Denver Broncos",
+                                    "cuota":  "1.65",
                                     "estado":  "ganado"
                                 }
                             ]
