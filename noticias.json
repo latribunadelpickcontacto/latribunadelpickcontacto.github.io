@@ -1,67 +1,67 @@
 {
     "noticias":  [
                      {
-                         "t":  "Fagúndez se queda: Santa Fe hace un esfuerzo y lo compra a Santos Laguna",
-                         "u":  "https://colombia.as.com/futbol/fagundez-se-queda-santa-fe-hace-un-esfuerzo-y-lo-compra-a-santos-laguna-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-24T19:12:52Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Edwin Cardona y el mensaje que llamó la atención en Nacional",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/edwin-cardona-y-el-mensaje-que-llamo-la-atencion-en-nacional-487812",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-24T18:49:52Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Independiente Santa Fe adquirió a Franco Fagúndez",
-                         "u":  "https://caracol.com.co/2026/12/24/independiente-santa-fe-adquirio-a-franco-fagundez/",
+                         "t":  "Millonarios y los próximos movimientos que podría tener en el mercado de pases",
+                         "u":  "https://caracol.com.co/2026/12/25/millonarios-y-los-proximos-movimientos-que-podria-tener-en-el-mercado-de-pases/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-24T18:33:40Z",
+                         "d":  "2026-12-25T16:20:05Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Junior tendría en la mira a un nominado al Premio Puskás",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/junior-tendria-en-la-mira-a-un-nominado-al-premio-puskas-487809",
+                         "t":  "Juan David Cuesta cambió de club tras ser campeón con Once Caldas",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/juan-david-cuesta-cambio-de-club-tras-ser-campeon-con-once-caldas-487852",
                          "f":  "Win Sports",
-                         "d":  "2026-12-24T18:32:48Z",
+                         "d":  "2026-12-25T16:11:26Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Independiente Medellín confirma la salida de cinco jugadores para 2027 y se queda sin arqueros",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-confirma-la-salida-de-cinco-jugadores-para-2027-y-se-queda-sin-arqueros-3611799",
+                         "t":  "¿El Manchester United ha descendido alguna vez? Repase acá las peores temporadas de los Red Devils",
+                         "u":  "https://caracol.com.co/2026/12/25/el-manchester-united-ha-descendido-alguna-vez-repase-aca-las-peores-temporadas-de-los-red-devils/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-25T15:48:39Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Selección Colombia: las figuras que dejó el 2026",
+                         "u":  "https://www.winsports.co/seleccion-colombia/noticias/seleccion-colombia-las-figuras-que-dejo-el-2026-487263",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-25T15:19:27Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "¿Santa Fe le pone fecha al anuncio de la compra de Franco Fagúndez? Mensaje emociona a los hinchas",
+                         "u":  "https://caracol.com.co/2026/12/25/santa-fe-le-pone-fecha-al-anuncio-de-la-compra-de-franco-fagundez-mensaje-emociona-a-los-hinchas/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-25T14:31:43Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Más de 400 personas se lanzan al agua en Barcelona en la tradicional Copa Nadal",
+                         "u":  "https://www.marca.com/natacion/2026/12/25/400-personas-lanzan-agua-barcelona-tradicional-copa-nadal-video.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-25T13:50:32Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Revelan los salarios del fútbol colombiano con James en el top y el dominio de Nacional",
+                         "u":  "https://www.marca.com/co/2026/12/25/revelan-salarios-futbol-colombiano-james-top-dominio-nacional.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-25T11:29:40Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Vinicius y el Arsenal, un lateral para el Atlético...",
+                         "u":  "https://www.marca.com/futbol/mercado-fichajes/2026/12/25/6b2e3b62b93452d8402b1878.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-25T09:57:31Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Los diez jugadores mejor pagados de la Liga BetPlay 2026-II: la billetera no siempre gana títulos",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/los-diez-jugadores-mejores-mejor-pagados-de-la-liga-betplay-2026-ii-la-billetera-no-siempre-gana-titulos-3611759",
                          "f":  "El Tiempo",
-                         "d":  "2026-12-24T18:08:27Z",
+                         "d":  "2026-12-25T01:50:27Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "Harold Santiago Mosquera regresa a Independiente Santa Fe",
-                         "u":  "https://colombia.as.com/futbol/harold-santiago-mosquera-regresa-a-independiente-santa-fe-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-24T16:33:51Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "El Betis aplaza a febrero la posible marcha de Manu Fajardo al Liverpool",
-                         "u":  "https://www.marca.com/futbol/betis/2026/12/24/betis-aplaza-febrero-posible-marcha-manu-fajardo-liverpoo.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-24T12:48:35Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Dejan una bici sin candado en el Emirates y la reacción de la afición del Arsenal es para aplaudir",
-                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/24/dejan-bici-candado-emirates-reaccion-aficion-arsenal-aplaudir-video.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-24T12:32:15Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "UEFA, FIFA y los 50.000 folios del Real Madrid sobre el Caso Negreira",
-                         "u":  "https://as.com/futbol/uefa-fifa-y-los-50000-folios-del-real-madrid-sobre-el-caso-negreira-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-24T10:00:16Z",
-                         "z":  "eu"
                      }
                  ]
 }
