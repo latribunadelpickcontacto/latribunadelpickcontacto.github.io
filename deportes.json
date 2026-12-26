@@ -1463,6 +1463,30 @@
                              ],
                    "ultimos":  [
                                    {
+                                       "fecha":  "26/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Newcastle United – Manchester City",
+                                       "pick":  "Ambos anotan: Sí",
+                                       "cuota":  "1.50",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "26/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Hull City – Liverpool FC",
+                                       "pick":  "Más de 2,5 goles en el partido",
+                                       "cuota":  "1.44",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "26/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "US Avellino – Juve Stabia",
+                                       "pick":  "Más de 8,5 tiros de esquina en el partido",
+                                       "cuota":  "1.50",
+                                       "estado":  "perdido"
+                                   },
+                                   {
                                        "fecha":  "23/12",
                                        "liga":  "Arabia Saudita - Supercopa",
                                        "partido":  "Al-Ahli – Al-Nassr",
@@ -1597,30 +1621,6 @@
                                        "pick":  "Goles: Más de 2,5 en el partido",
                                        "cuota":  "1.50",
                                        "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "19/12",
-                                       "liga":  "Alemania - 2. Bundesliga",
-                                       "partido":  "VfL Bochum – 1. FC Magdeburg",
-                                       "pick":  "Ambos anotan: Sí",
-                                       "cuota":  "1.50",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "19/12",
-                                       "liga":  "Países Bajos - Eerste Divisie",
-                                       "partido":  "Almere City – Vitesse",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.45",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "19/12",
-                                       "liga":  "Países Bajos - VriendenLoterij Eredivisie",
-                                       "partido":  "Excelsior – AZ Alkmaar",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.60",
-                                       "estado":  "ganado"
                                    }
                                ]
                },
