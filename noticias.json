@@ -1,66 +1,66 @@
 {
     "noticias":  [
                      {
-                         "t":  "Santa Fe reveló noticia de última hora para la Libertadores 2027",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-revelo-noticia-de-ultima-hora-para-la-libertadores-2027-487873",
+                         "t":  "Junior perdería fichaje internacional ante club sudamericano",
+                         "u":  "https://www.winsports.co/futbol-internacional/noticias/junior-perderia-fichaje-internacional-ante-club-sudamericano-487973",
                          "f":  "Win Sports",
-                         "d":  "2026-12-25T17:15:38Z",
+                         "d":  "2026-12-26T15:18:37Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Luis Díaz, entre los 10 mejores jugadores de 2026 en ranking mundial",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/luis-diaz-entre-los-10-mejores-jugadores-de-2026-en-ranking-mundial-485748",
+                         "t":  "Manchester City organiza una batalla de paintball y Haaland se enloquece",
+                         "u":  "https://colombia.as.com/videos/manchester-city-organiza-una-batalla-de-paintball-y-haaland-se-enloquece-f202612-v/",
+                         "f":  "AS",
+                         "d":  "2026-12-26T15:05:40Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "¿Navidad con su ídolo? Esto hizo un hincha de Arsenal con la estatua de Henry",
+                         "u":  "https://colombia.as.com/videos/quien-no-quisiera-compartir-navidad-con-su-idolo-esto-hizo-un-hincha-de-arsenal-con-la-estatua-de-henry-f202612-v/",
+                         "f":  "AS",
+                         "d":  "2026-12-26T14:44:13Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Futbolista colombiano en Europa reveló su ilusión de volver a América",
+                         "u":  "https://www.winsports.co/futbol-internacional/noticias/futbolista-colombiano-en-europa-revelo-su-ilusion-de-volver-a-america-487964",
                          "f":  "Win Sports",
-                         "d":  "2026-12-25T16:38:36Z",
+                         "d":  "2026-12-26T14:25:57Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Millonarios y los próximos movimientos que podría tener en el mercado de pases",
-                         "u":  "https://caracol.com.co/2026/12/25/millonarios-y-los-proximos-movimientos-que-podria-tener-en-el-mercado-de-pases/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-25T16:20:05Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "¿El Manchester United ha descendido alguna vez? Repase acá las peores temporadas de los Red Devils",
-                         "u":  "https://caracol.com.co/2026/12/25/el-manchester-united-ha-descendido-alguna-vez-repase-aca-las-peores-temporadas-de-los-red-devils/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-25T15:48:39Z",
+                         "t":  "El Inter desvela cómo fueron las conversaciones con el Barça: \"Lautaro no siguió adelante\"",
+                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/26/marotta-barca-respetuoso-lautaro-siguio-adelante-conversaciones.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-26T13:49:38Z",
                          "z":  "eu"
                      },
                      {
-                         "t":  "¿Santa Fe le pone fecha al anuncio de la compra de Franco Fagúndez? Mensaje emociona a los hinchas",
-                         "u":  "https://caracol.com.co/2026/12/25/santa-fe-le-pone-fecha-al-anuncio-de-la-compra-de-franco-fagundez-mensaje-emociona-a-los-hinchas/",
+                         "t":  "¿Edwin Cardona podría ir al Deportivo Pereira? Su salida de Nacional estaría cercana",
+                         "u":  "https://caracol.com.co/2026/12/25/edwin-cardona-podria-ir-al-deportivo-pereira-su-salida-de-nacional-estaria-cercana/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-25T14:31:43Z",
+                         "d":  "2026-12-25T21:50:14Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Más de 400 personas se lanzan al agua en Barcelona en la tradicional Copa Nadal",
-                         "u":  "https://www.marca.com/natacion/2026/12/25/400-personas-lanzan-agua-barcelona-tradicional-copa-nadal-video.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-25T13:50:32Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Revelan los salarios del fútbol colombiano con James en el top y el dominio de Nacional",
-                         "u":  "https://www.marca.com/co/2026/12/25/revelan-salarios-futbol-colombiano-james-top-dominio-nacional.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-25T11:29:40Z",
+                         "t":  "Alex Oxlade-Chamberlain compara a Camilo Durán con Luis Díaz: “Veo ciertas características de Lucho”",
+                         "u":  "https://caracol.com.co/2026/12/25/alex-oxlade-chamberlain-compara-a-camilo-duran-con-luis-diaz-veo-ciertas-caracteristicas-de-lucho/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-25T21:13:26Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Vinicius y el Arsenal, un lateral para el Atlético...",
-                         "u":  "https://www.marca.com/futbol/mercado-fichajes/2026/12/25/6b2e3b62b93452d8402b1878.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-25T09:57:31Z",
-                         "z":  "eu"
+                         "t":  "La actualidad de Millonarios en el mercado de pases: Bajas y posibles fichajes",
+                         "u":  "https://colombia.as.com/futbol/la-actualidad-de-millonarios-en-el-mercado-de-pases-bajas-y-posibles-fichajes-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-25T16:17:17Z",
+                         "z":  "co"
                      },
                      {
-                         "t":  "Los diez jugadores mejor pagados de la Liga BetPlay 2026-II: la billetera no siempre gana títulos",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/los-diez-jugadores-mejores-mejor-pagados-de-la-liga-betplay-2026-ii-la-billetera-no-siempre-gana-titulos-3611759",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-25T01:50:27Z",
+                         "t":  "Santa Fe rompe récord con el fichaje de Franco Fagúndez",
+                         "u":  "https://www.marca.com/co/2026/12/25/santa-fe-rompe-record-fichaje-franco-fagundez.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-25T11:35:09Z",
                          "z":  "co"
                      }
                  ]
