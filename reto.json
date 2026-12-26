@@ -2,8 +2,8 @@
     "tema":  "reyes",
     "inicio":  100000,
     "meta":  1000000,
-    "acumulado":  150000,
-    "maximo":  150000,
+    "acumulado":  225000,
+    "maximo":  225000,
     "estado":  "en curso",
     "rondas":  1,
     "dias":  [
@@ -23,9 +23,9 @@
                      "partido":  "Newcastle United – Manchester City",
                      "pick":  "Ambos anotan: Sí",
                      "cuota":  "1.50",
-                     "estado":  "abierto",
+                     "estado":  "ganado",
                      "apuesta":  150000,
-                     "despues":  150000
+                     "despues":  225000
                  }
              ]
 }
