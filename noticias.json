@@ -1,10 +1,17 @@
 {
     "noticias":  [
                      {
-                         "t":  "Atlético Nacional revela pistas sobre su nueva indumentaria",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-revela-pistas-sobre-su-nueva-indumentaria-451495",
+                         "t":  "Mineiro buscaría a jugador de paso por selección Colombia y Europa",
+                         "u":  "https://www.winsports.co/futbol-internacional/noticias/mineiro-buscaria-a-jugador-de-paso-por-seleccion-colombia-y-europa-488007",
                          "f":  "Win Sports",
-                         "d":  "2026-12-26T17:10:59Z",
+                         "d":  "2026-12-26T18:31:38Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Nacional haría cambios con James Rodríguez y Edwin Cardona",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-haria-cambios-con-james-rodriguez-y-edwin-cardona-488000",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-26T18:01:56Z",
                          "z":  "co"
                      },
                      {
@@ -12,13 +19,6 @@
                          "u":  "https://caracol.com.co/2026/12/26/santiago-arias-podria-regresar-al-fpc-grandes-del-pais-estarian-interesados/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-26T16:32:30Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Deportivo Cali se sumaría a la puja por un extremo extranjero",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/deportivo-cali-se-sumaria-a-la-puja-por-un-extremo-extranjero-487977",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-26T16:17:01Z",
                          "z":  "co"
                      },
                      {
@@ -43,17 +43,17 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "¿Edwin Cardona podría ir al Deportivo Pereira? Su salida de Nacional estaría cercana",
-                         "u":  "https://caracol.com.co/2026/12/25/edwin-cardona-podria-ir-al-deportivo-pereira-su-salida-de-nacional-estaria-cercana/",
+                         "t":  "Alex Oxlade-Chamberlain compara a Camilo Durán con Luis Díaz: “Veo ciertas características de Lucho”",
+                         "u":  "https://caracol.com.co/2026/12/25/alex-oxlade-chamberlain-compara-a-camilo-duran-con-luis-diaz-veo-ciertas-caracteristicas-de-lucho/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-25T21:50:14Z",
+                         "d":  "2026-12-25T21:13:26Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Oxlade-Chamberlain se rinde a Camilo Durán y lo compara con Luis Díaz",
-                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/oxlade-chamberlain-se-rinde-a-camilo-duran-y-lo-compara-con-luis-diaz-f202612-n/",
+                         "t":  "Deportivo Pereira aparece como opción para Edwin Cardona",
+                         "u":  "https://colombia.as.com/futbol/deportivo-pereira-aparece-como-opcion-para-edwin-cardona-f202612-n/",
                          "f":  "AS",
-                         "d":  "2026-12-25T17:39:29Z",
+                         "d":  "2026-12-25T19:45:26Z",
                          "z":  "co"
                      },
                      {
