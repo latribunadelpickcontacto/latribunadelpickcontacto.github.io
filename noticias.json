@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "Atlético Nacional revela pistas sobre su nueva indumentaria",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-revela-pistas-sobre-su-nueva-indumentaria-451495",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-26T17:10:59Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Santiago Arias podría regresar al FPC: Grandes del país estarían interesados",
                          "u":  "https://caracol.com.co/2026/12/26/santiago-arias-podria-regresar-al-fpc-grandes-del-pais-estarian-interesados/",
                          "f":  "Caracol Radio",
@@ -15,11 +22,11 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Junior perdería fichaje internacional ante club sudamericano",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/junior-perderia-fichaje-internacional-ante-club-sudamericano-487973",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-26T15:18:37Z",
-                         "z":  "co"
+                         "t":  "Hull - Liverpool, en directo",
+                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/26/01-0106-20261226-88-14.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-26T16:00:00Z",
+                         "z":  "eu"
                      },
                      {
                          "t":  "Manchester City organiza una batalla de paintball y Haaland se enloquece",
@@ -33,13 +40,6 @@
                          "u":  "https://colombia.as.com/videos/quien-no-quisiera-compartir-navidad-con-su-idolo-esto-hizo-un-hincha-de-arsenal-con-la-estatua-de-henry-f202612-v/",
                          "f":  "AS",
                          "d":  "2026-12-26T14:44:13Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "El Inter desvela cómo fueron las conversaciones con el Barça: \"Lautaro no siguió adelante\"",
-                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/26/marotta-barca-respetuoso-lautaro-siguio-adelante-conversaciones.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-26T13:49:38Z",
                          "z":  "eu"
                      },
                      {
