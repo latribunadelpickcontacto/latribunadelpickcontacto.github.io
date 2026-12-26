@@ -1,18 +1,25 @@
 {
     "noticias":  [
                      {
-                         "t":  "Mineiro buscaría a jugador de paso por selección Colombia y Europa",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/mineiro-buscaria-a-jugador-de-paso-por-seleccion-colombia-y-europa-488007",
+                         "t":  "Dos figuras de Deportivo Cali ya firmaron con equipo de Brasil",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/dos-figuras-de-deportivo-cali-ya-firmaron-con-equipo-de-brasil-451709",
                          "f":  "Win Sports",
-                         "d":  "2026-12-26T18:31:38Z",
+                         "d":  "2026-12-26T21:36:43Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Atlético Nacional haría cambios con James Rodríguez y Edwin Cardona",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-haria-cambios-con-james-rodriguez-y-edwin-cardona-488000",
+                         "t":  "¿Luis Quiñones seguirá en América? Junior habría recibido noticia",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/luis-quinones-seguira-en-america-junior-habria-recibido-noticia-488046",
                          "f":  "Win Sports",
-                         "d":  "2026-12-26T18:01:56Z",
+                         "d":  "2026-12-26T21:08:40Z",
                          "z":  "co"
+                     },
+                     {
+                         "t":  "Al Liverpool no le basta con la cabeza de Mac Allister",
+                         "u":  "https://www.marca.com/futbol/premier-league/cronica/2026/12/26/liverpool-iraola-le-basta-cabeza-mac-allister.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-26T19:26:14Z",
+                         "z":  "eu"
                      },
                      {
                          "t":  "Santiago Arias podría regresar al FPC: Grandes del país estarían interesados",
@@ -20,13 +27,6 @@
                          "f":  "Caracol Radio",
                          "d":  "2026-12-26T16:32:30Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "Hull - Liverpool, en directo",
-                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/26/01-0106-20261226-88-14.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-26T16:00:00Z",
-                         "z":  "eu"
                      },
                      {
                          "t":  "Manchester City organiza una batalla de paintball y Haaland se enloquece",
@@ -43,17 +43,17 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Alex Oxlade-Chamberlain compara a Camilo Durán con Luis Díaz: “Veo ciertas características de Lucho”",
-                         "u":  "https://caracol.com.co/2026/12/25/alex-oxlade-chamberlain-compara-a-camilo-duran-con-luis-diaz-veo-ciertas-caracteristicas-de-lucho/",
+                         "t":  "¿Edwin Cardona podría ir al Deportivo Pereira? Su salida de Nacional estaría cercana",
+                         "u":  "https://caracol.com.co/2026/12/25/edwin-cardona-podria-ir-al-deportivo-pereira-su-salida-de-nacional-estaria-cercana/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-25T21:13:26Z",
+                         "d":  "2026-12-25T21:50:14Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Deportivo Pereira aparece como opción para Edwin Cardona",
-                         "u":  "https://colombia.as.com/futbol/deportivo-pereira-aparece-como-opcion-para-edwin-cardona-f202612-n/",
+                         "t":  "Oxlade-Chamberlain se rinde a Camilo Durán y lo compara con Luis Díaz",
+                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/oxlade-chamberlain-se-rinde-a-camilo-duran-y-lo-compara-con-luis-diaz-f202612-n/",
                          "f":  "AS",
-                         "d":  "2026-12-25T19:45:26Z",
+                         "d":  "2026-12-25T17:39:29Z",
                          "z":  "co"
                      },
                      {
