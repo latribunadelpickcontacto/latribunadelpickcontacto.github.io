@@ -1,6 +1,54 @@
 {
     "picks":  [
                   {
+                      "fecha":  "25/12",
+                      "liga":  "NBA",
+                      "partido":  "Golden State Warriors – Denver Nuggets",
+                      "pick":  "Derrick Jones Jr. – Más de 6,5 puntos",
+                      "cuota":  "1.52",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "25/12",
+                      "liga":  "NFL",
+                      "partido":  "Seattle Seahawks – Los Angeles Rams",
+                      "pick":  "Jaxon Smith-Njigba – Más de 79,5 yardas de recepción",
+                      "cuota":  "1.57",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "25/12",
+                      "liga":  "NBA",
+                      "partido":  "Minnesota Timberwolves – Oklahoma City Thunder",
+                      "pick":  "Isaiah Hartenstein – Más de 10,5 rebotes",
+                      "cuota":  "1.67",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "25/12",
+                      "liga":  "NFL",
+                      "partido":  "Denver Broncos – Buffalo Bills",
+                      "pick":  "Bo Nix – Más de 224,5 yardas netas de pase",
+                      "cuota":  "1.62",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "25/12",
+                      "liga":  "NBA",
+                      "partido":  "Boston Celtics – Miami Heat",
+                      "pick":  "Davion Mitchell – Más de 20,5 puntos+rebotes+asistencias",
+                      "cuota":  "1.52",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "25/12",
+                      "liga":  "NFL",
+                      "partido":  "Chicago Bears – Green Bay Packers",
+                      "pick":  "Gana Chicago Bears",
+                      "cuota":  "1.55",
+                      "estado":  "ganado"
+                  },
+                  {
                       "fecha":  "24/12",
                       "liga":  "NFL",
                       "partido":  "Philadelphia Eagles – Houston Texans",
@@ -110,54 +158,6 @@
                       "partido":  "Sporting Braga – Académico Viseu",
                       "pick":  "Córners: Más de 8,5 en el partido",
                       "cuota":  "1.42",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "22/12",
-                      "liga":  "Portugal - Liga Portugal 2",
-                      "partido":  "FC Porto B – Sporting CP B",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.40",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "NBA",
-                      "partido":  "Los Angeles Clippers – Denver Nuggets",
-                      "pick":  "Derrick Jones Jr. – Más de 6,5 puntos",
-                      "cuota":  "1.62",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "NBA",
-                      "partido":  "Los Angeles Lakers – Indiana Pacers",
-                      "pick":  "Walker Kessler – Más de 9,5 rebotes",
-                      "cuota":  "1.53",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "NBA",
-                      "partido":  "New Orleans Pelicans – Memphis Grizzlies",
-                      "pick":  "Zion Williamson – Más de 19,5 puntos",
-                      "cuota":  "1.60",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "NBA",
-                      "partido":  "Orlando Magic – Sacramento Kings",
-                      "pick":  "Zach LaVine – Más de 2,5 rebotes",
-                      "cuota":  "1.52",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "21/12",
-                      "liga":  "NBA",
-                      "partido":  "Charlotte Hornets – Philadelphia 76ers",
-                      "pick":  "VJ Edgecombe – Más de 3,5 asistencias",
-                      "cuota":  "1.75",
                       "estado":  "ganado"
                   }
               ]
