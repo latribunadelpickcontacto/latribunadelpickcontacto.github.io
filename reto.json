@@ -26,6 +26,16 @@
                      "estado":  "ganado",
                      "apuesta":  150000,
                      "despues":  225000
+                 },
+                 {
+                     "dia":  3,
+                     "fecha":  "27/12",
+                     "partido":  "Adelaide United – Central Coast Mariners",
+                     "pick":  "Tarjetas Más de 2,5",
+                     "cuota":  "1.50",
+                     "estado":  "abierto",
+                     "apuesta":  225000,
+                     "despues":  225000
                  }
              ]
 }
