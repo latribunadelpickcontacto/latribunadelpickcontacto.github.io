@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "Santiago Arias saldría de Independiente y varios clubes del FPC estarían interesados",
+                         "u":  "https://colombia.as.com/futbol/santiago-arias-saldria-de-independiente-y-varios-clubes-del-fpc-estarian-interesados-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-26T15:40:53Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Junior perdería fichaje internacional ante club sudamericano",
                          "u":  "https://www.winsports.co/futbol-internacional/noticias/junior-perderia-fichaje-internacional-ante-club-sudamericano-487973",
                          "f":  "Win Sports",
@@ -54,13 +61,6 @@
                          "u":  "https://colombia.as.com/futbol/la-actualidad-de-millonarios-en-el-mercado-de-pases-bajas-y-posibles-fichajes-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-25T16:17:17Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Santa Fe rompe récord con el fichaje de Franco Fagúndez",
-                         "u":  "https://www.marca.com/co/2026/12/25/santa-fe-rompe-record-fichaje-franco-fagundez.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-25T11:35:09Z",
                          "z":  "co"
                      }
                  ]
