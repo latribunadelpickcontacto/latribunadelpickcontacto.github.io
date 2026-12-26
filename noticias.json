@@ -1,10 +1,17 @@
 {
     "noticias":  [
                      {
-                         "t":  "Santiago Arias saldría de Independiente y varios clubes del FPC estarían interesados",
-                         "u":  "https://colombia.as.com/futbol/santiago-arias-saldria-de-independiente-y-varios-clubes-del-fpc-estarian-interesados-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-26T15:40:53Z",
+                         "t":  "Santiago Arias podría regresar al FPC: Grandes del país estarían interesados",
+                         "u":  "https://caracol.com.co/2026/12/26/santiago-arias-podria-regresar-al-fpc-grandes-del-pais-estarian-interesados/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-26T16:32:30Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Deportivo Cali se sumaría a la puja por un extremo extranjero",
+                         "u":  "https://www.winsports.co/futbol-internacional/noticias/deportivo-cali-se-sumaria-a-la-puja-por-un-extremo-extranjero-487977",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-26T16:17:01Z",
                          "z":  "co"
                      },
                      {
@@ -29,13 +36,6 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Futbolista colombiano en Europa reveló su ilusión de volver a América",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/futbolista-colombiano-en-europa-revelo-su-ilusion-de-volver-a-america-487964",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-26T14:25:57Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "El Inter desvela cómo fueron las conversaciones con el Barça: \"Lautaro no siguió adelante\"",
                          "u":  "https://www.marca.com/futbol/barcelona/2026/12/26/marotta-barca-respetuoso-lautaro-siguio-adelante-conversaciones.html",
                          "f":  "Marca",
@@ -50,10 +50,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Alex Oxlade-Chamberlain compara a Camilo Durán con Luis Díaz: “Veo ciertas características de Lucho”",
-                         "u":  "https://caracol.com.co/2026/12/25/alex-oxlade-chamberlain-compara-a-camilo-duran-con-luis-diaz-veo-ciertas-caracteristicas-de-lucho/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-25T21:13:26Z",
+                         "t":  "Oxlade-Chamberlain se rinde a Camilo Durán y lo compara con Luis Díaz",
+                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/oxlade-chamberlain-se-rinde-a-camilo-duran-y-lo-compara-con-luis-diaz-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-25T17:39:29Z",
                          "z":  "co"
                      },
                      {
