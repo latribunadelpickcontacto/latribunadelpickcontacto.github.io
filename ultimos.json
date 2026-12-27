@@ -1,12 +1,148 @@
 {
     "picks":  [
                   {
-                      "fecha":  "26/12",
-                      "liga":  "NFL",
-                      "partido":  "Minnesota Vikings – Washington Commanders",
-                      "pick":  "Menos de 46,5 puntos",
-                      "cuota":  "1.53",
+                      "fecha":  "27/12",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Crystal Palace – Arsenal",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.45",
                       "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Italia - Serie B",
+                      "partido":  "Sampdoria – Verona",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.37",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Portugal - Liga Portugal 2",
+                      "partido":  "CA Felgueiras – Académica",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.35",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Manchester United – Nottingham Forest",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.60",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Italia - Serie B",
+                      "partido":  "Cesena – Pisa",
+                      "pick":  "Goles: Menos de 3,5 en el partido",
+                      "cuota":  "1.42",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Portugal - Liga Portugal Betclic",
+                      "partido":  "Santa Clara – Estrela Amadora",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.36",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Italia - Serie B",
+                      "partido":  "Südtirol – Carrarese",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.42",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Portugal - Liga Portugal 2",
+                      "partido":  "AVS – FC Porto B",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.44",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Coventry City – Chelsea",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.44",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Italia - Serie B",
+                      "partido":  "Arezzo – Vicenza",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.42",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Italia - Serie B",
+                      "partido":  "Catanzaro – Empoli",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.40",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Italia - Serie B",
+                      "partido":  "Mantova – Padova",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.47",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Italia - Serie B",
+                      "partido":  "Modena – Palermo",
+                      "pick":  "Córners: Más de 7,5 en el partido",
+                      "cuota":  "1.40",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Portugal - Liga Portugal 2",
+                      "partido":  "Chaves – Torreense",
+                      "pick":  "Goles: Más de 1,5 en el partido",
+                      "cuota":  "1.33",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Australia - A-League Men",
+                      "partido":  "Adelaide United – Central Coast Mariners",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.44",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "A-League Men",
+                      "partido":  "Adelaide United – Central Coast Mariners",
+                      "pick":  "Tarjetas Más de 2,5",
+                      "cuota":  "1.50",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "27/12",
+                      "liga":  "Australia - A-League Men",
+                      "partido":  "Melbourne City FC – Auckland FC",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.50",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "26/12",
+                      "liga":  "NBA",
+                      "partido":  "Los Angeles Clippers – Memphis Grizzlies",
+                      "pick":  "Cameron Boozer – Más de 8,5 rebotes+asistencias",
+                      "cuota":  "1.60",
+                      "estado":  "perdido"
                   },
                   {
                       "fecha":  "26/12",
@@ -18,147 +154,11 @@
                   },
                   {
                       "fecha":  "26/12",
-                      "liga":  "NBA",
-                      "partido":  "Orlando Magic – Toronto Raptors",
-                      "pick":  "Desmond Bane – Más de 17,5 puntos",
-                      "cuota":  "1.50",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "26/12",
                       "liga":  "NFL",
-                      "partido":  "Indianapolis Colts – Cincinnati Bengals",
-                      "pick":  "Menos de 56,5 puntos",
-                      "cuota":  "1.65",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "26/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Newcastle United – Manchester City",
-                      "pick":  "Ambos anotan: Sí",
-                      "cuota":  "1.50",
+                      "partido":  "Minnesota Vikings – Washington Commanders",
+                      "pick":  "Menos de 46,5 puntos",
+                      "cuota":  "1.53",
                       "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "26/12",
-                      "liga":  "NBA",
-                      "partido":  "Washington Wizards – Portland Trail Blazers",
-                      "pick":  "Jrue Holiday – Más de 19,5 puntos+rebotes+asistencias",
-                      "cuota":  "1.60",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "26/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Hull City – Liverpool FC",
-                      "pick":  "Más de 2,5 goles en el partido",
-                      "cuota":  "1.44",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "26/12",
-                      "liga":  "Italia - Serie B",
-                      "partido":  "US Avellino – Juve Stabia",
-                      "pick":  "Más de 8,5 tiros de esquina en el partido",
-                      "cuota":  "1.50",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "25/12",
-                      "liga":  "NBA",
-                      "partido":  "Golden State Warriors – Denver Nuggets",
-                      "pick":  "Derrick Jones Jr. – Más de 6,5 puntos",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "25/12",
-                      "liga":  "NFL",
-                      "partido":  "Seattle Seahawks – Los Angeles Rams",
-                      "pick":  "Jaxon Smith-Njigba – Más de 79,5 yardas de recepción",
-                      "cuota":  "1.57",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "25/12",
-                      "liga":  "NBA",
-                      "partido":  "Minnesota Timberwolves – Oklahoma City Thunder",
-                      "pick":  "Isaiah Hartenstein – Más de 10,5 rebotes",
-                      "cuota":  "1.67",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "25/12",
-                      "liga":  "NFL",
-                      "partido":  "Denver Broncos – Buffalo Bills",
-                      "pick":  "Bo Nix – Más de 224,5 yardas netas de pase",
-                      "cuota":  "1.62",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "25/12",
-                      "liga":  "NBA",
-                      "partido":  "Boston Celtics – Miami Heat",
-                      "pick":  "Davion Mitchell – Más de 20,5 puntos+rebotes+asistencias",
-                      "cuota":  "1.52",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "25/12",
-                      "liga":  "NFL",
-                      "partido":  "Chicago Bears – Green Bay Packers",
-                      "pick":  "Gana Chicago Bears",
-                      "cuota":  "1.55",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "24/12",
-                      "liga":  "NFL",
-                      "partido":  "Philadelphia Eagles – Houston Texans",
-                      "pick":  "C.J. Stroud – Más de 199,5 yardas de pase",
-                      "cuota":  "1.50",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "24/12",
-                      "liga":  "NFL",
-                      "partido":  "Philadelphia Eagles – Houston Texans",
-                      "pick":  "Más de 34,5 puntos",
-                      "cuota":  "1.78",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "23/12",
-                      "liga":  "NBA",
-                      "partido":  "Los Angeles Lakers – Denver Nuggets",
-                      "pick":  "Derrick Jones Jr. – Más de 10,5 puntos + rebotes + asistencias",
-                      "cuota":  "1.52",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "23/12",
-                      "liga":  "NBA",
-                      "partido":  "Philadelphia 76ers – Houston Rockets",
-                      "pick":  "Alperen Sengun – Más de 6,5 asistencias",
-                      "cuota":  "1.75",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "23/12",
-                      "liga":  "NBA",
-                      "partido":  "Brooklyn Nets – San Antonio Spurs",
-                      "pick":  "Julius Randle – Más de 27,5 puntos + rebotes + asistencias",
-                      "cuota":  "1.57",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "23/12",
-                      "liga":  "NBA",
-                      "partido":  "Boston Celtics – Portland Trail Blazers",
-                      "pick":  "Jayson Tatum – Más de 5,5 asistencias",
-                      "cuota":  "1.60",
-                      "estado":  "perdido"
                   }
               ]
 }
