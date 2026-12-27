@@ -2,10 +2,50 @@
     "picks":  [
                   {
                       "fecha":  "26/12",
+                      "liga":  "NFL",
+                      "partido":  "Minnesota Vikings – Washington Commanders",
+                      "pick":  "Menos de 46,5 puntos",
+                      "cuota":  "1.53",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "26/12",
+                      "liga":  "NBA",
+                      "partido":  "Chicago Bulls – Detroit Pistons",
+                      "pick":  "Matas Buzelis – Más de 1,5 triples",
+                      "cuota":  "1.53",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "26/12",
+                      "liga":  "NBA",
+                      "partido":  "Orlando Magic – Toronto Raptors",
+                      "pick":  "Desmond Bane – Más de 17,5 puntos",
+                      "cuota":  "1.50",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "26/12",
+                      "liga":  "NFL",
+                      "partido":  "Indianapolis Colts – Cincinnati Bengals",
+                      "pick":  "Menos de 56,5 puntos",
+                      "cuota":  "1.65",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "26/12",
                       "liga":  "Inglaterra - Premier League",
                       "partido":  "Newcastle United – Manchester City",
                       "pick":  "Ambos anotan: Sí",
                       "cuota":  "1.50",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "26/12",
+                      "liga":  "NBA",
+                      "partido":  "Washington Wizards – Portland Trail Blazers",
+                      "pick":  "Jrue Holiday – Más de 19,5 puntos+rebotes+asistencias",
+                      "cuota":  "1.60",
                       "estado":  "ganado"
                   },
                   {
@@ -119,46 +159,6 @@
                       "pick":  "Jayson Tatum – Más de 5,5 asistencias",
                       "cuota":  "1.60",
                       "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "23/12",
-                      "liga":  "NBA",
-                      "partido":  "Miami Heat – Chicago Bulls",
-                      "pick":  "Davion Mitchell – Más de 7,5 asistencias",
-                      "cuota":  "1.57",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "23/12",
-                      "liga":  "NBA",
-                      "partido":  "Orlando Magic – Charlotte Hornets",
-                      "pick":  "Desmond Bane – Más de 16,5 puntos",
-                      "cuota":  "1.55",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "23/12",
-                      "liga":  "Arabia Saudita - Supercopa",
-                      "partido":  "Al-Ahli – Al-Nassr",
-                      "pick":  "Más de 2,5 goles en el partido",
-                      "cuota":  "1.50",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "22/12",
-                      "liga":  "NBA",
-                      "partido":  "Oklahoma City Thunder – Detroit Pistons",
-                      "pick":  "Ausar Thompson – Más de 9,5 puntos",
-                      "cuota":  "1.55",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "22/12",
-                      "liga":  "NBA",
-                      "partido":  "Oklahoma City Thunder – Detroit Pistons",
-                      "pick":  "Daniss Jenkins – Más de 13,5 puntos",
-                      "cuota":  "1.62",
-                      "estado":  "ganado"
                   }
               ]
 }
