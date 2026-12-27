@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "Lionel Messi encabeza los opcionados a quedarse con el premio Rey de América 2026: acá el listado",
+                         "u":  "https://caracol.com.co/2026/12/27/lionel-messi-encabeza-los-opcionados-a-quedarse-con-el-premio-rey-de-america-2026-aca-el-listado/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-27T01:19:37Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "¡Bombazos! Los mejores goles de media distancia del FPC en 2026",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/bombazos-los-mejores-goles-de-media-distancia-del-fpc-en-2026-487994",
                          "f":  "Win Sports",
@@ -54,13 +61,6 @@
                          "u":  "https://caracol.com.co/2026/12/26/santiago-arias-podria-regresar-al-fpc-grandes-del-pais-estarian-interesados/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-26T16:32:30Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "¿Edwin Cardona podría ir al Deportivo Pereira? Su salida de Nacional estaría cercana",
-                         "u":  "https://caracol.com.co/2026/12/25/edwin-cardona-podria-ir-al-deportivo-pereira-su-salida-de-nacional-estaria-cercana/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-25T21:50:14Z",
                          "z":  "co"
                      }
                  ]
