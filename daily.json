@@ -11,7 +11,7 @@
                       "cuota":  "1.60",
                       "stake":  "1",
                       "prob":  "80",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
@@ -26,7 +26,7 @@
                       "cuota":  "1.65",
                       "stake":  "1",
                       "prob":  "71",
-                      "estado":  "abierto",
+                      "estado":  "perdido",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
@@ -41,7 +41,7 @@
                       "cuota":  "1.50",
                       "stake":  "1",
                       "prob":  "80",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
@@ -56,7 +56,7 @@
                       "cuota":  "1.53",
                       "stake":  "1",
                       "prob":  "70",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
