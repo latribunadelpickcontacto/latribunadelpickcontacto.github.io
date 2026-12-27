@@ -4,7 +4,7 @@
     "meta":  1000000,
     "acumulado":  225000,
     "maximo":  225000,
-    "estado":  "en curso",
+    "estado":  "perdido",
     "rondas":  1,
     "dias":  [
                  {
@@ -33,9 +33,9 @@
                      "partido":  "Adelaide United – Central Coast Mariners",
                      "pick":  "Tarjetas Más de 2,5",
                      "cuota":  "1.50",
-                     "estado":  "abierto",
+                     "estado":  "perdido",
                      "apuesta":  225000,
-                     "despues":  225000
+                     "despues":  0
                  }
              ]
 }
