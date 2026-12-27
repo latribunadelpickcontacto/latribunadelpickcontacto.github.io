@@ -1,11 +1,11 @@
 {
     "futbol":  {
                    "total":  {
-                                 "pn":  350,
-                                 "pg":  237,
+                                 "pn":  351,
+                                 "pg":  238,
                                  "pp":  113,
-                                 "pa":  35000000,
-                                 "pgan":  11681000,
+                                 "pa":  35100000,
+                                 "pgan":  11725000,
                                  "pper":  11300000,
                                  "cn":  0,
                                  "cg":  0,
@@ -19,13 +19,13 @@
                                  "sa":  0,
                                  "sgan":  0,
                                  "sper":  0,
-                                 "prec":  35381000,
+                                 "prec":  35525000,
                                  "crec":  0,
                                  "srec":  0,
-                                 "netoP":  381000,
+                                 "netoP":  425000,
                                  "netoC":  0,
                                  "netoS":  0,
-                                 "neto":  381000
+                                 "neto":  425000
                              },
                    "dias":  [
                                 {
@@ -310,11 +310,11 @@
                                 },
                                 {
                                     "k":  "2026-12-27",
-                                    "pn":  16,
-                                    "pg":  11,
+                                    "pn":  17,
+                                    "pg":  12,
                                     "pp":  5,
-                                    "pa":  1600000,
-                                    "pgan":  443000,
+                                    "pa":  1700000,
+                                    "pgan":  487000,
                                     "pper":  500000,
                                     "cn":  0,
                                     "cg":  0,
@@ -328,13 +328,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  1543000,
+                                    "prec":  1687000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  -57000,
+                                    "netoP":  -13000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  -57000
+                                    "neto":  -13000
                                 },
                                 {
                                     "k":  "2026-12-10",
@@ -1236,11 +1236,11 @@
                    "semanas":  [
                                    {
                                        "k":  "2026-12-21",
-                                       "pn":  31,
-                                       "pg":  21,
+                                       "pn":  32,
+                                       "pg":  22,
                                        "pp":  10,
-                                       "pa":  3100000,
-                                       "pgan":  847000,
+                                       "pa":  3200000,
+                                       "pgan":  891000,
                                        "pper":  1000000,
                                        "cn":  0,
                                        "cg":  0,
@@ -1254,13 +1254,13 @@
                                        "sa":  0,
                                        "sgan":  0,
                                        "sper":  0,
-                                       "prec":  2947000,
+                                       "prec":  3091000,
                                        "crec":  0,
                                        "srec":  0,
-                                       "netoP":  -153000,
+                                       "netoP":  -109000,
                                        "netoC":  0,
                                        "netoS":  0,
-                                       "neto":  -153000
+                                       "neto":  -109000
                                    },
                                    {
                                        "k":  "2026-11-30",
@@ -1434,11 +1434,11 @@
                    "meses":  [
                                  {
                                      "k":  "2026-12",
-                                     "pn":  168,
-                                     "pg":  105,
+                                     "pn":  169,
+                                     "pg":  106,
                                      "pp":  63,
-                                     "pa":  16800000,
-                                     "pgan":  6463000,
+                                     "pa":  16900000,
+                                     "pgan":  6507000,
                                      "pper":  6300000,
                                      "cn":  0,
                                      "cg":  0,
@@ -1452,13 +1452,13 @@
                                      "sa":  0,
                                      "sgan":  0,
                                      "sper":  0,
-                                     "prec":  16963000,
+                                     "prec":  17107000,
                                      "crec":  0,
                                      "srec":  0,
-                                     "netoP":  163000,
+                                     "netoP":  207000,
                                      "netoC":  0,
                                      "netoS":  0,
-                                     "neto":  163000
+                                     "neto":  207000
                                  },
                                  {
                                      "k":  "2026-11",
@@ -1491,6 +1491,142 @@
                              ],
                    "ultimos":  [
                                    {
+                                       "fecha":  "27/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Crystal Palace – Arsenal",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.45",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "Sampdoria – Verona",
+                                       "pick":  "Goles: Más de 1,5 en el partido",
+                                       "cuota":  "1.37",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Portugal - Liga Portugal 2",
+                                       "partido":  "CA Felgueiras – Académica",
+                                       "pick":  "Goles: Más de 1,5 en el partido",
+                                       "cuota":  "1.35",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Manchester United – Nottingham Forest",
+                                       "pick":  "Goles: Más de 2,5 en el partido",
+                                       "cuota":  "1.60",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "Cesena – Pisa",
+                                       "pick":  "Goles: Menos de 3,5 en el partido",
+                                       "cuota":  "1.42",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Portugal - Liga Portugal Betclic",
+                                       "partido":  "Santa Clara – Estrela Amadora",
+                                       "pick":  "Goles: Más de 1,5 en el partido",
+                                       "cuota":  "1.36",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "Catanzaro – Empoli",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.40",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Portugal - Liga Portugal 2",
+                                       "partido":  "AVS – FC Porto B",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.44",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Coventry City – Chelsea",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.44",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "Südtirol – Carrarese",
+                                       "pick":  "Goles: Más de 1,5 en el partido",
+                                       "cuota":  "1.42",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "Arezzo – Vicenza",
+                                       "pick":  "Goles: Más de 1,5 en el partido",
+                                       "cuota":  "1.42",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "Mantova – Padova",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.47",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Italia - Serie B",
+                                       "partido":  "Modena – Palermo",
+                                       "pick":  "Córners: Más de 7,5 en el partido",
+                                       "cuota":  "1.40",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Portugal - Liga Portugal 2",
+                                       "partido":  "Chaves – Torreense",
+                                       "pick":  "Goles: Más de 1,5 en el partido",
+                                       "cuota":  "1.33",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Australia - A-League Men",
+                                       "partido":  "Adelaide United – Central Coast Mariners",
+                                       "pick":  "Goles: Más de 2,5 en el partido",
+                                       "cuota":  "1.44",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "A-League Men",
+                                       "partido":  "Adelaide United – Central Coast Mariners",
+                                       "pick":  "Tarjetas Más de 2,5",
+                                       "cuota":  "1.50",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "27/12",
+                                       "liga":  "Australia - A-League Men",
+                                       "partido":  "Melbourne City FC – Auckland FC",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.50",
+                                       "estado":  "perdido"
+                                   },
+                                   {
                                        "fecha":  "26/12",
                                        "liga":  "Inglaterra - Premier League",
                                        "partido":  "Newcastle United – Manchester City",
@@ -1511,142 +1647,6 @@
                                        "liga":  "Italia - Serie B",
                                        "partido":  "US Avellino – Juve Stabia",
                                        "pick":  "Más de 8,5 tiros de esquina en el partido",
-                                       "cuota":  "1.50",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "23/12",
-                                       "liga":  "Arabia Saudita - Supercopa",
-                                       "partido":  "Al-Ahli – Al-Nassr",
-                                       "pick":  "Más de 2,5 goles en el partido",
-                                       "cuota":  "1.50",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "22/12",
-                                       "liga":  "Portugal - Liga Portugal Betclic",
-                                       "partido":  "Sporting CP – Estoril Praia",
-                                       "pick":  "Córners: Más de 8,5 en el partido",
-                                       "cuota":  "1.44",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "22/12",
-                                       "liga":  "Portugal - Liga Portugal Betclic",
-                                       "partido":  "Sporting Braga – Académico Viseu",
-                                       "pick":  "Córners: Más de 8,5 en el partido",
-                                       "cuota":  "1.42",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "22/12",
-                                       "liga":  "Portugal - Liga Portugal 2",
-                                       "partido":  "FC Porto B – Sporting CP B",
-                                       "pick":  "Córners: Más de 8,5 en el partido",
-                                       "cuota":  "1.40",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "Portugal - Liga Portugal Betclic",
-                                       "partido":  "Famalicão – Porto",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.26",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "España - LaLiga",
-                                       "partido":  "Athletic Club – Real Betis",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.55",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "Inglaterra - Premier League",
-                                       "partido":  "Chelsea – Aston Villa",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.57",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "España - Segunda División",
-                                       "partido":  "Celta Fortuna – Eldense",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.28",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "Rumania - Superliga",
-                                       "partido":  "U. Craiova – Oțelul Galați",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.22",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "Arabia Saudí - Pro League",
-                                       "partido":  "Al-Ittihad – Al-Shabab",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.47",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "Turquía - Trendyol Süper Lig",
-                                       "partido":  "Trabzonspor – Kocaelispor",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.26",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "21/12",
-                                       "liga":  "Chipre - First Division",
-                                       "partido":  "Olympiakos Nicosia – Pafos",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.25",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "20/12",
-                                       "liga":  "Serie A",
-                                       "partido":  "Atalanta – Napoli",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.44",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "20/12",
-                                       "liga":  "Premier League",
-                                       "partido":  "Arsenal – Manchester United",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.47",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "20/12",
-                                       "liga":  "Alemania - Bundesliga",
-                                       "partido":  "1. FC Union Berlin – TSG Hoffenheim",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
-                                       "cuota":  "1.44",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "20/12",
-                                       "liga":  "Alemania - Bundesliga",
-                                       "partido":  "1. FC Union Berlin – TSG Hoffenheim",
-                                       "pick":  "Ambos anotan: Sí",
-                                       "cuota":  "1.45",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "19/12",
-                                       "liga":  "Países Bajos - VriendenLoterij Eredivisie",
-                                       "partido":  "FC Utrecht – SC Heerenveen",
-                                       "pick":  "Goles: Más de 2,5 en el partido",
                                        "cuota":  "1.50",
                                        "estado":  "perdido"
                                    }
@@ -2250,6 +2250,14 @@
                                 {
                                     "fecha":  "26/12",
                                     "liga":  "NBA",
+                                    "partido":  "Los Angeles Clippers – Memphis Grizzlies",
+                                    "pick":  "Cameron Boozer – Más de 8,5 rebotes+asistencias",
+                                    "cuota":  "1.60",
+                                    "estado":  "perdido"
+                                },
+                                {
+                                    "fecha":  "26/12",
+                                    "liga":  "NBA",
                                     "partido":  "Chicago Bulls – Detroit Pistons",
                                     "pick":  "Matas Buzelis – Más de 1,5 triples",
                                     "cuota":  "1.53",
@@ -2389,14 +2397,6 @@
                                     "partido":  "New Orleans Pelicans – Memphis Grizzlies",
                                     "pick":  "Zion Williamson – Más de 19,5 puntos",
                                     "cuota":  "1.60",
-                                    "estado":  "perdido"
-                                },
-                                {
-                                    "fecha":  "21/12",
-                                    "liga":  "NBA",
-                                    "partido":  "Orlando Magic – Sacramento Kings",
-                                    "pick":  "Zach LaVine – Más de 2,5 rebotes",
-                                    "cuota":  "1.52",
                                     "estado":  "perdido"
                                 },
                                 {
