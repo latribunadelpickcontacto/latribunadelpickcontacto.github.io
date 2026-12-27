@@ -3,22 +3,6 @@
     "picks":  [
                   {
                       "fecha":  "27/12",
-                      "hora":  "2:00 am",
-                      "deporte":  "Soñadora",
-                      "liga":  "Combinada de cuota alta",
-                      "partido":  "La Soñadora · 4 picks",
-                      "pick":  "Melbourne City FC – Auckland FC: Córners: Más de 8,5 en el partido\nMantova – Padova: Córners: Más de 8,5 en el partido\nArezzo – Vicenza: Goles: Más de 1,5 en el partido\nManchester United – Nottingham Forest: Goles: Más de 2,5 en el partido",
-                      "cuota":  "5.01",
-                      "stake":  "0.5",
-                      "prob":  "",
-                      "estado":  "abierto",
-                      "reto":  false,
-                      "dia":  0,
-                      "sonadora":  true,
-                      "recibe":  "$501.000"
-                  },
-                  {
-                      "fecha":  "27/12",
                       "hora":  "4:00 am",
                       "deporte":  "Fútbol",
                       "liga":  "A-League Men",
@@ -27,7 +11,7 @@
                       "cuota":  "1.50",
                       "stake":  "1",
                       "prob":  "62",
-                      "estado":  "abierto",
+                      "estado":  "perdido",
                       "reto":  true,
                       "dia":  3,
                       "tema":  "reyes"
@@ -42,7 +26,7 @@
                       "cuota":  "1.33",
                       "stake":  "1",
                       "prob":  "70",
-                      "estado":  "abierto",
+                      "estado":  "ganado",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
