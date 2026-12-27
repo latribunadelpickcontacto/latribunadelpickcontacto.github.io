@@ -1,24 +1,45 @@
 {
     "noticias":  [
                      {
-                         "t":  "Coventry 1 - Chelsea 3: resumen, resultado y goles del partido",
-                         "u":  "https://as.com/futbol/internacional/coventry-chelsea-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-                         "f":  "AS",
-                         "d":  "2026-12-27T16:07:51Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Nacional recibe noticia sobre Stefan Medina desde México",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/nacional-recibe-noticia-sobre-stefan-medina-desde-mexico-488134",
+                         "t":  "Atlético Nacional perdería a uno de sus posibles refuerzos",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-perderia-a-uno-de-sus-posibles-refuerzos-488146",
                          "f":  "Win Sports",
-                         "d":  "2026-12-27T15:06:15Z",
+                         "d":  "2026-12-27T17:11:05Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Con Messi incluido, estos son los finalistas al Rey de América 2026",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/con-messi-incluido-estos-son-los-finalistas-al-rey-de-america-2026-488128",
+                         "t":  "¿Otro regreso al FPC? Deportivo Cali estaría interesado en Santos Borré",
+                         "u":  "https://colombia.as.com/futbol/otro-regreso-al-fpc-deportivo-cali-estaria-interesado-en-santos-borre-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-27T16:57:56Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "La cuesta de enero del Barcelona",
+                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/27/cuesta-enero-barcelona.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-27T16:53:34Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Santa Fe tendría encaminada otra renovación para la Libertadores",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-tendria-encaminada-otra-renovacion-para-la-libertadores-488143",
                          "f":  "Win Sports",
-                         "d":  "2026-12-27T14:42:54Z",
+                         "d":  "2026-12-27T16:51:35Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Tabla de posiciones de la Premier League: así quedó con el triunfo del Chelsea sobre Coventry City",
+                         "u":  "https://caracol.com.co/2026/12/27/tabla-de-posiciones-de-la-premier-league-asi-quedo-con-el-triunfo-del-chelsea-sobre-coventry-city/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-27T16:07:50Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Stefan Medina se acerca a Atlético Nacional: no viajó a la pretemporada del Monterrey",
+                         "u":  "https://caracol.com.co/2026/12/27/stefan-medina-se-acerca-a-atletico-nacional-no-viajo-a-la-pretemporada-del-monterrey/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-27T14:12:57Z",
                          "z":  "co"
                      },
                      {
@@ -36,31 +57,10 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "El divertido juego que pone a prueba a los jugadores del Real Madrid: \"¿Estáis locos o qué?\"",
-                         "u":  "https://www.marca.com/futbol/real-madrid/2026/12/27/divertido-juego-pone-prueba-jugadores-real-madrid-estais-locos-video.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-27T10:29:52Z",
-                         "z":  "eu"
-                     },
-                     {
                          "t":  "Lionel Messi encabeza los opcionados a quedarse con el premio Rey de América 2026: acá el listado",
                          "u":  "https://caracol.com.co/2026/12/27/lionel-messi-encabeza-los-opcionados-a-quedarse-con-el-premio-rey-de-america-2026-aca-el-listado/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-27T01:19:37Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "James Rodríguez se refugió en su familia en Navidad: así fue su discreta celebración",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/james-rodriguez-se-refugio-en-su-familia-en-navidad-asi-fue-su-discreta-celebracion-3612040",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-26T21:42:55Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Santiago Arias podría regresar al FPC: Grandes del país estarían interesados",
-                         "u":  "https://caracol.com.co/2026/12/26/santiago-arias-podria-regresar-al-fpc-grandes-del-pais-estarian-interesados/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-26T16:32:30Z",
                          "z":  "co"
                      }
                  ]
