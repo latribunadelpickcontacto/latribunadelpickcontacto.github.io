@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "Coventry 1 - Chelsea 3: resumen, resultado y goles del partido",
+                         "u":  "https://as.com/futbol/internacional/coventry-chelsea-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+                         "f":  "AS",
+                         "d":  "2026-12-27T16:07:51Z",
+                         "z":  "eu"
+                     },
+                     {
                          "t":  "Nacional recibe noticia sobre Stefan Medina desde México",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/nacional-recibe-noticia-sobre-stefan-medina-desde-mexico-488134",
                          "f":  "Win Sports",
@@ -13,13 +20,6 @@
                          "f":  "Win Sports",
                          "d":  "2026-12-27T14:42:54Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "El Real Madrid apabulla en la primera jornada de LaLiga FC Futures",
-                         "u":  "https://www.marca.com/futbol/2026/12/27/real-madrid-apabulla-primera-jornada-laliga-fc-futures.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-27T14:03:15Z",
-                         "z":  "eu"
                      },
                      {
                          "t":  "El Pulso Del Fútbol | ¿Cuál necesita más fichajes: Nacional, América, Millonarios o Junior?",
