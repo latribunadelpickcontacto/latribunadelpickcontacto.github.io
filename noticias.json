@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "Millonarios sigue sin confirmar a Rodrigo Contreras y desde Perú revelan que podrían arrebatárselo",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-sigue-sin-confirmar-a-rodrigo-contreras-y-desde-peru-revelan-que-podrian-arrebatarselo-3612169",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-28T00:47:23Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "América de Cali en 2026: un año de ilusión y muchos pendientes",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-en-2026-un-ano-de-ilusion-y-muchos-pendientes-451750",
                          "f":  "Win Sports",
@@ -41,13 +48,6 @@
                          "f":  "Win Sports",
                          "d":  "2026-12-27T23:05:16Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Millonarios alista su nómina para 2027: Sebastián Valencia está en la mira de dos equipos colombianos",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-alista-su-nomina-para-2027-sebastian-valencia-esta-en-la-mira-de-dos-equipos-colombianos-3612148",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-27T22:55:37Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "Independiente Santa Fe, entre los 50 mejores equipos del mundo en 2026: repase el listado completo",
