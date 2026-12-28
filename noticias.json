@@ -1,17 +1,38 @@
 {
     "noticias":  [
                      {
-                         "t":  "Esta sería la última novedad de Rodrigo Contreras con Millonarios",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/esta-seria-la-ultima-novedad-de-rodrigo-contreras-con-millonarios-488370",
+                         "t":  "Santa Fe confirmó decisión definitiva con Franco Fagúndez",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-confirmo-decision-definitiva-con-franco-fagundez-488390",
                          "f":  "Win Sports",
-                         "d":  "2026-12-28T19:30:07Z",
+                         "d":  "2026-12-28T20:33:42Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Deportivo Cali firmaría a delantero juvenil desde el exterior",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/deportivo-cali-firmaria-a-delantero-juvenil-desde-el-exterior-488364",
+                         "t":  "Ya hay semifinales... sin el Barça",
+                         "u":  "https://www.marca.com/futbol/2026/12/28/recital-gemelos-mateo-conducir-madrid-semis-psg-elimina-barca.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-28T20:01:15Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "¡Inesperado! ExBayern Munich y PSG podría llegar a Sudamérica",
+                         "u":  "https://www.winsports.co/futbol-internacional/noticias/inesperado-exbayern-munich-y-psg-podria-llegar-a-sudamerica-488383",
                          "f":  "Win Sports",
-                         "d":  "2026-12-28T19:13:11Z",
+                         "d":  "2026-12-28T19:58:17Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Campeón en Once Caldas, en radar de Nacional y clubes del exterior",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/campeon-en-once-caldas-en-radar-de-nacional-y-clubes-del-exterior-451579",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-28T19:39:10Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "James Rodríguez, elegido mejor jugador de la Liga BetPlay 2026 por los usuarios de plataforma especializada en fútbol",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/james-rodriguez-elegido-mejor-jugador-de-la-liga-betplay-2026-por-los-usuarios-de-plataforma-especializada-en-futbol-3612227",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-28T19:26:22Z",
                          "z":  "co"
                      },
                      {
@@ -36,31 +57,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Independiente Santa Fe cierra el 2026 en el Top 50 mundial de la IFFHS y ratifica su reinado en Colombia",
-                         "u":  "https://www.marca.com/co/2026/12/28/independiente-santa-fe-cierra-2026-top-50-mundial-iffhs-ratifica-reinado-colombia.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-28T16:45:18Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "LaLiga distingue en Dubái a Lamine y Flick... pero no se olvida del Real Madrid",
-                         "u":  "https://www.marca.com/futbol/2026/12/28/laliga-distingue-dubai-lamine-flick-olvida-real-madrid.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-28T15:56:20Z",
-                         "z":  "eu"
-                     },
-                     {
                          "t":  "El Real Madrid quiere a Gonzalo Petit para reforzar al Castilla",
                          "u":  "https://as.com/futbol/el-real-madrid-quiere-a-gonzalo-petit-para-reforzar-al-castilla-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-28T12:02:39Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Gotze, para Marca: “Ferran lo hizo muy bien, marcó el gol que le dio el Mundial a España y se fue al PSG”",
-                         "u":  "https://www.marca.com/futbol/2026/12/28/gotze-marca-ferran-hizo-bien-marco-gol-le-dio-mundial-espana-psg-video.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-28T10:15:12Z",
                          "z":  "eu"
                      }
                  ]
