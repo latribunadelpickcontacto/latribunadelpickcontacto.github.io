@@ -1,10 +1,17 @@
 {
     "noticias":  [
                      {
-                         "t":  "¿Medellín complicaría a América? Iría por uno de sus jugadores",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/medellin-complicaria-a-america-iria-por-uno-de-sus-jugadores-488388",
+                         "t":  "Santiago Arias continuaría su carrera en la ciudad de Medellín",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santiago-arias-continuaria-su-carrera-en-la-ciudad-de-medellin-488410",
                          "f":  "Win Sports",
-                         "d":  "2026-12-28T21:33:59Z",
+                         "d":  "2026-12-28T23:14:23Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Santa Fe tendría un refuerzo para Copa Libertadores desde Europa",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-tendria-un-refuerzo-para-copa-libertadores-desde-europa-488402",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-28T22:13:39Z",
                          "z":  "co"
                      },
                      {
@@ -26,13 +33,6 @@
                          "u":  "https://colombia.as.com/futbol/santa-fe-anuncia-la-compra-de-franco-fagundez-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-28T21:22:31Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Santa Fe descartó a jugador de Selección Colombia, pero confirmó una incorporación desde Europa",
-                         "u":  "https://caracol.com.co/2026/12/28/santa-fe-descarto-a-jugador-de-seleccion-colombia-pero-confirmo-una-incorporacion-desde-europa/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-28T21:09:55Z",
                          "z":  "co"
                      },
                      {
