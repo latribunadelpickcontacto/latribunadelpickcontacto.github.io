@@ -1,6 +1,27 @@
 {
     "noticias":  [
                      {
+                         "t":  "Estos son los mejores bloopers que dejó el FPC en 2026",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/estos-son-los-mejores-bloopers-que-dejo-el-fpc-en-2026-488273",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-28T14:07:57Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "El Betis elimina al Sevilla, el Espanyol golea al Barça y el Madrid termina líder de grupo",
+                         "u":  "https://www.marca.com/futbol/2026/12/28/betis-elimina-sevilla-espanyol-golea-barca-madrid-termina-lider-grupo.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-28T13:42:33Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "James Rodríguez, elegido mejor jugador de la Liga BetPlay 2026 por los usuarios de plataforma especializada en fútbol",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/james-rodriguez-elegido-mejor-jugador-de-la-liga-betplay-2026-por-los-usuarios-de-plataforma-especializada-en-futbol-3612227",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-28T13:32:26Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Independiente Santa Fe cierra el año por todo lo alto: se metió entre los mejores 50 equipos del mundo en el escalafón de la IFFHS",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-santa-fe-cierra-el-ano-por-todo-lo-alto-se-metio-entre-los-mejores-50-equipos-del-mundo-en-el-escalafon-de-la-iffhs-3612211",
                          "f":  "El Tiempo",
@@ -22,31 +43,10 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Susto en el AVE Madrid-Barcelona: dos jabalíes chocan y los 461 pasajeros, evacuados de madrugada",
-                         "u":  "https://www.marca.com/tiramillas/sucesos/2026/12/28/dos-jabalies-chocan-ave-madrid-barcelona-altura-subirats-provoca-461-pasajeros-hayan-sido-evacuados-madrugada.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-28T11:00:40Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Johan Rojas acerca su llegada a Atlético Nacional: el volante confirmó contactos con Monterrey",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/johan-rojas-acerca-su-llegada-a-atletico-nacional-el-volante-confirmo-contactos-con-monterrey-3612179",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-28T02:51:52Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "América de Cali en 2026: un año de ilusión y muchos pendientes",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-en-2026-un-ano-de-ilusion-y-muchos-pendientes-451750",
                          "f":  "Win Sports",
                          "d":  "2026-12-28T00:17:39Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Portero de selección sudamericana interesaría a clubes del FPC",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/portero-de-seleccion-sudamericana-interesaria-a-clubes-del-fpc-488250",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-28T00:01:44Z",
                          "z":  "co"
                      },
                      {
