@@ -1,6 +1,27 @@
 {
     "noticias":  [
                      {
+                         "t":  "Marlos Moreno suena en Argentina y Johan Rojas se acerca a Atlético Nacional",
+                         "u":  "https://colombia.as.com/futbol/marlos-moreno-suena-en-argentina-y-johan-rojas-se-acerca-a-atletico-nacional-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T16:11:53Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Fuad Char habló sobre los fichajes que tendría Junior de Barranquilla",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/fuad-char-hablo-sobre-los-fichajes-que-tendria-junior-de-barranquilla-488297",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-28T16:03:21Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "LaLiga distingue en Dubái a Lamine y Flick... pero no se olvida del Real Madrid",
+                         "u":  "https://www.marca.com/futbol/2026/12/28/laliga-distingue-dubai-lamine-flick-olvida-real-madrid.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-28T15:56:20Z",
+                         "z":  "eu"
+                     },
+                     {
                          "t":  "Pedro Gallese estaría cerca de definir su futuro con Deportivo Cali",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/pedro-gallese-estaria-cerca-de-definir-su-futuro-con-deportivo-cali-488286",
                          "f":  "Win Sports",
@@ -15,25 +36,11 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Milton Casco tendría todo listo con su nuevo club tras salir de Nacional",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/milton-casco-tendria-todo-listo-con-su-nuevo-club-tras-salir-de-nacional-488281",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-28T14:53:42Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Eduardo Méndez, presidente de Santa Fe, reveló las posiciones que busca reforzar y alimentó la ilusión de la afición: \u0027Van a gustar\u0027",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/eduardo-mendez-presidente-de-santa-fe-revelo-las-posiciones-que-busca-reforzar-y-alimento-la-ilusion-de-la-aficion-van-a-gustar-3612243",
                          "f":  "El Tiempo",
                          "d":  "2026-12-28T14:43:39Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "El Betis elimina al Sevilla, el Espanyol golea al Barça y el Madrid termina líder de grupo",
-                         "u":  "https://www.marca.com/futbol/2026/12/28/betis-elimina-sevilla-espanyol-golea-barca-madrid-termina-lider-grupo.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-28T13:42:33Z",
-                         "z":  "eu"
                      },
                      {
                          "t":  "James Rodríguez, elegido mejor jugador de la Liga BetPlay 2026 por los usuarios de plataforma especializada en fútbol",
@@ -54,13 +61,6 @@
                          "u":  "https://caracol.com.co/2026/12/27/independiente-santa-fe-entre-los-50-mejores-equipos-del-mundo-en-2026-repase-el-listado-completo/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-27T18:23:08Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Santa Fe, el noveno mejor equipo de Sudamérica en 2026: ¿Cómo le fue a los otros colombianos?",
-                         "u":  "https://caracol.com.co/2026/12/27/santa-fe-el-noveno-mejor-equipo-de-sudamerica-en-2026-como-le-fue-a-los-otros-colombianos/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-27T17:20:55Z",
                          "z":  "co"
                      }
                  ]
