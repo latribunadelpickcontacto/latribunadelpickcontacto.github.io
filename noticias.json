@@ -1,10 +1,38 @@
 {
     "noticias":  [
                      {
-                         "t":  "Millonarios sigue sin confirmar a Rodrigo Contreras y desde Perú revelan que podrían arrebatárselo",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-sigue-sin-confirmar-a-rodrigo-contreras-y-desde-peru-revelan-que-podrian-arrebatarselo-3612169",
+                         "t":  "Independiente Santa Fe cierra el año por todo lo alto: se metió entre los mejores 50 equipos del mundo en el escalafón de la IFFHS",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-santa-fe-cierra-el-ano-por-todo-lo-alto-se-metio-entre-los-mejores-50-equipos-del-mundo-en-el-escalafon-de-la-iffhs-3612211",
                          "f":  "El Tiempo",
-                         "d":  "2026-12-28T00:47:23Z",
+                         "d":  "2026-12-28T12:45:57Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "El PSG agita el mercado",
+                         "u":  "https://as.com/futbol/internacional/el-psg-agita-el-mercado-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T12:33:31Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "El Real Madrid quiere a Gonzalo Petit para reforzar al Castilla",
+                         "u":  "https://as.com/futbol/el-real-madrid-quiere-a-gonzalo-petit-para-reforzar-al-castilla-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T12:02:39Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Susto en el AVE Madrid-Barcelona: dos jabalíes chocan y los 461 pasajeros, evacuados de madrugada",
+                         "u":  "https://www.marca.com/tiramillas/sucesos/2026/12/28/dos-jabalies-chocan-ave-madrid-barcelona-altura-subirats-provoca-461-pasajeros-hayan-sido-evacuados-madrugada.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-28T11:00:40Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Johan Rojas acerca su llegada a Atlético Nacional: el volante confirmó contactos con Monterrey",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/johan-rojas-acerca-su-llegada-a-atletico-nacional-el-volante-confirmo-contactos-con-monterrey-3612179",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-28T02:51:52Z",
                          "z":  "co"
                      },
                      {
@@ -22,45 +50,17 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Santa Fe no da por perdido a Nahuel Bustos: una deuda por Kevin Mantilla destrabaría su regreso",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-no-da-por-perdido-a-nahuel-bustos-una-deuda-por-kevin-mantilla-destrabaria-su-regreso-3612157",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-27T23:42:14Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Arsenal no pasa del empate ante el Crystal Palace y cede puntos en la primera posición con el City",
-                         "u":  "https://caracol.com.co/2026/12/27/arsenal-no-pasa-del-empate-ante-el-crystal-palace-y-cede-puntos-en-la-primera-posicion-con-el-city/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-27T23:30:29Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Tabla de posiciones de la Premier League: Manchester United ganó y Arsenal empató con el colero",
-                         "u":  "https://caracol.com.co/2026/12/27/tabla-de-posiciones-de-la-premier-league-asi-quedo-con-el-triunfo-del-chelsea-sobre-coventry-city/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-27T23:05:46Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Donnarumma recibiría castigo por recientes goles en Manchester City",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/donnarumma-recibiria-castigo-por-recientes-goles-en-manchester-city-488234",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-27T23:05:16Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Independiente Santa Fe, entre los 50 mejores equipos del mundo en 2026: repase el listado completo",
-                         "u":  "https://caracol.com.co/2026/12/27/independiente-santa-fe-entre-los-50-mejores-equipos-del-mundo-en-2026-repase-el-listado-completo/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-27T18:23:08Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Santa Fe, el noveno mejor equipo de Sudamérica en 2026: ¿Cómo le fue a los otros colombianos?",
                          "u":  "https://caracol.com.co/2026/12/27/santa-fe-el-noveno-mejor-equipo-de-sudamerica-en-2026-como-le-fue-a-los-otros-colombianos/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-27T17:20:55Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "¿Otro regreso al FPC? Deportivo Cali estaría interesado en Santos Borré",
+                         "u":  "https://colombia.as.com/futbol/otro-regreso-al-fpc-deportivo-cali-estaria-interesado-en-santos-borre-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-27T16:57:56Z",
                          "z":  "co"
                      }
                  ]
