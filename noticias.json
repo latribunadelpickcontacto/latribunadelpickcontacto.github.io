@@ -1,17 +1,38 @@
 {
     "noticias":  [
                      {
-                         "t":  "Marlos Moreno suena en Argentina y Johan Rojas se acerca a Atlético Nacional",
-                         "u":  "https://colombia.as.com/futbol/marlos-moreno-suena-en-argentina-y-johan-rojas-se-acerca-a-atletico-nacional-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-28T16:11:53Z",
+                         "t":  "Figura de Atlético Nacional podría irse gratis del club y emprender rumbo al fútbol argentino",
+                         "u":  "https://caracol.com.co/2026/12/28/figura-de-atletico-nacional-podria-irse-gratis-del-club-y-emprender-rumbo-al-futbol-argentino/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-28T17:08:30Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Fuad Char habló sobre los fichajes que tendría Junior de Barranquilla",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/fuad-char-hablo-sobre-los-fichajes-que-tendria-junior-de-barranquilla-488297",
+                         "t":  "Millonarios vuelve a mirar hacia Chile para encontrar otro refuerzo de lujo: Matías Palavecino estaría en la órbita del embajador",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-vuelve-a-mirar-hacia-chile-para-encontrar-otro-refuerzo-de-lujo-matias-palavecino-estaria-en-la-orbita-del-embajador-3612294",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-28T16:46:48Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Millonarios tendría en la mira a mediocampista argentino",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/millonarios-tendria-en-la-mira-a-mediocampista-argentino-488306",
                          "f":  "Win Sports",
-                         "d":  "2026-12-28T16:03:21Z",
+                         "d":  "2026-12-28T16:45:39Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Michael Barrios estaría cerca de concretar su futuro con Once Caldas",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/michael-barrios-estaria-cerca-de-concretar-su-futuro-con-once-caldas-488301",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-28T16:22:57Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Marlos Moreno suena en Argentina y Johan Rojas se acerca a Atlético Nacional",
+                         "u":  "https://colombia.as.com/futbol/marlos-moreno-suena-en-argentina-y-johan-rojas-se-acerca-a-atletico-nacional-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T16:21:43Z",
                          "z":  "co"
                      },
                      {
@@ -20,13 +41,6 @@
                          "f":  "Marca",
                          "d":  "2026-12-28T15:56:20Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Pedro Gallese estaría cerca de definir su futuro con Deportivo Cali",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/pedro-gallese-estaria-cerca-de-definir-su-futuro-con-deportivo-cali-488286",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-28T15:14:41Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "\"Balde se va a quedar en el Barça\"",
@@ -43,25 +57,11 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "James Rodríguez, elegido mejor jugador de la Liga BetPlay 2026 por los usuarios de plataforma especializada en fútbol",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/james-rodriguez-elegido-mejor-jugador-de-la-liga-betplay-2026-por-los-usuarios-de-plataforma-especializada-en-futbol-3612227",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-28T13:32:26Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "El PSG agita el mercado",
-                         "u":  "https://as.com/futbol/internacional/el-psg-agita-el-mercado-f202612-n/",
+                         "t":  "El Real Madrid quiere a Gonzalo Petit para reforzar al Castilla",
+                         "u":  "https://as.com/futbol/el-real-madrid-quiere-a-gonzalo-petit-para-reforzar-al-castilla-f202612-n/",
                          "f":  "AS",
-                         "d":  "2026-12-28T12:33:31Z",
+                         "d":  "2026-12-28T12:02:39Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Independiente Santa Fe, entre los 50 mejores equipos del mundo en 2026: repase el listado completo",
-                         "u":  "https://caracol.com.co/2026/12/27/independiente-santa-fe-entre-los-50-mejores-equipos-del-mundo-en-2026-repase-el-listado-completo/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-27T18:23:08Z",
-                         "z":  "co"
                      }
                  ]
 }
