@@ -1,17 +1,24 @@
 {
     "noticias":  [
                      {
-                         "t":  "Estos serían los abonos que suma Santa Fe para 2027",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/estos-serian-los-abonos-que-suma-santa-fe-para-2027-488349",
+                         "t":  "Esta sería la última novedad de Rodrigo Contreras con Millonarios",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/esta-seria-la-ultima-novedad-de-rodrigo-contreras-con-millonarios-488370",
                          "f":  "Win Sports",
-                         "d":  "2026-12-28T18:26:28Z",
+                         "d":  "2026-12-28T19:30:07Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Millonarios tendría en suspenso el futuro con Sebastián Valencia",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/millonarios-tendria-en-suspenso-el-futuro-con-sebastian-valencia-488337",
+                         "t":  "Deportivo Cali firmaría a delantero juvenil desde el exterior",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/deportivo-cali-firmaria-a-delantero-juvenil-desde-el-exterior-488364",
                          "f":  "Win Sports",
-                         "d":  "2026-12-28T18:02:39Z",
+                         "d":  "2026-12-28T19:13:11Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "¿Cuántos abonos ha vendido Santa Fe para 2027? Especial pedido de Eduardo Méndez a los hinchas",
+                         "u":  "https://caracol.com.co/2026/12/28/cuantos-abonos-ha-vendido-santa-fe-para-2027-especial-pedido-de-eduardo-mendez-a-los-hinchas/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-28T18:24:54Z",
                          "z":  "co"
                      },
                      {
@@ -22,13 +29,6 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Figura de Atlético Nacional podría irse gratis del club y emprender rumbo al fútbol argentino",
-                         "u":  "https://caracol.com.co/2026/12/28/figura-de-atletico-nacional-podria-irse-gratis-del-club-y-emprender-rumbo-al-futbol-argentino/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-28T17:08:30Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Millonarios vuelve a mirar hacia Chile para encontrar otro refuerzo de lujo: Matías Palavecino estaría en la órbita del embajador",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-vuelve-a-mirar-hacia-chile-para-encontrar-otro-refuerzo-de-lujo-matias-palavecino-estaria-en-la-orbita-del-embajador-3612294",
                          "f":  "El Tiempo",
@@ -36,10 +36,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Marlos Moreno suena en Argentina y Johan Rojas se acerca a Atlético Nacional",
-                         "u":  "https://colombia.as.com/futbol/marlos-moreno-suena-en-argentina-y-johan-rojas-se-acerca-a-atletico-nacional-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-28T16:21:43Z",
+                         "t":  "Independiente Santa Fe cierra el 2026 en el Top 50 mundial de la IFFHS y ratifica su reinado en Colombia",
+                         "u":  "https://www.marca.com/co/2026/12/28/independiente-santa-fe-cierra-2026-top-50-mundial-iffhs-ratifica-reinado-colombia.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-28T16:45:18Z",
                          "z":  "co"
                      },
                      {
@@ -50,17 +50,17 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "\"Balde se va a quedar en el Barça\"",
-                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/28/balde-quedar-barca.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-28T15:05:57Z",
-                         "z":  "eu"
-                     },
-                     {
                          "t":  "El Real Madrid quiere a Gonzalo Petit para reforzar al Castilla",
                          "u":  "https://as.com/futbol/el-real-madrid-quiere-a-gonzalo-petit-para-reforzar-al-castilla-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-28T12:02:39Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Gotze, para Marca: “Ferran lo hizo muy bien, marcó el gol que le dio el Mundial a España y se fue al PSG”",
+                         "u":  "https://www.marca.com/futbol/2026/12/28/gotze-marca-ferran-hizo-bien-marco-gol-le-dio-mundial-espana-psg-video.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-28T10:15:12Z",
                          "z":  "eu"
                      }
                  ]
