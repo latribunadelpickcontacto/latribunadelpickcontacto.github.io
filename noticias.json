@@ -1,10 +1,45 @@
 {
     "noticias":  [
                      {
-                         "t":  "Santa Fe confirmó decisión definitiva con Franco Fagúndez",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-confirmo-decision-definitiva-con-franco-fagundez-488390",
+                         "t":  "¿Medellín complicaría a América? Iría por uno de sus jugadores",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/medellin-complicaria-a-america-iria-por-uno-de-sus-jugadores-488388",
                          "f":  "Win Sports",
-                         "d":  "2026-12-28T20:33:42Z",
+                         "d":  "2026-12-28T21:33:59Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Sigue la desbandada en el Deportivo Cali Femenino: otra de las referentes alista maletas rumbo a México",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/sigue-la-desbandada-en-el-deportivo-cali-femenino-otra-de-las-referentes-alista-maletas-rumbo-a-mexico-3612381",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-28T21:33:00Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "La Corte Suprema lo confirma: Miss Universe Colombia gana la batalla contra el Concurso Nacional de Belleza",
+                         "u":  "https://colombia.as.com/actualidad/la-corte-suprema-lo-confirma-miss-universe-colombia-gana-la-batalla-contra-el-concurso-nacional-de-belleza-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T21:22:45Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Santa Fe anuncia la compra de Franco Fagúndez",
+                         "u":  "https://colombia.as.com/futbol/santa-fe-anuncia-la-compra-de-franco-fagundez-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T21:22:31Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Santa Fe descartó a jugador de Selección Colombia, pero confirmó una incorporación desde Europa",
+                         "u":  "https://caracol.com.co/2026/12/28/santa-fe-descarto-a-jugador-de-seleccion-colombia-pero-confirmo-una-incorporacion-desde-europa/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-28T21:09:55Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Jersson González vuelve a Santa Fe tras cortar su préstamo en Rusia; Repetto decidirá su futuro",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jersson-gonzalez-vuelve-a-santa-fe-tras-cortar-su-prestamo-en-rusia-repetto-decidira-su-futuro-3612367",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-28T21:07:56Z",
                          "z":  "co"
                      },
                      {
@@ -20,41 +55,6 @@
                          "f":  "Win Sports",
                          "d":  "2026-12-28T19:58:17Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Campeón en Once Caldas, en radar de Nacional y clubes del exterior",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/campeon-en-once-caldas-en-radar-de-nacional-y-clubes-del-exterior-451579",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-28T19:39:10Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "James Rodríguez, elegido mejor jugador de la Liga BetPlay 2026 por los usuarios de plataforma especializada en fútbol",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/james-rodriguez-elegido-mejor-jugador-de-la-liga-betplay-2026-por-los-usuarios-de-plataforma-especializada-en-futbol-3612227",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-28T19:26:22Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "¿Cuántos abonos ha vendido Santa Fe para 2027? Especial pedido de Eduardo Méndez a los hinchas",
-                         "u":  "https://caracol.com.co/2026/12/28/cuantos-abonos-ha-vendido-santa-fe-para-2027-especial-pedido-de-eduardo-mendez-a-los-hinchas/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-28T18:24:54Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Nacional y Millonarios, protagonistas en las tribunas: más de un millón de espectadores en 2026",
-                         "u":  "https://caracol.com.co/2026/12/28/nacional-y-millonarios-protagonistas-en-las-tribunas-mas-de-un-millon-de-espectadores-en-2026/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-28T17:26:37Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Millonarios vuelve a mirar hacia Chile para encontrar otro refuerzo de lujo: Matías Palavecino estaría en la órbita del embajador",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-vuelve-a-mirar-hacia-chile-para-encontrar-otro-refuerzo-de-lujo-matias-palavecino-estaria-en-la-orbita-del-embajador-3612294",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-28T16:46:48Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "El Real Madrid quiere a Gonzalo Petit para reforzar al Castilla",
