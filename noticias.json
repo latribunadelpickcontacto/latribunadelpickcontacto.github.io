@@ -1,6 +1,20 @@
 {
     "noticias":  [
                      {
+                         "t":  "¡Golazos! Mira los mejores goles de Franco Fagúndez con Santa Fe",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/golazos-mira-los-mejores-goles-de-franco-fagundez-con-santa-fe-451520",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-29T00:54:07Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Mariana Zamorano se va de Santa Fe: baja sensible para las leonas en el 2027",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/mariana-zamorano-se-va-de-santa-fe-baja-sensible-para-las-leonas-en-el-3612396",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-29T00:49:18Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "¿Rafael Carrascal saldría de América de Cali en el mercado 2027?",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/rafael-carrascal-saldria-de-america-de-cali-en-el-mercado-2027-488433",
                          "f":  "Win Sports",
@@ -15,13 +29,6 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Santiago Arias continuaría su carrera en la ciudad de Medellín",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santiago-arias-continuaria-su-carrera-en-la-ciudad-de-medellin-488410",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-28T23:14:23Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Sigue la desbandada en el Deportivo Cali Femenino: otra de las referentes alista maletas rumbo a México",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/sigue-la-desbandada-en-el-deportivo-cali-femenino-otra-de-las-referentes-alista-maletas-rumbo-a-mexico-3612381",
                          "f":  "El Tiempo",
@@ -33,13 +40,6 @@
                          "u":  "https://colombia.as.com/actualidad/la-corte-suprema-lo-confirma-miss-universe-colombia-gana-la-batalla-contra-el-concurso-nacional-de-belleza-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-28T21:22:45Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Santa Fe descartó a jugador de Selección Colombia, pero confirmó una incorporación desde Europa",
-                         "u":  "https://caracol.com.co/2026/12/28/santa-fe-descarto-a-jugador-de-seleccion-colombia-pero-confirmo-una-incorporacion-desde-europa/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-28T21:09:55Z",
                          "z":  "co"
                      },
                      {
