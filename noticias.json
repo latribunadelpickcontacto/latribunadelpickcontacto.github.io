@@ -1,10 +1,17 @@
 {
     "noticias":  [
                      {
-                         "t":  "Matías de los Santos estaría cerca de un sorprendente regreso a la Liga BetPlay",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/matias-de-los-santos-estaria-cerca-de-un-sorprendente-regreso-a-la-liga-betplay-488450",
+                         "t":  "América de Cali revela fechas para su regreso a la Libertadores en 2027",
+                         "u":  "https://www.winsports.co/futbol-internacional/noticias/america-de-cali-revela-fechas-para-su-regreso-a-la-libertadores-en-2027-488459",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T13:30:48Z",
+                         "d":  "2026-12-29T14:32:15Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Kevin Londoño fue presentado en su nuevo club tras salir de Bucaramanga",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/kevin-londono-fue-presentado-en-su-nuevo-club-tras-salir-de-bucaramanga-488455",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-29T14:02:46Z",
                          "z":  "co"
                      },
                      {
@@ -43,13 +50,6 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "¡Golazos! Mira los mejores goles de Franco Fagúndez con Santa Fe",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/golazos-mira-los-mejores-goles-de-franco-fagundez-con-santa-fe-451520",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-29T00:54:07Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Santiago Arias, en conflicto con Independiente: ¿Se acerca al FPC?",
                          "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/santiago-arias-en-conflicto-con-independiente-se-acerca-al-fpc-f202612-n/",
                          "f":  "AS",
@@ -57,10 +57,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "¡Inesperado! ExBayern Munich y PSG podría llegar a Sudamérica",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/inesperado-exbayern-munich-y-psg-podria-llegar-a-sudamerica-488383",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-28T19:58:17Z",
+                         "t":  "“La presión del Milan por Endrick es muy fuerte”",
+                         "u":  "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T20:20:16Z",
                          "z":  "eu"
                      }
                  ]
