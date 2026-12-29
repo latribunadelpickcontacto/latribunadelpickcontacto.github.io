@@ -1,17 +1,24 @@
 {
     "noticias":  [
                      {
+                         "t":  "¿Rafael Carrascal saldría de América de Cali en el mercado 2027?",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/rafael-carrascal-saldria-de-america-de-cali-en-el-mercado-2027-488433",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-29T00:19:33Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Santiago Arias, en conflicto con Independiente: ¿Se acerca al FPC?",
+                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/santiago-arias-en-conflicto-con-independiente-se-acerca-al-fpc-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-28T23:29:29Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Santiago Arias continuaría su carrera en la ciudad de Medellín",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/santiago-arias-continuaria-su-carrera-en-la-ciudad-de-medellin-488410",
                          "f":  "Win Sports",
                          "d":  "2026-12-28T23:14:23Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Santa Fe tendría un refuerzo para Copa Libertadores desde Europa",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-tendria-un-refuerzo-para-copa-libertadores-desde-europa-488402",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-28T22:13:39Z",
                          "z":  "co"
                      },
                      {
@@ -29,17 +36,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Santa Fe anuncia la compra de Franco Fagúndez",
-                         "u":  "https://colombia.as.com/futbol/santa-fe-anuncia-la-compra-de-franco-fagundez-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-28T21:22:31Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Jersson González vuelve a Santa Fe tras cortar su préstamo en Rusia; Repetto decidirá su futuro",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jersson-gonzalez-vuelve-a-santa-fe-tras-cortar-su-prestamo-en-rusia-repetto-decidira-su-futuro-3612367",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-28T21:07:56Z",
+                         "t":  "Santa Fe descartó a jugador de Selección Colombia, pero confirmó una incorporación desde Europa",
+                         "u":  "https://caracol.com.co/2026/12/28/santa-fe-descarto-a-jugador-de-seleccion-colombia-pero-confirmo-una-incorporacion-desde-europa/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-28T21:09:55Z",
                          "z":  "co"
                      },
                      {
