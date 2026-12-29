@@ -1,10 +1,24 @@
 {
     "noticias":  [
                      {
-                         "t":  "David González no sería más entrenador del América de Cali",
-                         "u":  "https://colombia.as.com/futbol/david-gonzalez-no-seria-mas-entrenador-del-america-de-cali-f202612-n/",
+                         "t":  "Atlético Nacional tendría en radar a figura de Medellín en 2026",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-tendria-en-radar-a-figura-de-medellin-en-2026-488587",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-29T22:41:31Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Medellín confirma a Matías de Los Santos",
+                         "u":  "https://colombia.as.com/futbol/medellin-confirma-a-matias-de-los-santos-f202612-n/",
                          "f":  "AS",
-                         "d":  "2026-12-29T21:32:41Z",
+                         "d":  "2026-12-29T22:40:20Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "David González no seguiría en América de Cali pese a tener asegurada su continuidad para la Copa Libertadores 2027",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-no-seguiria-en-america-de-cali-pese-a-tener-asegurada-su-continuidad-para-la-copa-libertadores-3612605",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-29T21:51:43Z",
                          "z":  "co"
                      },
                      {
@@ -19,13 +33,6 @@
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/matias-de-los-santos-firmo-por-historico-club-de-la-liga-betplay-488563",
                          "f":  "Win Sports",
                          "d":  "2026-12-29T20:57:14Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Jaguares firmó a técnico desde el exterior y a campeón del FPC",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/jaguares-firmo-a-tecnico-desde-el-exterior-y-a-campeon-del-fpc-451485",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-29T20:28:45Z",
                          "z":  "co"
                      },
                      {
@@ -48,13 +55,6 @@
                          "f":  "AS",
                          "d":  "2026-12-29T17:05:25Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Santa Fe descarta el fichaje de Santiago Arias: directivo niega el interés",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-descarta-el-fichaje-de-santiago-arias-directivo-niega-el-interes-3612526",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T16:45:22Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "El Barça vuelve a los entrenamientos con un bonito gesto",
