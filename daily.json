@@ -1,17 +1,17 @@
 {
-    "fecha":  "28/12",
+    "fecha":  "29/12",
     "picks":  [
                   {
-                      "fecha":  "28/12",
-                      "hora":  "1:45 pm",
+                      "fecha":  "29/12",
+                      "hora":  "2:45 pm",
                       "deporte":  "Fútbol",
-                      "liga":  "Liga Portugal Betclic",
-                      "partido":  "Gil Vicente – FC Arouca",
-                      "pick":  "Goles 1.er tiempo: Menos de 1,5 goles",
+                      "liga":  "Championship",
+                      "partido":  "Swansea City – Queens Park Rangers",
+                      "pick":  "Córners: Más de 8,5 en el partido",
                       "cuota":  "1.40",
                       "stake":  "1",
-                      "prob":  "67",
-                      "estado":  "perdido",
+                      "prob":  "66",
+                      "estado":  "abierto",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
