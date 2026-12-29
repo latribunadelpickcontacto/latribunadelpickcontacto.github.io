@@ -1,17 +1,17 @@
 {
     "noticias":  [
                      {
-                         "t":  "Fabián Sambueza sería esperado por su nuevo club de la Liga BetPlay",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/fabian-sambueza-seria-esperado-por-su-nuevo-club-de-la-liga-betplay-488464",
+                         "t":  "Deportivo Cali tendría todo listo para renovar su ataque en 2027",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/deportivo-cali-tendria-todo-listo-para-renovar-su-ataque-en-2027-488481",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T15:00:37Z",
+                         "d":  "2026-12-29T16:31:04Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "América de Cali revela fechas para su regreso a la Libertadores en 2027",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/america-de-cali-revela-fechas-para-su-regreso-a-la-libertadores-en-2027-488459",
+                         "t":  "Santa Fe presenta dos bajas inesperadas para 2027",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-presenta-dos-bajas-inesperadas-para-2027-488477",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T14:32:15Z",
+                         "d":  "2026-12-29T16:01:41Z",
                          "z":  "co"
                      },
                      {
@@ -29,13 +29,6 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Atlético Nacional tendría listo un acuerdo con Hervin Goyes, lateral de 20 años que viene de destacarse con Deportivo Pasto",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-tendria-listo-un-acuerdo-con-hervin-goyes-lateral-de-20-anos-que-viene-de-destacarse-con-deportivo-pasto-3612451",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T12:51:14Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "El Barça vuelve a los entrenamientos con un bonito gesto",
                          "u":  "https://www.marca.com/futbol/barcelona/2026/12/29/barca-vuelve-entrenamientos-bonito-gest-video.html",
                          "f":  "Marca",
@@ -48,6 +41,13 @@
                          "f":  "Marca",
                          "d":  "2026-12-29T12:22:30Z",
                          "z":  "eu"
+                     },
+                     {
+                         "t":  "Independiente Santa Fe anuncia la apertura de abonos para Lateral Sur tras cumplir la sanción que pesaba sobre la tribuna",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-santa-fe-anuncia-la-apertura-de-abonos-para-lateral-sur-tras-cumplir-la-sancion-que-pesaba-sobre-la-tribuna-3612445",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-29T12:20:36Z",
+                         "z":  "co"
                      },
                      {
                          "t":  "Santiago Arias, en conflicto con Independiente: ¿Se acerca al FPC?",
