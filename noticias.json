@@ -1,24 +1,31 @@
 {
     "noticias":  [
                      {
+                         "t":  "David González no sería más entrenador del América de Cali",
+                         "u":  "https://colombia.as.com/futbol/david-gonzalez-no-seria-mas-entrenador-del-america-de-cali-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-29T21:32:41Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Daniel Ossa renunció a la presidencia de Independiente Medellín: el club busca un nuevo dirigente",
+                         "u":  "https://caracol.com.co/2026/12/29/daniel-ossa-renuncio-a-la-presidencia-de-independiente-medellin-el-club-busca-un-nuevo-dirigente/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-29T21:08:55Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Matías de los Santos firmó por histórico club de la Liga BetPlay",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/matias-de-los-santos-firmo-por-historico-club-de-la-liga-betplay-488563",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-29T20:57:14Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Jaguares firmó a técnico desde el exterior y a campeón del FPC",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/jaguares-firmo-a-tecnico-desde-el-exterior-y-a-campeon-del-fpc-451485",
                          "f":  "Win Sports",
                          "d":  "2026-12-29T20:28:45Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Junior tendría oferta de multicampeón de Libertadores por Silveira",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/junior-tendria-oferta-de-multicampeon-de-libertadores-por-silveira-488542",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-29T19:53:48Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Independiente Medellín se quedó sin presidente: Daniel Ossa presentó su carta de renuncia",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-se-quedo-sin-presidente-daniel-ossa-presento-su-carta-de-renuncia-3612580",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T19:52:03Z",
                          "z":  "co"
                      },
                      {
@@ -43,10 +50,10 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Independiente Santa Fe, entre los equipos sudamericanos que más partidos disputaron en 2026",
-                         "u":  "https://caracol.com.co/2026/12/29/independiente-santa-fe-entre-los-equipos-sudamericanos-que-mas-partidos-disputaron-en-2026/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-29T12:51:34Z",
+                         "t":  "Santa Fe descarta el fichaje de Santiago Arias: directivo niega el interés",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-descarta-el-fichaje-de-santiago-arias-directivo-niega-el-interes-3612526",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-29T16:45:22Z",
                          "z":  "co"
                      },
                      {
@@ -55,13 +62,6 @@
                          "f":  "Marca",
                          "d":  "2026-12-29T12:36:02Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Santiago Arias, en conflicto con Independiente: ¿Se acerca al FPC?",
-                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/santiago-arias-en-conflicto-con-independiente-se-acerca-al-fpc-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-28T23:29:29Z",
-                         "z":  "co"
                      }
                  ]
 }
