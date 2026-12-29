@@ -1,18 +1,25 @@
 {
     "noticias":  [
                      {
-                         "t":  "Internacional de Bogotá anunció el fichaje de canterano de Santa Fe",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/internacional-de-bogota-anuncio-el-fichaje-de-canterano-de-santa-fe-451516",
+                         "t":  "Independiente Medellín anunció la renuncia de su presidente",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/independiente-medellin-anuncio-la-renuncia-de-su-presidente-488522",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T17:55:56Z",
+                         "d":  "2026-12-29T18:47:35Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Campeón con Bucaramanga fue presentado por club del exterior",
-                         "u":  "https://www.winsports.co/futbol-internacional/noticias/campeon-con-bucaramanga-fue-presentado-por-club-del-exterior-451571",
+                         "t":  "Independiente Santa Fe abre la venta de nuevos abonos",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/independiente-santa-fe-abre-la-venta-de-nuevos-abonos-488514",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T17:30:28Z",
+                         "d":  "2026-12-29T18:28:35Z",
                          "z":  "co"
+                     },
+                     {
+                         "t":  "Real Madrid-Betis: la final de LaLiga FC Futures, en directo",
+                         "u":  "https://www.marca.com/futbol/2026/12/29/6b33f06cb93452d8405f4c6e.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-29T18:24:25Z",
+                         "z":  "eu"
                      },
                      {
                          "t":  "Santa Fe descarta el fichaje de Santiago Arias: directivo niega el interés",
@@ -40,13 +47,6 @@
                          "u":  "https://www.marca.com/futbol/barcelona/2026/12/29/barca-vuelve-entrenamientos-bonito-gest-video.html",
                          "f":  "Marca",
                          "d":  "2026-12-29T12:36:02Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Real Madrid-Betis, la final de LaLiga FC Futures: la décima o triplete",
-                         "u":  "https://www.marca.com/futbol/2026/12/29/real-madrid-betis-final-laliga-fc-futures-decima-triplete.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-29T12:22:30Z",
                          "z":  "eu"
                      },
                      {
