@@ -1,38 +1,31 @@
 {
     "noticias":  [
                      {
-                         "t":  "Independiente Medellín anunció la renuncia de su presidente",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/independiente-medellin-anuncio-la-renuncia-de-su-presidente-488522",
+                         "t":  "Junior tendría oferta de multicampeón de Libertadores por Silveira",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/junior-tendria-oferta-de-multicampeon-de-libertadores-por-silveira-488542",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T18:47:35Z",
+                         "d":  "2026-12-29T19:53:48Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Independiente Santa Fe abre la venta de nuevos abonos",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/independiente-santa-fe-abre-la-venta-de-nuevos-abonos-488514",
+                         "t":  "Millonarios avanzaría de gran manera por el fichaje de un lateral",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/millonarios-avanzaria-de-gran-manera-por-el-fichaje-de-un-lateral-488546",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T18:28:35Z",
+                         "d":  "2026-12-29T19:53:13Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Real Madrid-Betis: la final de LaLiga FC Futures, en directo",
-                         "u":  "https://www.marca.com/futbol/2026/12/29/6b33f06cb93452d8405f4c6e.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-29T18:24:25Z",
-                         "z":  "eu"
+                         "t":  "Danovis Banguero tendría nuevo equipo en Colombia: Atlético Bucaramanga ya conversa con el lateral que saldría libre de Millonarios",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/danovis-banguero-tendria-nuevo-equipo-en-colombia-atletico-bucaramanga-ya-conversa-con-el-lateral-que-saldria-libre-de-millonarios-3612571",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-29T19:38:46Z",
+                         "z":  "co"
                      },
                      {
                          "t":  "Santa Fe descarta el fichaje de Santiago Arias: directivo niega el interés",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-descarta-el-fichaje-de-santiago-arias-directivo-niega-el-interes-3612526",
                          "f":  "El Tiempo",
                          "d":  "2026-12-29T16:45:22Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Atlético Nacional prepara cambios para 2027: estos serían los jugadores que saldrían del equipo",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-prepara-cambios-para-2027-estos-serian-los-jugadores-que-saldrian-del-equipo-3612460",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T13:18:53Z",
                          "z":  "co"
                      },
                      {
@@ -61,6 +54,13 @@
                          "u":  "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-28T20:20:16Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Gotze, para Marca: “Ferran lo hizo muy bien, marcó el gol que le dio el Mundial a España y se fue al PSG”",
+                         "u":  "https://www.marca.com/futbol/2026/12/28/gotze-marca-ferran-hizo-bien-marco-gol-le-dio-mundial-espana-psg-video.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-28T10:15:12Z",
                          "z":  "eu"
                      }
                  ]
