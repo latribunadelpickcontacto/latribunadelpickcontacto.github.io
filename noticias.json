@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "Jaguares firmó a técnico desde el exterior y a campeón del FPC",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/jaguares-firmo-a-tecnico-desde-el-exterior-y-a-campeon-del-fpc-451485",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-29T20:28:45Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Junior tendría oferta de multicampeón de Libertadores por Silveira",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/junior-tendria-oferta-de-multicampeon-de-libertadores-por-silveira-488542",
                          "f":  "Win Sports",
@@ -8,10 +15,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Millonarios avanzaría de gran manera por el fichaje de un lateral",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/millonarios-avanzaria-de-gran-manera-por-el-fichaje-de-un-lateral-488546",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-29T19:53:13Z",
+                         "t":  "Independiente Medellín se quedó sin presidente: Daniel Ossa presentó su carta de renuncia",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-se-quedo-sin-presidente-daniel-ossa-presento-su-carta-de-renuncia-3612580",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-29T19:52:03Z",
                          "z":  "co"
                      },
                      {
@@ -22,11 +29,18 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Santa Fe descarta el fichaje de Santiago Arias: directivo niega el interés",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-descarta-el-fichaje-de-santiago-arias-directivo-niega-el-interes-3612526",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T16:45:22Z",
-                         "z":  "co"
+                         "t":  "Konaté: “Todavía me preguntan, ‘¿Por qué te fuiste del Liverpool?’\"",
+                         "u":  "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-29T17:47:08Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "El Real Madrid nunca ha consignado el Mundial a organizar la final",
+                         "u":  "https://as.com/futbol/mundial/el-real-madrid-nunca-ha-consignado-el-mundial-a-organizar-la-final-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-29T17:05:25Z",
+                         "z":  "eu"
                      },
                      {
                          "t":  "Independiente Santa Fe, entre los equipos sudamericanos que más partidos disputaron en 2026",
@@ -48,20 +62,6 @@
                          "f":  "AS",
                          "d":  "2026-12-28T23:29:29Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "“La presión del Milan por Endrick es muy fuerte”",
-                         "u":  "https://as.com/futbol/internacional/la-presion-del-milan-por-endrick-es-muy-fuerte-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-28T20:20:16Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Gotze, para Marca: “Ferran lo hizo muy bien, marcó el gol que le dio el Mundial a España y se fue al PSG”",
-                         "u":  "https://www.marca.com/futbol/2026/12/28/gotze-marca-ferran-hizo-bien-marco-gol-le-dio-mundial-espana-psg-video.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-28T10:15:12Z",
-                         "z":  "eu"
                      }
                  ]
 }
