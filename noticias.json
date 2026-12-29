@@ -1,17 +1,24 @@
 {
     "noticias":  [
                      {
-                         "t":  "Deportivo Cali tendría todo listo para renovar su ataque en 2027",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/deportivo-cali-tendria-todo-listo-para-renovar-su-ataque-en-2027-488481",
+                         "t":  "Internacional de Bogotá anunció el fichaje de canterano de Santa Fe",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/internacional-de-bogota-anuncio-el-fichaje-de-canterano-de-santa-fe-451516",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T16:31:04Z",
+                         "d":  "2026-12-29T17:55:56Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Santa Fe presenta dos bajas inesperadas para 2027",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-presenta-dos-bajas-inesperadas-para-2027-488477",
+                         "t":  "Campeón con Bucaramanga fue presentado por club del exterior",
+                         "u":  "https://www.winsports.co/futbol-internacional/noticias/campeon-con-bucaramanga-fue-presentado-por-club-del-exterior-451571",
                          "f":  "Win Sports",
-                         "d":  "2026-12-29T16:01:41Z",
+                         "d":  "2026-12-29T17:30:28Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Santa Fe descarta el fichaje de Santiago Arias: directivo niega el interés",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-descarta-el-fichaje-de-santiago-arias-directivo-niega-el-interes-3612526",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-29T16:45:22Z",
                          "z":  "co"
                      },
                      {
@@ -41,13 +48,6 @@
                          "f":  "Marca",
                          "d":  "2026-12-29T12:22:30Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Independiente Santa Fe anuncia la apertura de abonos para Lateral Sur tras cumplir la sanción que pesaba sobre la tribuna",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-santa-fe-anuncia-la-apertura-de-abonos-para-lateral-sur-tras-cumplir-la-sancion-que-pesaba-sobre-la-tribuna-3612445",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T12:20:36Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "Santiago Arias, en conflicto con Independiente: ¿Se acerca al FPC?",
