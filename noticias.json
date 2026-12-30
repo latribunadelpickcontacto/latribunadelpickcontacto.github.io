@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "¿Se va de Millonarios? Cuadrado tendría novedades en el mercado",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/se-va-de-millonarios-cuadrado-tendria-novedades-en-el-mercado-488675",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T15:42:43Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Tatay Torres se suma a Junior",
                          "u":  "https://colombia.as.com/futbol/tatay-torres-se-suma-a-junior-f202612-n/",
                          "f":  "AS",
@@ -15,10 +22,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Independiente Santa Fe anunció su nuevo fichaje para la Liga BetPlay",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/independiente-santa-fe-anuncio-su-nuevo-fichaje-para-la-liga-betplay-488665",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T14:24:44Z",
+                         "t":  "Independiente Santa Fe sumó otro uruguayo al confirmar fichaje de Rodrigo Saravia para 2027",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-santa-fe-sumo-otro-uruguayo-al-confirmar-fichaje-de-rodrigo-saravia-para-3612726",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-30T14:21:17Z",
                          "z":  "co"
                      },
                      {
@@ -29,10 +36,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "David González se va del América de Cali pese a tener asegurada su continuidad para la Copa Libertadores 2027",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-no-seguiria-en-america-de-cali-pese-a-tener-asegurada-su-continuidad-para-la-copa-libertadores-3612605",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-30T11:02:45Z",
+                         "t":  "Santa Fe anunció un nuevo fichaje desde el exterior: ¿Quién es y cuál ha sido su trayectoria?",
+                         "u":  "https://caracol.com.co/2026/12/30/santa-fe-anuncio-un-nuevo-fichaje-desde-el-exterior-quien-es-y-cual-ha-sido-su-trayectoria/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-30T13:19:06Z",
                          "z":  "co"
                      },
                      {
@@ -55,13 +62,6 @@
                          "f":  "Marca",
                          "d":  "2026-12-30T08:56:40Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Atlético Nacional anunció acuerdo con sus dos primeros fichajes para 2027",
-                         "u":  "https://caracol.com.co/2026/12/30/atletico-nacional-anuncio-acuerdo-con-sus-dos-primeros-fichajes-para-2027/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-30T02:31:54Z",
-                         "z":  "co"
                      }
                  ]
 }
