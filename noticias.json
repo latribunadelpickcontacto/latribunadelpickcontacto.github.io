@@ -1,6 +1,20 @@
 {
     "noticias":  [
                      {
+                         "t":  "¿Quién es Matías Palavecino, el volante que suena para Millonarios?",
+                         "u":  "https://colombia.as.com/futbol/quien-es-matias-palavecino-el-volante-que-suena-para-millonarios-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T21:36:54Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Millonarios, cerca de firmar a mediocampista extranjero hasta 2028",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/millonarios-cerca-de-firmar-a-mediocampista-extranjero-hasta-2028-488772",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T21:21:14Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Yilmar Velásquez se despide de Independiente Santa Fe y llega como gran fichaje a la MLS",
                          "u":  "https://caracol.com.co/2026/12/30/yilmar-velasquez-se-despide-de-independiente-santa-fe-y-llega-como-gran-fichaje-a-la-mls/",
                          "f":  "Caracol Radio",
@@ -29,21 +43,7 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Francisco Fydriszewski podría llegar a un nuevo club del FPC",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/francisco-fydriszewski-podria-llegar-a-un-nuevo-club-del-fpc-488736",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T19:25:38Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Caicedo marca el primero del Chelsea",
-                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/01-0106-20261230-40-8.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-30T18:45:00Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "El Villa se queda con diez y el Liverpool recorta",
+                         "t":  "¡El quinto del Liverpool! ¡Gol de Wirtz!",
                          "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/01-0106-20261230-7-14.html",
                          "f":  "Marca",
                          "d":  "2026-12-30T18:45:00Z",
@@ -57,11 +57,11 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Jorman Campuzano desmintió pelea interna en Atlético Nacional y se refirió a su futuro",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jorman-campuzano-desmintio-pelea-interna-en-atletico-nacional-y-se-refirio-a-su-futuro-3612798",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-30T17:33:01Z",
-                         "z":  "co"
+                         "t":  "Terror absoluto del PSG",
+                         "u":  "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T16:35:03Z",
+                         "z":  "eu"
                      }
                  ]
 }
