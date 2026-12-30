@@ -1,6 +1,20 @@
 {
     "noticias":  [
                      {
+                         "t":  "Tatay Torres se suma a Junior",
+                         "u":  "https://colombia.as.com/futbol/tatay-torres-se-suma-a-junior-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T15:22:39Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Nacional tendría importantes bajas para 2027",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-tendria-importantes-bajas-para-2027-488671",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T14:59:04Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Independiente Santa Fe anunció su nuevo fichaje para la Liga BetPlay",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/independiente-santa-fe-anuncio-su-nuevo-fichaje-para-la-liga-betplay-488665",
                          "f":  "Win Sports",
@@ -47,20 +61,6 @@
                          "u":  "https://caracol.com.co/2026/12/30/atletico-nacional-anuncio-acuerdo-con-sus-dos-primeros-fichajes-para-2027/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-30T02:31:54Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Atlético Nacional se empieza a mover: confirmó acuerdos con Wuilker Faríñez y Hervin Goyes para 2027",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-sacude-el-mercado-confirmo-acuerdos-con-wuilker-farinez-y-hervin-goyes-para-3612663",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-30T02:12:05Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Selección Colombia Femenina: un 2026 de gloria e ilusión mundial",
-                         "u":  "https://www.winsports.co/seleccion-colombia/noticias/seleccion-colombia-femenina-un-2026-de-gloria-e-ilusion-mundial-451638",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T00:48:25Z",
                          "z":  "co"
                      }
                  ]
