@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "Santa Fe anunció un nuevo fichaje desde el exterior: ¿Quién es y cuál ha sido su trayectoria?",
+                         "u":  "https://caracol.com.co/2026/12/30/santa-fe-anuncio-un-nuevo-fichaje-desde-el-exterior-quien-es-y-cual-ha-sido-su-trayectoria/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-30T13:19:06Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "David González se va del América de Cali pese a tener asegurada su continuidad para la Copa Libertadores 2027",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-no-seguiria-en-america-de-cali-pese-a-tener-asegurada-su-continuidad-para-la-copa-libertadores-3612605",
                          "f":  "El Tiempo",
@@ -8,10 +15,17 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "El Barça presume de un estadio de vanguardia",
+                         "t":  "El Barça saca pecho",
                          "u":  "https://www.marca.com/futbol/barcelona/2026/12/30/barca-presume-estadio-vanguardia.html",
                          "f":  "Marca",
                          "d":  "2026-12-30T10:35:27Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "El Arsenal puede ser el verdugo",
+                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/match-ball-arbeloa.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-30T08:56:40Z",
                          "z":  "eu"
                      },
                      {
@@ -47,20 +61,6 @@
                          "u":  "https://caracol.com.co/2026/12/29/asi-quedo-la-tabla-de-posiciones-de-la-premier-league-tras-empate-del-manchester-city/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-29T23:49:43Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Rodrigo Saravia estaría cerca de convertirse en nuevo refuerzo de Independiente Santa Fe para 2027",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/rodrigo-saravia-estaria-cerca-de-convertirse-en-nuevo-refuerzo-de-independiente-santa-fe-para-3612627",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T23:10:46Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Konaté: “Todavía me preguntan, ‘¿Por qué te fuiste del Liverpool?’\"",
-                         "u":  "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-29T17:47:08Z",
                          "z":  "eu"
                      }
                  ]
