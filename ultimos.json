@@ -1,6 +1,14 @@
 {
     "picks":  [
                   {
+                      "fecha":  "30/12",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Newcastle United – Nottingham Forest",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.55",
+                      "estado":  "perdido"
+                  },
+                  {
                       "fecha":  "29/12",
                       "liga":  "Premier League",
                       "partido":  "Everton – Manchester City",
@@ -27,17 +35,17 @@
                   {
                       "fecha":  "29/12",
                       "liga":  "Championship",
-                      "partido":  "Watford – Wolverhampton",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.70",
-                      "estado":  "perdido"
+                      "partido":  "Swansea City – Queens Park Rangers",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.40",
+                      "estado":  "ganado"
                   },
                   {
                       "fecha":  "29/12",
                       "liga":  "Championship",
-                      "partido":  "Swansea City – Queens Park Rangers",
+                      "partido":  "Millwall – Portsmouth",
                       "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.40",
+                      "cuota":  "1.31",
                       "estado":  "ganado"
                   },
                   {
@@ -51,10 +59,10 @@
                   {
                       "fecha":  "29/12",
                       "liga":  "Championship",
-                      "partido":  "Millwall – Portsmouth",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.31",
-                      "estado":  "ganado"
+                      "partido":  "Watford – Wolverhampton",
+                      "pick":  "Goles: Más de 2,5 en el partido",
+                      "cuota":  "1.70",
+                      "estado":  "perdido"
                   },
                   {
                       "fecha":  "29/12",
@@ -151,14 +159,6 @@
                       "pick":  "Goles: Más de 1,5 en el partido",
                       "cuota":  "1.35",
                       "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "27/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Manchester United – Nottingham Forest",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.60",
-                      "estado":  "perdido"
                   }
               ]
 }
