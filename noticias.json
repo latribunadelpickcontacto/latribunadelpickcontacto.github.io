@@ -1,53 +1,46 @@
 {
     "noticias":  [
                      {
-                         "t":  "¿Se va de Millonarios? Cuadrado tendría novedades en el mercado",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/se-va-de-millonarios-cuadrado-tendria-novedades-en-el-mercado-488675",
+                         "t":  "Arturo Reyes estaría muy cerca de regresar a los banquillos del FPC",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/arturo-reyes-estaria-muy-cerca-de-regresar-a-los-banquillos-del-fpc-488686",
                          "f":  "Win Sports",
-                         "d":  "2026-12-30T15:42:43Z",
+                         "d":  "2026-12-30T16:32:00Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Tatay Torres se suma a Junior",
-                         "u":  "https://colombia.as.com/futbol/tatay-torres-se-suma-a-junior-f202612-n/",
+                         "t":  "Fecode confirma un paro nacional de maestros en Colombia: estas son las fechas",
+                         "u":  "https://colombia.as.com/actualidad/fecode-confirma-un-paro-nacional-de-maestros-en-colombia-estas-son-las-fechas-f202612-n/",
                          "f":  "AS",
-                         "d":  "2026-12-30T15:22:39Z",
+                         "d":  "2026-12-30T16:20:32Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Atlético Nacional tendría importantes bajas para 2027",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-tendria-importantes-bajas-para-2027-488671",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T14:59:04Z",
+                         "t":  "Otro uruguayo para el campeón: Rodrigo Saravia llega a Santa Fe",
+                         "u":  "https://colombia.as.com/futbol/otro-uruguayo-para-el-campeon-rodrigo-saravia-llega-a-santa-fe-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T16:20:28Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Independiente Santa Fe sumó otro uruguayo al confirmar fichaje de Rodrigo Saravia para 2027",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-santa-fe-sumo-otro-uruguayo-al-confirmar-fichaje-de-rodrigo-saravia-para-3612726",
+                         "t":  "Diego Corredor, director técnico de Llaneros, víctima de hurto a mano armada en Villavicencio",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/diego-corredor-director-tecnico-de-llaneros-victima-de-hurto-a-mano-armada-en-villavicencio-3612763",
                          "f":  "El Tiempo",
-                         "d":  "2026-12-30T14:21:17Z",
+                         "d":  "2026-12-30T16:16:11Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Atlético Nacional confirma primeras tres salidas para el 2027",
-                         "u":  "https://caracol.com.co/2026/12/30/atletico-nacional-confirma-primeras-tres-salidas-para-el-2027/",
+                         "t":  "Bayron Garcés regresó al FPC con un inesperado club",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/bayron-garces-regreso-al-fpc-con-un-inesperado-club-488680",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T16:03:43Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Rafael Carrascal sobre su futuro: “América es mi casa, todo para mí”",
+                         "u":  "https://caracol.com.co/2026/12/30/rafael-carrascal-sobre-su-futuro-america-es-mi-casa-todo-para-mi/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-30T14:13:45Z",
+                         "d":  "2026-12-30T15:52:06Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "Santa Fe anunció un nuevo fichaje desde el exterior: ¿Quién es y cuál ha sido su trayectoria?",
-                         "u":  "https://caracol.com.co/2026/12/30/santa-fe-anuncio-un-nuevo-fichaje-desde-el-exterior-quien-es-y-cual-ha-sido-su-trayectoria/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-30T13:19:06Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "El Barça saca pecho",
-                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/30/barca-presume-estadio-vanguardia.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-30T10:35:27Z",
-                         "z":  "eu"
                      },
                      {
                          "t":  "“Si el Liverpool decide no renovarme...”",
@@ -57,10 +50,17 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "El Arsenal puede ser el verdugo",
-                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/match-ball-arbeloa.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-30T08:56:40Z",
+                         "t":  "Así quedó la tabla de posiciones de la Premier League tras empate del Manchester City",
+                         "u":  "https://caracol.com.co/2026/12/29/asi-quedo-la-tabla-de-posiciones-de-la-premier-league-tras-empate-del-manchester-city/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-29T23:49:43Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Konaté: “Todavía me preguntan, ‘¿Por qué te fuiste del Liverpool?’\"",
+                         "u":  "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-29T17:47:08Z",
                          "z":  "eu"
                      }
                  ]
