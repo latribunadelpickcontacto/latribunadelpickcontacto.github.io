@@ -1,24 +1,38 @@
 {
     "noticias":  [
                      {
-                         "t":  "Así estaría la situación de Yeison Guzmán con América de Cali",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/asi-estaria-la-situacion-de-yeison-guzman-con-america-de-cali-488718",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T18:55:59Z",
+                         "t":  "Mercado de fichajes de la Liga Colombiana 2027: Santa Fe, Nacional y Junior mueven la bolsa",
+                         "u":  "https://caracol.com.co/2026/12/19/mercado-de-fichajes-liga-colombiana-2027-siga-en-vivo-altas-bajas-y-refuerzos-confirmados/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-30T20:02:28Z",
                          "z":  "co"
+                     },
+                     {
+                         "t":  "Once Caldas confirmó decisión de última hora con Michael Barrios",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/once-caldas-confirmo-decision-de-ultima-hora-con-michael-barrios-488751",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T19:58:53Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Francisco Fydriszewski podría llegar a un nuevo club del FPC",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/francisco-fydriszewski-podria-llegar-a-un-nuevo-club-del-fpc-488736",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T19:25:38Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Ipswich-Chelsea, en directo",
+                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/01-0106-20261230-40-8.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-30T18:45:00Z",
+                         "z":  "eu"
                      },
                      {
                          "t":  "Kevin Londoño puso punto final a su ciclo con Bucaramanga y fue presentado en su nuevo club",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/kevin-londono-puso-punto-final-a-su-ciclo-con-bucaramanga-y-fue-presentado-en-su-nuevo-club-3612801",
                          "f":  "El Tiempo",
                          "d":  "2026-12-30T18:29:29Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Llaneros denunció grave hecho de inseguridad en contra de su DT",
-                         "u":  "https://www.winsports.co/mas-contenido/noticias/llaneros-denuncio-grave-hecho-de-inseguridad-en-contra-de-su-dt-451479",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T18:24:57Z",
                          "z":  "co"
                      },
                      {
@@ -33,20 +47,6 @@
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jorman-campuzano-desmintio-pelea-interna-en-atletico-nacional-y-se-refirio-a-su-futuro-3612798",
                          "f":  "El Tiempo",
                          "d":  "2026-12-30T17:33:01Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Terror absoluto del PSG",
-                         "u":  "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-30T16:35:03Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Golpe en el mercado: Atlético Nacional amarró a sus dos primeros refuerzos",
-                         "u":  "https://www.marca.com/co/2026/12/30/golpe-mercado-atletico-nacional-amarro-dos-primeros-refuerzos.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-30T16:32:19Z",
                          "z":  "co"
                      },
                      {
