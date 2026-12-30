@@ -1,17 +1,17 @@
 {
-    "fecha":  "29/12",
+    "fecha":  "30/12",
     "picks":  [
                   {
-                      "fecha":  "29/12",
-                      "hora":  "2:45 pm",
+                      "fecha":  "30/12",
+                      "hora":  "2:30 pm",
                       "deporte":  "Fútbol",
-                      "liga":  "Championship",
-                      "partido":  "Swansea City – Queens Park Rangers",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.40",
+                      "liga":  "Inglaterra - Premier League",
+                      "partido":  "Newcastle United – Nottingham Forest",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.55",
                       "stake":  "1",
-                      "prob":  "66",
-                      "estado":  "ganado",
+                      "prob":  "60",
+                      "estado":  "abierto",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
