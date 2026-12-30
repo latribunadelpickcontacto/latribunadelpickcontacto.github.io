@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "¿Deportivo Cali firmaría a un multicampeón en Europa? Esto se sabe",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/deportivo-cali-firmaria-a-un-multicampeon-en-europa-esto-se-sabe-488783",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T22:38:30Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "¿Quién es Matías Palavecino, el volante que suena para Millonarios?",
                          "u":  "https://colombia.as.com/futbol/quien-es-matias-palavecino-el-volante-que-suena-para-millonarios-f202612-n/",
                          "f":  "AS",
@@ -36,20 +43,6 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Once Caldas confirmó decisión de última hora con Michael Barrios",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/once-caldas-confirmo-decision-de-ultima-hora-con-michael-barrios-488751",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T19:58:53Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "¡El quinto del Liverpool! ¡Gol de Wirtz!",
-                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/01-0106-20261230-7-14.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-30T18:45:00Z",
-                         "z":  "eu"
-                     },
-                     {
                          "t":  "Kevin Londoño puso punto final a su ciclo con Bucaramanga y fue presentado en su nuevo club",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/kevin-londono-puso-punto-final-a-su-ciclo-con-bucaramanga-y-fue-presentado-en-su-nuevo-club-3612801",
                          "f":  "El Tiempo",
@@ -61,6 +54,13 @@
                          "u":  "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-30T16:35:03Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "El PSG se lanza a por Yildiz",
+                         "u":  "https://www.marca.com/futbol/mercado-fichajes/2026/12/30/6b34bc89b93452d84065db25.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-30T08:22:53Z",
                          "z":  "eu"
                      }
                  ]
