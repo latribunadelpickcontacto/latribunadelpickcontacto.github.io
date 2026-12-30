@@ -1,10 +1,24 @@
 {
     "noticias":  [
                      {
-                         "t":  "Juan Manuel Zapata estaría en el radar de tres grandes del FPC",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/juan-manuel-zapata-estaria-en-el-radar-de-tres-grandes-del-fpc-451503",
+                         "t":  "Así estaría la situación de Yeison Guzmán con América de Cali",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/asi-estaria-la-situacion-de-yeison-guzman-con-america-de-cali-488718",
                          "f":  "Win Sports",
-                         "d":  "2026-12-30T17:59:24Z",
+                         "d":  "2026-12-30T18:55:59Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Kevin Londoño puso punto final a su ciclo con Bucaramanga y fue presentado en su nuevo club",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/kevin-londono-puso-punto-final-a-su-ciclo-con-bucaramanga-y-fue-presentado-en-su-nuevo-club-3612801",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-30T18:29:29Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Llaneros denunció grave hecho de inseguridad en contra de su DT",
+                         "u":  "https://www.winsports.co/mas-contenido/noticias/llaneros-denuncio-grave-hecho-de-inseguridad-en-contra-de-su-dt-451479",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T18:24:57Z",
                          "z":  "co"
                      },
                      {
@@ -22,20 +36,6 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Atlético Bucaramanga presenta un nuevo integrante para 2027",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-bucaramanga-presenta-un-nuevo-integrante-para-2027-488696",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T17:24:35Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Atlético Bucaramanga, el único representante colombiano en la Serie Río de la Plata 2027: estos son sus rivales",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-el-unico-representante-colombiano-en-la-serie-rio-de-la-plata-2027-estos-son-sus-rivales-3612793",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-30T17:18:11Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Terror absoluto del PSG",
                          "u":  "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
                          "f":  "AS",
@@ -43,10 +43,10 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Fecode confirma un paro nacional de maestros en Colombia: estas son las fechas",
-                         "u":  "https://colombia.as.com/actualidad/fecode-confirma-un-paro-nacional-de-maestros-en-colombia-estas-son-las-fechas-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-30T16:20:32Z",
+                         "t":  "Golpe en el mercado: Atlético Nacional amarró a sus dos primeros refuerzos",
+                         "u":  "https://www.marca.com/co/2026/12/30/golpe-mercado-atletico-nacional-amarro-dos-primeros-refuerzos.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-30T16:32:19Z",
                          "z":  "co"
                      },
                      {
