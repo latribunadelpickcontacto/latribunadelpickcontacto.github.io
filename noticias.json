@@ -1,6 +1,20 @@
 {
     "noticias":  [
                      {
+                         "t":  "Yilmar Velásquez se despide de Independiente Santa Fe y llega como gran fichaje a la MLS",
+                         "u":  "https://caracol.com.co/2026/12/30/yilmar-velasquez-se-despide-de-independiente-santa-fe-y-llega-como-gran-fichaje-a-la-mls/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-30T21:08:29Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Milan y Sasha sorprenden con una canción sobre Shakira: “Ser como tú”",
+                         "u":  "https://colombia.as.com/actualidad/milan-y-sasha-sorprenden-con-una-cancion-sobre-shakira-ser-como-tu-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T21:05:02Z",
+                         "z":  "eu"
+                     },
+                     {
                          "t":  "Mercado de fichajes de la Liga Colombiana 2027: Santa Fe, Nacional y Junior mueven la bolsa",
                          "u":  "https://caracol.com.co/2026/12/19/mercado-de-fichajes-liga-colombiana-2027-siga-en-vivo-altas-bajas-y-refuerzos-confirmados/",
                          "f":  "Caracol Radio",
@@ -22,8 +36,15 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Ipswich-Chelsea, en directo",
+                         "t":  "Caicedo marca el primero del Chelsea",
                          "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/01-0106-20261230-40-8.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-30T18:45:00Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "El Villa se queda con diez y el Liverpool recorta",
+                         "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/01-0106-20261230-7-14.html",
                          "f":  "Marca",
                          "d":  "2026-12-30T18:45:00Z",
                          "z":  "eu"
@@ -36,32 +57,11 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Jorge Carrascal reveló por qué no estuvo en Selección Colombia tras el Mundial",
-                         "u":  "https://caracol.com.co/2026/12/30/jorge-carrascal-revelo-por-que-no-estuvo-en-seleccion-colombia-tras-el-mundial/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-30T17:47:15Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Jorman Campuzano desmintió pelea interna en Atlético Nacional y se refirió a su futuro",
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jorman-campuzano-desmintio-pelea-interna-en-atletico-nacional-y-se-refirio-a-su-futuro-3612798",
                          "f":  "El Tiempo",
                          "d":  "2026-12-30T17:33:01Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "“Si el Liverpool decide no renovarme...”",
-                         "u":  "https://as.com/futbol/internacional/si-el-liverpool-decide-no-renovarme-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-30T09:40:50Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "El PSG se lanza a por Yildiz",
-                         "u":  "https://www.marca.com/futbol/mercado-fichajes/2026/12/30/6b34bc89b93452d84065db25.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-30T08:22:53Z",
-                         "z":  "eu"
                      }
                  ]
 }
