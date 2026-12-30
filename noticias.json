@@ -1,45 +1,52 @@
 {
     "noticias":  [
                      {
-                         "t":  "Arturo Reyes estaría muy cerca de regresar a los banquillos del FPC",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/arturo-reyes-estaria-muy-cerca-de-regresar-a-los-banquillos-del-fpc-488686",
+                         "t":  "Juan Manuel Zapata estaría en el radar de tres grandes del FPC",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/juan-manuel-zapata-estaria-en-el-radar-de-tres-grandes-del-fpc-451503",
                          "f":  "Win Sports",
-                         "d":  "2026-12-30T16:32:00Z",
+                         "d":  "2026-12-30T17:59:24Z",
                          "z":  "co"
+                     },
+                     {
+                         "t":  "Jorge Carrascal reveló por qué no estuvo en Selección Colombia tras el Mundial",
+                         "u":  "https://caracol.com.co/2026/12/30/jorge-carrascal-revelo-por-que-no-estuvo-en-seleccion-colombia-tras-el-mundial/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-30T17:47:15Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Jorman Campuzano desmintió pelea interna en Atlético Nacional y se refirió a su futuro",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jorman-campuzano-desmintio-pelea-interna-en-atletico-nacional-y-se-refirio-a-su-futuro-3612798",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-30T17:33:01Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Bucaramanga presenta un nuevo integrante para 2027",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-bucaramanga-presenta-un-nuevo-integrante-para-2027-488696",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T17:24:35Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Bucaramanga, el único representante colombiano en la Serie Río de la Plata 2027: estos son sus rivales",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-bucaramanga-el-unico-representante-colombiano-en-la-serie-rio-de-la-plata-2027-estos-son-sus-rivales-3612793",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-30T17:18:11Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Terror absoluto del PSG",
+                         "u":  "https://as.com/futbol/internacional/terror-absoluto-al-psg-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T16:35:03Z",
+                         "z":  "eu"
                      },
                      {
                          "t":  "Fecode confirma un paro nacional de maestros en Colombia: estas son las fechas",
                          "u":  "https://colombia.as.com/actualidad/fecode-confirma-un-paro-nacional-de-maestros-en-colombia-estas-son-las-fechas-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-30T16:20:32Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Otro uruguayo para el campeón: Rodrigo Saravia llega a Santa Fe",
-                         "u":  "https://colombia.as.com/futbol/otro-uruguayo-para-el-campeon-rodrigo-saravia-llega-a-santa-fe-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-30T16:20:28Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Diego Corredor, director técnico de Llaneros, víctima de hurto a mano armada en Villavicencio",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/diego-corredor-director-tecnico-de-llaneros-victima-de-hurto-a-mano-armada-en-villavicencio-3612763",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-30T16:16:11Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Bayron Garcés regresó al FPC con un inesperado club",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/bayron-garces-regreso-al-fpc-con-un-inesperado-club-488680",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T16:03:43Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Rafael Carrascal sobre su futuro: “América es mi casa, todo para mí”",
-                         "u":  "https://caracol.com.co/2026/12/30/rafael-carrascal-sobre-su-futuro-america-es-mi-casa-todo-para-mi/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-30T15:52:06Z",
                          "z":  "co"
                      },
                      {
@@ -50,17 +57,10 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Así quedó la tabla de posiciones de la Premier League tras empate del Manchester City",
-                         "u":  "https://caracol.com.co/2026/12/29/asi-quedo-la-tabla-de-posiciones-de-la-premier-league-tras-empate-del-manchester-city/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-29T23:49:43Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Konaté: “Todavía me preguntan, ‘¿Por qué te fuiste del Liverpool?’\"",
-                         "u":  "https://as.com/futbol/internacional/konate-mi-salida-del-liverpool-no-es-lo-que-piensan-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-29T17:47:08Z",
+                         "t":  "El PSG se lanza a por Yildiz",
+                         "u":  "https://www.marca.com/futbol/mercado-fichajes/2026/12/30/6b34bc89b93452d84065db25.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-30T08:22:53Z",
                          "z":  "eu"
                      }
                  ]
