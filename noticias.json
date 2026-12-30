@@ -1,6 +1,20 @@
 {
     "noticias":  [
                      {
+                         "t":  "Nacional llegó a un acuerdo con Wuilker Faríñez y Hervin Goyes",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/nacional-llego-a-un-acuerdo-con-wuilker-farinez-y-hervin-goyes-488647",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T02:00:15Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Revive el especial de AS sobre las polémicas arbitrales en el FPC",
+                         "u":  "https://colombia.as.com/videos/sigue-en-vivo-el-morningol-f202612-v-2/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T01:47:46Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "El PSG se prepara para reventar el mercado",
                          "u":  "https://www.marca.com/futbol/album/2026/12/30/portadas-dia.html",
                          "f":  "Marca",
@@ -12,13 +26,6 @@
                          "u":  "https://www.winsports.co/seleccion-colombia/noticias/seleccion-colombia-femenina-un-2026-de-gloria-e-ilusion-mundial-451638",
                          "f":  "Win Sports",
                          "d":  "2026-12-30T00:48:25Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "América de Cali tendría en carpeta a DT campeón de la Libertadores",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-tendria-en-carpeta-a-dt-campeon-de-la-libertadores-488627",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T00:40:24Z",
                          "z":  "co"
                      },
                      {
@@ -47,13 +54,6 @@
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-se-quedo-sin-presidente-daniel-ossa-presento-su-carta-de-renuncia-3612580",
                          "f":  "El Tiempo",
                          "d":  "2026-12-29T23:10:45Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Medellín confirma a Matías de Los Santos",
-                         "u":  "https://colombia.as.com/futbol/medellin-confirma-a-matias-de-los-santos-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-29T22:40:20Z",
                          "z":  "co"
                      },
                      {
