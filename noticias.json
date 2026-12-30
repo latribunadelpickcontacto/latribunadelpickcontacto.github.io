@@ -1,10 +1,17 @@
 {
     "noticias":  [
                      {
-                         "t":  "Santa Fe anunció un nuevo fichaje desde el exterior: ¿Quién es y cuál ha sido su trayectoria?",
-                         "u":  "https://caracol.com.co/2026/12/30/santa-fe-anuncio-un-nuevo-fichaje-desde-el-exterior-quien-es-y-cual-ha-sido-su-trayectoria/",
+                         "t":  "Independiente Santa Fe anunció su nuevo fichaje para la Liga BetPlay",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/independiente-santa-fe-anuncio-su-nuevo-fichaje-para-la-liga-betplay-488665",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T14:24:44Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Nacional confirma primeras tres salidas para el 2027",
+                         "u":  "https://caracol.com.co/2026/12/30/atletico-nacional-confirma-primeras-tres-salidas-para-el-2027/",
                          "f":  "Caracol Radio",
-                         "d":  "2026-12-30T13:19:06Z",
+                         "d":  "2026-12-30T14:13:45Z",
                          "z":  "co"
                      },
                      {
@@ -22,6 +29,13 @@
                          "z":  "eu"
                      },
                      {
+                         "t":  "“Si el Liverpool decide no renovarme...”",
+                         "u":  "https://as.com/futbol/internacional/si-el-liverpool-decide-no-renovarme-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T09:40:50Z",
+                         "z":  "eu"
+                     },
+                     {
                          "t":  "El Arsenal puede ser el verdugo",
                          "u":  "https://www.marca.com/futbol/premier-league/2026/12/30/match-ball-arbeloa.html",
                          "f":  "Marca",
@@ -29,17 +43,17 @@
                          "z":  "eu"
                      },
                      {
-                         "t":  "Atlético Nacional anuncia acuerdo con Wuilker Faríñez y confirma varias salidas",
-                         "u":  "https://colombia.as.com/futbol/atletico-nacional-anuncia-acuerdo-con-wuilker-farinez-y-confirma-varias-salidas-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-30T03:26:48Z",
+                         "t":  "Atlético Nacional anunció acuerdo con sus dos primeros fichajes para 2027",
+                         "u":  "https://caracol.com.co/2026/12/30/atletico-nacional-anuncio-acuerdo-con-sus-dos-primeros-fichajes-para-2027/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-30T02:31:54Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Revive el especial de AS sobre las polémicas arbitrales en el FPC",
-                         "u":  "https://colombia.as.com/videos/sigue-en-vivo-el-morningol-f202612-v-2/",
-                         "f":  "AS",
-                         "d":  "2026-12-30T01:47:46Z",
+                         "t":  "Atlético Nacional se empieza a mover: confirmó acuerdos con Wuilker Faríñez y Hervin Goyes para 2027",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-sacude-el-mercado-confirmo-acuerdos-con-wuilker-farinez-y-hervin-goyes-para-3612663",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-30T02:12:05Z",
                          "z":  "co"
                      },
                      {
@@ -48,20 +62,6 @@
                          "f":  "Win Sports",
                          "d":  "2026-12-30T00:48:25Z",
                          "z":  "co"
-                     },
-                     {
-                         "t":  "América de Cali tendría en carpeta a DT campeón de la Libertadores",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-tendria-en-carpeta-a-dt-campeon-de-la-libertadores-488627",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T00:40:24Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Así quedó la tabla de posiciones de la Premier League tras empate del Manchester City",
-                         "u":  "https://caracol.com.co/2026/12/29/asi-quedo-la-tabla-de-posiciones-de-la-premier-league-tras-empate-del-manchester-city/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-29T23:49:43Z",
-                         "z":  "eu"
                      }
                  ]
 }
