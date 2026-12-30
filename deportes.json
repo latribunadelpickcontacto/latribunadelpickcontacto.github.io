@@ -1,12 +1,12 @@
 {
     "futbol":  {
                    "total":  {
-                                 "pn":  368,
-                                 "pg":  247,
-                                 "pp":  121,
-                                 "pa":  36800000,
-                                 "pgan":  12077000,
-                                 "pper":  12100000,
+                                 "pn":  376,
+                                 "pg":  254,
+                                 "pp":  122,
+                                 "pa":  37600000,
+                                 "pgan":  12301000,
+                                 "pper":  12200000,
                                  "cn":  0,
                                  "cg":  0,
                                  "cp":  0,
@@ -19,13 +19,13 @@
                                  "sa":  0,
                                  "sgan":  0,
                                  "sper":  0,
-                                 "prec":  36777000,
+                                 "prec":  37701000,
                                  "crec":  0,
                                  "srec":  0,
-                                 "netoP":  -23000,
+                                 "netoP":  101000,
                                  "netoC":  0,
                                  "netoS":  0,
-                                 "neto":  -23000
+                                 "neto":  101000
                              },
                    "dias":  [
                                 {
@@ -1206,12 +1206,12 @@
                                 },
                                 {
                                     "k":  "2026-12-30",
-                                    "pn":  1,
-                                    "pg":  0,
-                                    "pp":  1,
-                                    "pa":  100000,
-                                    "pgan":  0,
-                                    "pper":  100000,
+                                    "pn":  9,
+                                    "pg":  7,
+                                    "pp":  2,
+                                    "pa":  900000,
+                                    "pgan":  224000,
+                                    "pper":  200000,
                                     "cn":  0,
                                     "cg":  0,
                                     "cp":  0,
@@ -1224,13 +1224,13 @@
                                     "sa":  0,
                                     "sgan":  0,
                                     "sper":  0,
-                                    "prec":  0,
+                                    "prec":  924000,
                                     "crec":  0,
                                     "srec":  0,
-                                    "netoP":  -100000,
+                                    "netoP":  24000,
                                     "netoC":  0,
                                     "netoS":  0,
-                                    "neto":  -100000
+                                    "neto":  24000
                                 },
                                 {
                                     "k":  "2026-12-17",
@@ -1376,12 +1376,12 @@
                                    },
                                    {
                                        "k":  "2026-12-28",
-                                       "pn":  17,
-                                       "pg":  9,
-                                       "pp":  8,
-                                       "pa":  1700000,
-                                       "pgan":  352000,
-                                       "pper":  800000,
+                                       "pn":  25,
+                                       "pg":  16,
+                                       "pp":  9,
+                                       "pa":  2500000,
+                                       "pgan":  576000,
+                                       "pper":  900000,
                                        "cn":  0,
                                        "cg":  0,
                                        "cp":  0,
@@ -1394,13 +1394,13 @@
                                        "sa":  0,
                                        "sgan":  0,
                                        "sper":  0,
-                                       "prec":  1252000,
+                                       "prec":  2176000,
                                        "crec":  0,
                                        "srec":  0,
-                                       "netoP":  -448000,
+                                       "netoP":  -324000,
                                        "netoC":  0,
                                        "netoS":  0,
-                                       "neto":  -448000
+                                       "neto":  -324000
                                    },
                                    {
                                        "k":  "2026-11-23",
@@ -1546,12 +1546,12 @@
                    "meses":  [
                                  {
                                      "k":  "2026-12",
-                                     "pn":  186,
-                                     "pg":  115,
-                                     "pp":  71,
-                                     "pa":  18600000,
-                                     "pgan":  6859000,
-                                     "pper":  7100000,
+                                     "pn":  194,
+                                     "pg":  122,
+                                     "pp":  72,
+                                     "pa":  19400000,
+                                     "pgan":  7083000,
+                                     "pper":  7200000,
                                      "cn":  0,
                                      "cg":  0,
                                      "cp":  0,
@@ -1564,13 +1564,13 @@
                                      "sa":  0,
                                      "sgan":  0,
                                      "sper":  0,
-                                     "prec":  18359000,
+                                     "prec":  19283000,
                                      "crec":  0,
                                      "srec":  0,
-                                     "netoP":  -241000,
+                                     "netoP":  -117000,
                                      "netoC":  0,
                                      "netoS":  0,
-                                     "neto":  -241000
+                                     "neto":  -117000
                                  },
                                  {
                                      "k":  "2026-11",
@@ -1605,9 +1605,81 @@
                                    {
                                        "fecha":  "30/12",
                                        "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Aston Villa – Liverpool",
+                                       "pick":  "Córners: Menos de 12,5 en el partido",
+                                       "cuota":  "1.29",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Ipswich Town – Chelsea",
+                                       "pick":  "Córners: Menos de 11,5 en el partido",
+                                       "cuota":  "1.33",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Portugal - Liga Portugal Betclic",
+                                       "partido":  "Estoril – Alverca",
+                                       "pick":  "Córners: Más de 7,5 en el partido",
+                                       "cuota":  "1.30",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Coventry City – Brentford",
+                                       "pick":  "Córners: Menos de 11,5 en el partido",
+                                       "cuota":  "1.33",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Inglaterra - Premier League",
                                        "partido":  "Newcastle United – Nottingham Forest",
                                        "pick":  "Tarjetas: Menos de 5,5 en el partido",
                                        "cuota":  "1.55",
+                                       "estado":  "perdido"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Crystal Palace – AFC Bournemouth",
+                                       "pick":  "Córners: Menos de 11,5 en el partido",
+                                       "cuota":  "1.33",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Fulham – Arsenal",
+                                       "pick":  "Córners: Menos de 11,5 en el partido",
+                                       "cuota":  "1.33",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Newcastle United – Nottingham Forest",
+                                       "pick":  "Córners: Más de 7,5 en el partido",
+                                       "cuota":  "1.29",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "30/12",
+                                       "liga":  "Inglaterra - Premier League",
+                                       "partido":  "Manchester United – Sunderland",
+                                       "pick":  "Córners: Menos de 11,5 en el partido",
+                                       "cuota":  "1.33",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "29/12",
+                                       "liga":  "Championship",
+                                       "partido":  "Southampton – West Ham United",
+                                       "pick":  "Córners: Más de 9,5 en el partido",
+                                       "cuota":  "1.44",
                                        "estado":  "perdido"
                                    },
                                    {
@@ -1616,14 +1688,6 @@
                                        "partido":  "Everton – Manchester City",
                                        "pick":  "Córners: Más de 8,5 en el partido",
                                        "cuota":  "1.31",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "29/12",
-                                       "liga":  "Championship",
-                                       "partido":  "Southampton – West Ham United",
-                                       "pick":  "Córners: Más de 9,5 en el partido",
-                                       "cuota":  "1.44",
                                        "estado":  "perdido"
                                    },
                                    {
@@ -1645,14 +1709,6 @@
                                    {
                                        "fecha":  "29/12",
                                        "liga":  "Championship",
-                                       "partido":  "Millwall – Portsmouth",
-                                       "pick":  "Córners: Más de 8,5 en el partido",
-                                       "cuota":  "1.31",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "29/12",
-                                       "liga":  "Championship",
                                        "partido":  "Watford – Wolverhampton",
                                        "pick":  "Goles: Más de 2,5 en el partido",
                                        "cuota":  "1.70",
@@ -1664,6 +1720,14 @@
                                        "partido":  "West Bromwich Albion – Preston North End",
                                        "pick":  "Córners: Más de 9,5 en el partido",
                                        "cuota":  "1.45",
+                                       "estado":  "ganado"
+                                   },
+                                   {
+                                       "fecha":  "29/12",
+                                       "liga":  "Championship",
+                                       "partido":  "Millwall – Portsmouth",
+                                       "pick":  "Córners: Más de 8,5 en el partido",
+                                       "cuota":  "1.31",
                                        "estado":  "ganado"
                                    },
                                    {
@@ -1696,70 +1760,6 @@
                                        "partido":  "FC Porto – CD Nacional",
                                        "pick":  "Córners: Más de 8,5 en el partido",
                                        "cuota":  "1.31",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "28/12",
-                                       "liga":  "Liga Portugal Betclic",
-                                       "partido":  "Gil Vicente – FC Arouca",
-                                       "pick":  "Goles 1.er tiempo: Menos de 1,5 goles",
-                                       "cuota":  "1.40",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "28/12",
-                                       "liga":  "Liga Portugal Betclic",
-                                       "partido":  "Gil Vicente – FC Arouca",
-                                       "pick":  "Córners: Más de 7,5 en el partido",
-                                       "cuota":  "1.35",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "28/12",
-                                       "liga":  "Liga Portugal Betclic",
-                                       "partido":  "CS Marítimo – Sporting Braga",
-                                       "pick":  "Córners: Más de 7,5 en el partido",
-                                       "cuota":  "1.47",
-                                       "estado":  "perdido"
-                                   },
-                                   {
-                                       "fecha":  "28/12",
-                                       "liga":  "A-League Men",
-                                       "partido":  "Sydney FC – Macarthur FC",
-                                       "pick":  "Córners: Más de 8,5 en el partido",
-                                       "cuota":  "1.44",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "28/12",
-                                       "liga":  "A-League Men",
-                                       "partido":  "Sydney FC – Macarthur FC",
-                                       "pick":  "Córners: Más de 8,5 en el partido",
-                                       "cuota":  "1.44",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "27/12",
-                                       "liga":  "Inglaterra - Premier League",
-                                       "partido":  "Crystal Palace – Arsenal",
-                                       "pick":  "Córners: Más de 8,5 en el partido",
-                                       "cuota":  "1.45",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "27/12",
-                                       "liga":  "Italia - Serie B",
-                                       "partido":  "Sampdoria – Verona",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.37",
-                                       "estado":  "ganado"
-                                   },
-                                   {
-                                       "fecha":  "27/12",
-                                       "liga":  "Portugal - Liga Portugal 2",
-                                       "partido":  "CA Felgueiras – Académica",
-                                       "pick":  "Goles: Más de 1,5 en el partido",
-                                       "cuota":  "1.35",
                                        "estado":  "ganado"
                                    }
                                ]
