@@ -1,10 +1,24 @@
 {
     "noticias":  [
                      {
-                         "t":  "Nacional llegó a un acuerdo con Wuilker Faríñez y Hervin Goyes",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/nacional-llego-a-un-acuerdo-con-wuilker-farinez-y-hervin-goyes-488647",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-30T02:00:15Z",
+                         "t":  "David González se va del América de Cali pese a tener asegurada su continuidad para la Copa Libertadores 2027",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/david-gonzalez-no-seguiria-en-america-de-cali-pese-a-tener-asegurada-su-continuidad-para-la-copa-libertadores-3612605",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-30T11:02:45Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "El Barça presume de un estadio de vanguardia",
+                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/30/barca-presume-estadio-vanguardia.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-30T10:35:27Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Atlético Nacional anuncia acuerdo con Wuilker Faríñez y confirma varias salidas",
+                         "u":  "https://colombia.as.com/futbol/atletico-nacional-anuncia-acuerdo-con-wuilker-farinez-y-confirma-varias-salidas-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-30T03:26:48Z",
                          "z":  "co"
                      },
                      {
@@ -15,13 +29,6 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "El PSG se prepara para reventar el mercado",
-                         "u":  "https://www.marca.com/futbol/album/2026/12/30/portadas-dia.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-30T00:51:25Z",
-                         "z":  "eu"
-                     },
-                     {
                          "t":  "Selección Colombia Femenina: un 2026 de gloria e ilusión mundial",
                          "u":  "https://www.winsports.co/seleccion-colombia/noticias/seleccion-colombia-femenina-un-2026-de-gloria-e-ilusion-mundial-451638",
                          "f":  "Win Sports",
@@ -29,10 +36,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Oficial: David González deja de ser entrenador del América de Cali",
-                         "u":  "https://colombia.as.com/futbol/david-gonzalez-no-seria-mas-entrenador-del-america-de-cali-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-30T00:27:20Z",
+                         "t":  "América de Cali tendría en carpeta a DT campeón de la Libertadores",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-tendria-en-carpeta-a-dt-campeon-de-la-libertadores-488627",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-30T00:40:24Z",
                          "z":  "co"
                      },
                      {
@@ -47,13 +54,6 @@
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/rodrigo-saravia-estaria-cerca-de-convertirse-en-nuevo-refuerzo-de-independiente-santa-fe-para-3612627",
                          "f":  "El Tiempo",
                          "d":  "2026-12-29T23:10:46Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Independiente Medellín se quedó sin presidente: Daniel Ossa presentó su carta de renuncia",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-se-quedo-sin-presidente-daniel-ossa-presento-su-carta-de-renuncia-3612580",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-29T23:10:45Z",
                          "z":  "co"
                      },
                      {
