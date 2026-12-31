@@ -1,6 +1,13 @@
 {
     "noticias":  [
                      {
+                         "t":  "¿James, el mejor de Nacional? Mira sus momentos destacados en el FPC",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/james-el-mejor-de-nacional-mira-sus-momentos-destacados-en-el-fpc-451429",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-31T15:13:57Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Jhon Arias, elegido en el once ideal de América en 2026: repase acá el equipo completo",
                          "u":  "https://caracol.com.co/2026/12/31/jhon-arias-elegido-en-el-once-ideal-de-america-en-2026-repase-aca-el-equipo-completo/",
                          "f":  "Caracol Radio",
@@ -47,13 +54,6 @@
                          "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/yilmar-velasquez-de-estar-borrado-en-el-santa-fe-campeon-a-fichar-en-la-mls-es-nuevo-jugador-del-dc-united-3612911",
                          "f":  "El Tiempo",
                          "d":  "2026-12-31T03:15:47Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Los mejores del semestre: mira el 11 ideal de la Liga BetPlay",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/los-mejores-del-semestre-mira-el-11-ideal-de-la-liga-betplay-488747",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-31T00:33:15Z",
                          "z":  "co"
                      },
                      {
