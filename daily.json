@@ -1,17 +1,17 @@
 {
-    "fecha":  "30/12",
+    "fecha":  "31/12",
     "picks":  [
                   {
-                      "fecha":  "30/12",
-                      "hora":  "2:30 pm",
-                      "deporte":  "Fútbol",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Newcastle United – Nottingham Forest",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "fecha":  "31/12",
+                      "hora":  "1:00 pm",
+                      "deporte":  "NBA",
+                      "liga":  "NBA",
+                      "partido":  "Charlotte Hornets – San Antonio Spurs",
+                      "pick":  "Victor Wembanyama – Más de 40,5 puntos+rebotes+asistencias",
                       "cuota":  "1.55",
                       "stake":  "1",
-                      "prob":  "60",
-                      "estado":  "perdido",
+                      "prob":  "64",
+                      "estado":  "abierto",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
