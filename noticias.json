@@ -1,17 +1,31 @@
 {
     "noticias":  [
                      {
-                         "t":  "Jorman Campuzano estaría muy cerca de un nuevo club de Liga BetPlay",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/jorman-campuzano-estaria-muy-cerca-de-un-nuevo-club-de-liga-betplay-488876",
+                         "t":  "Real Madrid sufre doble golpe: Endrick estará meses fuera y Courtois también se lesiona",
+                         "u":  "https://caracol.com.co/2026/12/31/real-madrid-sufre-doble-golpe-endrick-estara-meses-fuera-y-courtois-tambien-se-lesiona/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-31T18:57:17Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Santa Fe tendría problemas con un posible fichaje",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-tendria-problemas-con-un-posible-fichaje-488885",
                          "f":  "Win Sports",
-                         "d":  "2026-12-31T17:54:27Z",
+                         "d":  "2026-12-31T18:54:32Z",
                          "z":  "co"
                      },
                      {
-                         "t":  "Juan Carlos Pereira estaría a un paso de su nuevo club tras salir de Millonarios",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/juan-carlos-pereira-estaria-a-un-paso-de-su-nuevo-club-tras-salir-de-millonarios-488872",
+                         "t":  "América buscaría el regreso de un viejo conocido para reemplazar a Jean Fernandes",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-buscaria-el-regreso-de-un-viejo-conocido-para-reemplazar-a-jean-fernandes-488882",
                          "f":  "Win Sports",
-                         "d":  "2026-12-31T17:25:52Z",
+                         "d":  "2026-12-31T18:28:26Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Jorman Campuzano no seguiría en Nacional y estaría encaminado para ser nuevo refuerzo de Junior",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jorman-campuzano-no-seguiria-en-nacional-y-estaria-encaminado-para-ser-nuevo-refuerzo-de-junior-3613034",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-31T17:30:07Z",
                          "z":  "co"
                      },
                      {
@@ -43,24 +57,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Jhon Arias, único colombiano en el XI ideal de América de El País de Uruguay",
-                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/jhon-arias-unico-colombiano-en-el-xi-ideal-de-america-de-el-pais-de-uruguay-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-31T14:34:42Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "La rebelión de los socios expulsados del Real Madrid",
                          "u":  "https://www.marca.com/futbol/real-madrid/2026/12/31/socios-expulsados-real-madrid-llevan-club-tribunales.html",
                          "f":  "Marca",
                          "d":  "2026-12-31T08:44:10Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Deportivo Cali ya le tendría reemplazo a Pedro Gallese: le apunta a un exarquero del PSG",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/deportivo-cali-ya-le-tendria-reemplazo-a-pedro-gallese-le-apunta-a-un-exarquero-del-psg-3612863",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-30T23:14:36Z",
                          "z":  "eu"
                      }
                  ]
