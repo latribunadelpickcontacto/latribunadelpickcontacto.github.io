@@ -1,10 +1,24 @@
 {
     "noticias":  [
                      {
-                         "t":  "Santa Fe anuncia la renovación de uno de sus campeones",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-anuncia-la-renovacion-de-uno-de-sus-campeones-488899",
+                         "t":  "América de Cali estaría a un paso de sumar un nuevo delantero",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-de-cali-estaria-a-un-paso-de-sumar-un-nuevo-delantero-488912",
                          "f":  "Win Sports",
-                         "d":  "2026-12-31T21:25:05Z",
+                         "d":  "2026-12-31T22:23:46Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Yony González estaría cerca de firmar con un nuevo equipo de la Liga BetPlay",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/yony-gonzalez-estaria-cerca-de-firmar-con-un-nuevo-equipo-de-la-liga-betplay-488903",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-31T21:52:41Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Fuad Char, contundente ante los posibles fichajes de Santiago Arias y Luciano Pons en Junior de Barranquilla",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/fuad-char-contundente-ante-los-posibles-fichajes-de-santiago-arias-y-luciano-pons-en-junior-de-barranquilla-3613070",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-31T21:26:48Z",
                          "z":  "co"
                      },
                      {
@@ -15,25 +29,11 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Atlético Nacional pondría su radar en campeón con Millonarios",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-pondria-su-radar-en-campeon-con-millonarios-488895",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-31T20:52:12Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Real Madrid sufre doble golpe: Endrick estará meses fuera y Courtois también se lesiona",
                          "u":  "https://caracol.com.co/2026/12/31/real-madrid-sufre-doble-golpe-endrick-estara-meses-fuera-y-courtois-tambien-se-lesiona/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-31T18:57:17Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Jorman Campuzano no seguiría en Nacional y estaría encaminado para ser nuevo refuerzo de Junior",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/jorman-campuzano-no-seguiria-en-nacional-y-estaria-encaminado-para-ser-nuevo-refuerzo-de-junior-3613034",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-31T17:30:07Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "Millonarios suma su octava salida para la temporada 2027",
