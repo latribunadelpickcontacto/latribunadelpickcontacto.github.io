@@ -1,10 +1,24 @@
 {
     "noticias":  [
                      {
-                         "t":  "Exjugador de Millonarios fue presentado en su nuevo club del FPC",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/exjugador-de-millonarios-fue-presentado-en-su-nuevo-club-del-fpc-488861",
+                         "t":  "Jorman Campuzano estaría muy cerca de un nuevo club de Liga BetPlay",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/jorman-campuzano-estaria-muy-cerca-de-un-nuevo-club-de-liga-betplay-488876",
                          "f":  "Win Sports",
-                         "d":  "2026-12-31T16:37:06Z",
+                         "d":  "2026-12-31T17:54:27Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Juan Carlos Pereira estaría a un paso de su nuevo club tras salir de Millonarios",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/juan-carlos-pereira-estaria-a-un-paso-de-su-nuevo-club-tras-salir-de-millonarios-488872",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-31T17:25:52Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Millonarios suma su octava salida para la temporada 2027",
+                         "u":  "https://caracol.com.co/2026/12/31/millonarios-suma-su-octava-salida-para-la-temporada-2027/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-31T17:18:46Z",
                          "z":  "co"
                      },
                      {
@@ -22,13 +36,6 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "\u0027Chino\u0027 Sambueza se despidió de Atlético Bucaramanga",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/chino-sambueza-se-despidio-de-atletico-bucaramanga-488854",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-31T16:05:24Z",
-                         "z":  "co"
-                     },
-                     {
                          "t":  "Jorge Carrascal: “Espero volver a la Selección Colombia”",
                          "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/jorge-carrascal-espero-volver-a-la-seleccion-colombia-f202612-n/",
                          "f":  "AS",
@@ -36,17 +43,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Jhon Arias, elegido en el once ideal de América en 2026: repase acá el equipo completo",
-                         "u":  "https://caracol.com.co/2026/12/31/jhon-arias-elegido-en-el-once-ideal-de-america-en-2026-repase-aca-el-equipo-completo/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-31T14:52:00Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Millonarios configura la plantilla del 2027 y tendría atado el fichaje de Matías Palavecino: detalles de la operación",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-configura-la-plantilla-del-2027-y-tendria-atado-el-fichaje-de-matias-palavecino-detalles-de-la-operacion-3612970",
-                         "f":  "El Tiempo",
-                         "d":  "2026-12-31T14:27:26Z",
+                         "t":  "Jhon Arias, único colombiano en el XI ideal de América de El País de Uruguay",
+                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/jhon-arias-unico-colombiano-en-el-xi-ideal-de-america-de-el-pais-de-uruguay-f202612-n/",
+                         "f":  "AS",
+                         "d":  "2026-12-31T14:34:42Z",
                          "z":  "co"
                      },
                      {
