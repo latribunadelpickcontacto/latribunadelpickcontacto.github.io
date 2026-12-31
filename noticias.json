@@ -1,25 +1,32 @@
 {
     "noticias":  [
                      {
+                         "t":  "Santa Fe anuncia la renovación de uno de sus campeones",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-anuncia-la-renovacion-de-uno-de-sus-campeones-488899",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-31T21:25:05Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Santa Fe blinda su defensa: Emmanuel Olivera, otro referente que renovó su contrato para 2027",
+                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/santa-fe-blinda-su-defensa-emanuel-olivera-otro-referente-que-renovo-su-contrato-para-3613066",
+                         "f":  "El Tiempo",
+                         "d":  "2026-12-31T20:53:11Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Atlético Nacional pondría su radar en campeón con Millonarios",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/atletico-nacional-pondria-su-radar-en-campeon-con-millonarios-488895",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-31T20:52:12Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Real Madrid sufre doble golpe: Endrick estará meses fuera y Courtois también se lesiona",
                          "u":  "https://caracol.com.co/2026/12/31/real-madrid-sufre-doble-golpe-endrick-estara-meses-fuera-y-courtois-tambien-se-lesiona/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-31T18:57:17Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Santa Fe tendría problemas con un posible fichaje",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-tendria-problemas-con-un-posible-fichaje-488885",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-31T18:54:32Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "América buscaría el regreso de un viejo conocido para reemplazar a Jean Fernandes",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/america-buscaria-el-regreso-de-un-viejo-conocido-para-reemplazar-a-jean-fernandes-488882",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-31T18:28:26Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "Jorman Campuzano no seguiría en Nacional y estaría encaminado para ser nuevo refuerzo de Junior",
@@ -47,13 +54,6 @@
                          "u":  "https://caracol.com.co/2026/12/31/independiente-santa-fe-arrasa-en-los-premios-el-pais-la-liga-colombiana-se-vistio-de-rojo/",
                          "f":  "Caracol Radio",
                          "d":  "2026-12-31T16:14:28Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Jorge Carrascal: “Espero volver a la Selección Colombia”",
-                         "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/jorge-carrascal-espero-volver-a-la-seleccion-colombia-f202612-n/",
-                         "f":  "AS",
-                         "d":  "2026-12-31T15:59:07Z",
                          "z":  "co"
                      },
                      {
