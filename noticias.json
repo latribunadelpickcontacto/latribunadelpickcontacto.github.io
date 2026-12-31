@@ -1,6 +1,27 @@
 {
     "noticias":  [
                      {
+                         "t":  "Exjugador de Millonarios fue presentado en su nuevo club del FPC",
+                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/exjugador-de-millonarios-fue-presentado-en-su-nuevo-club-del-fpc-488861",
+                         "f":  "Win Sports",
+                         "d":  "2026-12-31T16:37:06Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Con goles como este, JJ Gabriel llamó la atención del Real Madrid",
+                         "u":  "https://www.marca.com/futbol/real-madrid/2026/12/31/goles-jj-gabriel-llamo-atencion-real-madr-video.html",
+                         "f":  "Marca",
+                         "d":  "2026-12-31T16:29:33Z",
+                         "z":  "eu"
+                     },
+                     {
+                         "t":  "Independiente Santa Fe arrasa en los premios El País: la Liga Colombiana se vistió de rojo",
+                         "u":  "https://caracol.com.co/2026/12/31/independiente-santa-fe-arrasa-en-los-premios-el-pais-la-liga-colombiana-se-vistio-de-rojo/",
+                         "f":  "Caracol Radio",
+                         "d":  "2026-12-31T16:14:28Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "\u0027Chino\u0027 Sambueza se despidió de Atlético Bucaramanga",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/chino-sambueza-se-despidio-de-atletico-bucaramanga-488854",
                          "f":  "Win Sports",
@@ -12,20 +33,6 @@
                          "u":  "https://colombia.as.com/futbol/colombianos-por-el-mundo/jorge-carrascal-espero-volver-a-la-seleccion-colombia-f202612-n/",
                          "f":  "AS",
                          "d":  "2026-12-31T15:59:07Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "El Real Madrid cierra el fichaje de JJ Gabriel",
-                         "u":  "https://www.marca.com/futbol/real-madrid/2026/12/31/real-madrid-cierra-fichaje-jj-gabriel.html",
-                         "f":  "Marca",
-                         "d":  "2026-12-31T15:43:10Z",
-                         "z":  "eu"
-                     },
-                     {
-                         "t":  "Santa Fe tendrá una importante baja para el juego ante Junior",
-                         "u":  "https://www.winsports.co/futbol-colombiano/noticias/santa-fe-tendra-una-importante-baja-para-el-juego-ante-junior-488849",
-                         "f":  "Win Sports",
-                         "d":  "2026-12-31T15:41:25Z",
                          "z":  "co"
                      },
                      {
@@ -43,17 +50,10 @@
                          "z":  "co"
                      },
                      {
-                         "t":  "Leandro Paredes gana el premio ‘Rey de América 2026′; Lionel Messi, el menos votado",
-                         "u":  "https://caracol.com.co/2026/12/31/leandro-paredes-gana-el-premio-rey-de-america-2026-lionel-messi-el-menos-votado/",
-                         "f":  "Caracol Radio",
-                         "d":  "2026-12-31T14:20:10Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Laporta: \"Ojalá el 2027 sea un año en el que el Barça gane, como mínimo, LaLiga y la Champions League\"",
-                         "u":  "https://www.marca.com/futbol/barcelona/2026/12/31/laporta-ojala-2027-sea-ano-barca-gane-minimo-laliga-champions-league.html",
+                         "t":  "La rebelión de los socios expulsados del Real Madrid",
+                         "u":  "https://www.marca.com/futbol/real-madrid/2026/12/31/socios-expulsados-real-madrid-llevan-club-tribunales.html",
                          "f":  "Marca",
-                         "d":  "2026-12-31T09:17:23Z",
+                         "d":  "2026-12-31T08:44:10Z",
                          "z":  "eu"
                      },
                      {
