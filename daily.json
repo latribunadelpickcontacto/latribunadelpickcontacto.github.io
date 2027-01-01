@@ -1,5 +1,5 @@
 {
-    "fecha":  "31/12",
+    "fecha":  "01/01",
     "picks":  [
                   {
                       "fecha":  "31/12",
@@ -12,6 +12,21 @@
                       "stake":  "1",
                       "prob":  "64",
                       "estado":  "ganado",
+                      "reto":  false,
+                      "dia":  0,
+                      "tema":  ""
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "hora":  "10:00 am",
+                      "deporte":  "Fútbol",
+                      "liga":  "Inglaterra - Championship",
+                      "partido":  "Bristol City – West Ham United",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "1.55",
+                      "stake":  "1",
+                      "prob":  "60",
+                      "estado":  "abierto",
                       "reto":  false,
                       "dia":  0,
                       "tema":  ""
