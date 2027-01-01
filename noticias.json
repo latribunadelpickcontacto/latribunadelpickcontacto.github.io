@@ -1,24 +1,31 @@
 {
     "noticias":  [
                      {
+                         "t":  "Revive el Especial AS con lo mejor y lo peor del FPC en 2026",
+                         "u":  "https://colombia.as.com/videos/sigue-en-vivo-el-morningol-f202612-v-4/",
+                         "f":  "AS",
+                         "d":  "2027-01-01T22:53:52Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Fue actor de telenovelas, llevaba cinco años sin ver a su familia y terminó viviendo en las calles de Medellín: así fue el reencuentro",
+                         "u":  "https://colombia.as.com/tikitakas/fue-actor-de-telenovelas-llevaba-cinco-anos-sin-ver-a-su-familia-y-termino-viviendo-en-las-calles-de-medellin-asi-fue-el-reencuentro-f202701-n/",
+                         "f":  "AS",
+                         "d":  "2027-01-01T21:53:56Z",
+                         "z":  "co"
+                     },
+                     {
+                         "t":  "Alexis Sánchez jugará la Libertadores 2027 con Universidad de Chile, pero no enfrentará a Santa Fe",
+                         "u":  "https://caracol.com.co/2027/01/01/alexis-sanchez-jugara-la-libertadores-2027-con-universidad-de-chile-pero-no-enfrentara-a-santa-fe/",
+                         "f":  "Caracol Radio",
+                         "d":  "2027-01-01T21:37:38Z",
+                         "z":  "co"
+                     },
+                     {
                          "t":  "Mira los momentos más random que dejó la Liga BetPlay en 2026",
                          "u":  "https://www.winsports.co/futbol-colombiano/noticias/mira-los-momentos-mas-random-que-dejo-la-liga-betplay-en-2026-488964",
                          "f":  "Win Sports",
                          "d":  "2027-01-01T19:56:43Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Luis Díaz disfrutó de su tierra sin necesidad de seguridad",
-                         "u":  "https://colombia.as.com/videos/luis-diaz-disfruto-de-su-tierra-sin-necesidad-de-seguridad-f202701-v/",
-                         "f":  "AS",
-                         "d":  "2027-01-01T19:43:47Z",
-                         "z":  "co"
-                     },
-                     {
-                         "t":  "Atlético Nacional explica salida de Nike y creación de Gesta: “Mucho más accesible”",
-                         "u":  "https://colombia.as.com/futbol/atletico-nacional-explica-salida-de-nike-y-creacion-de-gesta-mucho-mas-accesible-f202701-n/",
-                         "f":  "AS",
-                         "d":  "2027-01-01T19:37:00Z",
                          "z":  "co"
                      },
                      {
@@ -48,13 +55,6 @@
                          "f":  "Marca",
                          "d":  "2027-01-01T17:46:59Z",
                          "z":  "eu"
-                     },
-                     {
-                         "t":  "Murió a los 77 años de edad Jorge Jiménez Ortiz, campeón con Atlético Nacional y primo del histórico Willington Ortiz",
-                         "u":  "https://www.eltiempo.com/deportes/futbol-colombiano/murio-a-los-77-anos-de-edad-jorge-jimenez-ortiz-campeon-con-atletico-nacional-y-primo-del-historico-willington-ortiz-3613120",
-                         "f":  "El Tiempo",
-                         "d":  "2027-01-01T16:50:58Z",
-                         "z":  "co"
                      },
                      {
                          "t":  "Muere Arthur Sales 15 días después de jugar la final ante el PSG",
