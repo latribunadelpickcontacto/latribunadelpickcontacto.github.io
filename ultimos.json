@@ -1,6 +1,94 @@
 {
     "picks":  [
                   {
+                      "fecha":  "01/01",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Nassr – Al-Hilal",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.31",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Al-Nassr – Al-Hilal",
+                      "pick":  "Goles: Menos de 4,5 en el partido",
+                      "cuota":  "1.33",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "liga":  "Inglaterra - Championship",
+                      "partido":  "Norwich City – Lincoln City",
+                      "pick":  "Córners: Menos de 10,5 en el partido",
+                      "cuota":  "1.60",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "liga":  "Inglaterra - Championship",
+                      "partido":  "Bristol City – West Ham United",
+                      "pick":  "Córners: Más de 9,5 en el partido",
+                      "cuota":  "1.55",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "liga":  "Inglaterra - Championship",
+                      "partido":  "Southampton – Cardiff City",
+                      "pick":  "Córners: Más de 8,5 en el partido",
+                      "cuota":  "1.29",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "liga":  "Inglaterra - Championship",
+                      "partido":  "Birmingham City – Portsmouth",
+                      "pick":  "Córners: Menos de 10,5 en el partido",
+                      "cuota":  "1.57",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "liga":  "Arabia Saudí - Pro League",
+                      "partido":  "Neom SC – Al-Ahli",
+                      "pick":  "Ambos equipos anotan: Sí",
+                      "cuota":  "1.60",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "01/01",
+                      "liga":  "Australia - A-League Men",
+                      "partido":  "Western Sydney Wanderers – Macarthur FC",
+                      "pick":  "Goles: Menos de 4,5 en el partido",
+                      "cuota":  "1.31",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "31/12",
+                      "liga":  "Australia - A-League Men",
+                      "partido":  "Auckland FC – Adelaide United",
+                      "pick":  "Remates de Adelaide United: Más de 12,5",
+                      "cuota":  "2.02",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "31/12",
+                      "liga":  "Australia - A-League Men",
+                      "partido":  "Auckland FC – Adelaide United",
+                      "pick":  "Córners de Adelaide United: Más de 4,5",
+                      "cuota":  "2.05",
+                      "estado":  "perdido"
+                  },
+                  {
+                      "fecha":  "31/12",
+                      "liga":  "Australia - A-League Men",
+                      "partido":  "Auckland FC – Adelaide United",
+                      "pick":  "Remates de Auckland FC: Menos de 15,5",
+                      "cuota":  "2.22",
+                      "estado":  "perdido"
+                  },
+                  {
                       "fecha":  "31/12",
                       "liga":  "NBA",
                       "partido":  "Indiana Pacers – Orlando Magic",
@@ -26,14 +114,6 @@
                   },
                   {
                       "fecha":  "30/12",
-                      "liga":  "Portugal - Liga Portugal Betclic",
-                      "partido":  "Estoril – Alverca",
-                      "pick":  "Córners: Más de 7,5 en el partido",
-                      "cuota":  "1.30",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "30/12",
                       "liga":  "Inglaterra - Premier League",
                       "partido":  "Ipswich Town – Chelsea",
                       "pick":  "Córners: Menos de 11,5 en el partido",
@@ -42,32 +122,16 @@
                   },
                   {
                       "fecha":  "30/12",
+                      "liga":  "Portugal - Liga Portugal Betclic",
+                      "partido":  "Estoril – Alverca",
+                      "pick":  "Córners: Más de 7,5 en el partido",
+                      "cuota":  "1.30",
+                      "estado":  "ganado"
+                  },
+                  {
+                      "fecha":  "30/12",
                       "liga":  "Portugal - Liga Portugal 2",
                       "partido":  "Lusitânia Lourosa – União Leiria",
-                      "pick":  "Córners: Más de 7,5 en el partido",
-                      "cuota":  "1.29",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "30/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Coventry City – Brentford",
-                      "pick":  "Córners: Menos de 11,5 en el partido",
-                      "cuota":  "1.33",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "30/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Newcastle United – Nottingham Forest",
-                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
-                      "cuota":  "1.55",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "30/12",
-                      "liga":  "Inglaterra - Premier League",
-                      "partido":  "Newcastle United – Nottingham Forest",
                       "pick":  "Córners: Más de 7,5 en el partido",
                       "cuota":  "1.29",
                       "estado":  "ganado"
@@ -83,10 +147,10 @@
                   {
                       "fecha":  "30/12",
                       "liga":  "Inglaterra - Premier League",
-                      "partido":  "Crystal Palace – AFC Bournemouth",
-                      "pick":  "Córners: Menos de 11,5 en el partido",
-                      "cuota":  "1.33",
-                      "estado":  "ganado"
+                      "partido":  "Newcastle United – Nottingham Forest",
+                      "pick":  "Tarjetas: Menos de 5,5 en el partido",
+                      "cuota":  "1.55",
+                      "estado":  "perdido"
                   },
                   {
                       "fecha":  "30/12",
@@ -94,70 +158,6 @@
                       "partido":  "Manchester United – Sunderland",
                       "pick":  "Córners: Menos de 11,5 en el partido",
                       "cuota":  "1.33",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "30/12",
-                      "liga":  "Portugal - Liga Portugal 2",
-                      "partido":  "Feirense – Tondela",
-                      "pick":  "Córners: Menos de 11,5 en el partido",
-                      "cuota":  "1.33",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "29/12",
-                      "liga":  "Championship",
-                      "partido":  "Southampton – West Ham United",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.44",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "29/12",
-                      "liga":  "Premier League",
-                      "partido":  "Everton – Manchester City",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.31",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "29/12",
-                      "liga":  "Championship",
-                      "partido":  "Birmingham City – Cardiff City",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.40",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "29/12",
-                      "liga":  "Championship",
-                      "partido":  "Watford – Wolverhampton",
-                      "pick":  "Goles: Más de 2,5 en el partido",
-                      "cuota":  "1.70",
-                      "estado":  "perdido"
-                  },
-                  {
-                      "fecha":  "29/12",
-                      "liga":  "Championship",
-                      "partido":  "Millwall – Portsmouth",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.31",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "29/12",
-                      "liga":  "Championship",
-                      "partido":  "Swansea City – Queens Park Rangers",
-                      "pick":  "Córners: Más de 8,5 en el partido",
-                      "cuota":  "1.40",
-                      "estado":  "ganado"
-                  },
-                  {
-                      "fecha":  "29/12",
-                      "liga":  "Championship",
-                      "partido":  "West Bromwich Albion – Preston North End",
-                      "pick":  "Córners: Más de 9,5 en el partido",
-                      "cuota":  "1.45",
                       "estado":  "ganado"
                   }
               ]
